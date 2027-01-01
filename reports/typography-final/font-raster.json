@@ -1,0 +1,72 @@
+[
+  {
+    "label": "Plus Jakarta Sans 400",
+    "font_name": [
+      "Plus Jakarta Sans",
+      "Regular"
+    ],
+    "ink": 368686,
+    "mask_sha256": "60c9ddf69d240fd74067d1787c428a2a33c93809f7ec8ba310f7964a7bc55264",
+    "advance": 236.0
+  },
+  {
+    "label": "Plus Jakarta Sans 500",
+    "font_name": [
+      "Plus Jakarta Sans",
+      "Medium"
+    ],
+    "ink": 439865,
+    "mask_sha256": "7ae751ca60e2f58c876aef5a5a15306d4483826a7031b9b9dbe81b58481de60a",
+    "advance": 242.0
+  },
+  {
+    "label": "Plus Jakarta Sans 600",
+    "font_name": [
+      "Plus Jakarta Sans",
+      "SemiBold"
+    ],
+    "ink": 509226,
+    "mask_sha256": "e5eb899cea2d05d8982cee1a0336af93bb8b81bf3f517d744ca62e5898198830",
+    "advance": 244.0
+  },
+  {
+    "label": "Plus Jakarta Sans 700",
+    "font_name": [
+      "Plus Jakarta Sans",
+      "Bold"
+    ],
+    "ink": 573465,
+    "mask_sha256": "9a80252e0f3fb975df6803989447d373110a2158475eea9b75d8991cea8660f2",
+    "advance": 248.0
+  },
+  {
+    "label": "Plus Jakarta Sans 800",
+    "font_name": [
+      "Plus Jakarta Sans",
+      "ExtraBold"
+    ],
+    "ink": 638668,
+    "mask_sha256": "52f96ef60a73a7a39b90f8c3b5e879cede623b8d9e00b8781e8d591cd8f3d517",
+    "advance": 249.0
+  },
+  {
+    "label": "IBM Plex Mono 500",
+    "font_name": [
+      "IBM Plex Mono Medium",
+      "Regular"
+    ],
+    "ink": 846664,
+    "mask_sha256": "c18687d8317ea61098f647bba88c0ff3d92cb5d09307a8b20480eeeddd0d2811",
+    "advance": 399.0
+  },
+  {
+    "label": "IBM Plex Mono 600",
+    "font_name": [
+      "IBM Plex Mono SemiBold",
+      "Regular"
+    ],
+    "ink": 928939,
+    "mask_sha256": "57bcebf3b08090012779022e36e1754344af08bb4647d11f7ee9e2407bf47571",
+    "advance": 399.0
+  }
+]

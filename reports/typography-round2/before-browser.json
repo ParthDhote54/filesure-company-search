@@ -1,0 +1,3232 @@
+{
+  "mode": "before",
+  "bundle": "assets-de2d67e4981724bc",
+  "browser": "153.0.8010.12",
+  "datasetSHA256": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8",
+  "views": [
+    {
+      "label": "1440-home",
+      "styles": {
+        ".brand": {
+          "text": "\n        \n          \n          \n          \n        FileSure\n      ",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "25.12px",
+          "lineHeight": "27.632px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        "h1": {
+          "text": "Find a company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "50.4px",
+          "lineHeight": "56.952px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 13.72,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".intro label": {
+          "text": "Search by company name, former name or company number.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "16.32px",
+          "lineHeight": "25.296px",
+          "color": "rgb(220, 232, 250)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 11.09,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 54
+            }
+          ]
+        },
+        "#query": {
+          "text": "",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "17.92px",
+          "lineHeight": "27.776px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 22
+            }
+          ]
+        },
+        "#state": {
+          "text": "All statesDelhiGujaratKarnatakaKeralaMaharashtraRajasthanTamil NaduTelanganaUttar PradeshWest Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#status": {
+          "text": "All statusesActiveAmalgamatedStrike OffUnder Liquidation",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 12
+            }
+          ]
+        },
+        ".filter-label": {
+          "text": "State",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.8px",
+          "lineHeight": "19.2px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 5
+            }
+          ]
+        },
+        "#submit": {
+          "text": "Search",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "15.04px",
+          "lineHeight": "23.312px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(34, 84, 197)",
+          "contrast": 6.68,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        "#examples h2": {
+          "text": "Try an example",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "22.72px",
+          "lineHeight": "30.672px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 13.67,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".example-value": {
+          "text": "Falconry Healthcare India Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "15.68px",
+          "lineHeight": "23.52px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 41
+            }
+          ]
+        },
+        ".example-value.number": {
+          "text": "U53131KA2023PTC103014",
+          "family": "\"IBM Plex Mono\", Consolas, \"Liberation Mono\", monospace",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.12px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "IBM Plex Mono Medium",
+              "postScriptName": "IBMPlexMono-Medium",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        },
+        "footer span": {
+          "text": "Searches stay on this device",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.28px",
+          "lineHeight": "20.584px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 28
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "overflow": []
+      },
+      "fonts": {
+        "status": "loaded",
+        "faces": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "600",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "800",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "resources": [
+          {
+            "file": "manrope-800.woff2",
+            "bytes": 13912
+          },
+          {
+            "file": "manrope-500.woff2",
+            "bytes": 14336
+          },
+          {
+            "file": "manrope-700.woff2",
+            "bytes": 14456
+          },
+          {
+            "file": "ibm-plex-mono-500.woff2",
+            "bytes": 14904
+          }
+        ]
+      },
+      "screen": "reports\\typography-round2\\screenshots\\before-1440-home.png"
+    },
+    {
+      "label": "1440-results",
+      "styles": {
+        ".brand": {
+          "text": "\n        \n          \n          \n          \n        FileSure\n      ",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "25.12px",
+          "lineHeight": "27.632px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        "h1": {
+          "text": "Find a company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "50.4px",
+          "lineHeight": "56.952px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 13.72,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".intro label": {
+          "text": "Search by company name, former name or company number.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "16.32px",
+          "lineHeight": "25.296px",
+          "color": "rgb(220, 232, 250)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 11.09,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 54
+            }
+          ]
+        },
+        "#query": {
+          "text": "Falconry Healthcare India Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "17.92px",
+          "lineHeight": "27.776px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 41
+            }
+          ]
+        },
+        "#state": {
+          "text": "All statesDelhiGujaratKarnatakaKeralaMaharashtraRajasthanTamil NaduTelanganaUttar PradeshWest Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#status": {
+          "text": "All statusesActiveAmalgamatedStrike OffUnder Liquidation",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 12
+            }
+          ]
+        },
+        ".filter-label": {
+          "text": "State",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.8px",
+          "lineHeight": "19.2px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 5
+            }
+          ]
+        },
+        "#submit": {
+          "text": "Search",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "15.04px",
+          "lineHeight": "23.312px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(34, 84, 197)",
+          "contrast": 6.68,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        "#results h2": {
+          "text": "2 exact matches",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "22.72px",
+          "lineHeight": "30.672px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 13.67,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 15
+            }
+          ]
+        },
+        ".columns span": {
+          "text": "Company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.32px",
+          "lineHeight": "17.248px",
+          "color": "rgb(68, 91, 119)",
+          "background": "rgb(234, 240, 247)",
+          "contrast": 6.08,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 7
+            }
+          ]
+        },
+        ".identity h3": {
+          "text": "Falconry Healthcare India Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "16.64px",
+          "lineHeight": "23.296px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 41
+            }
+          ]
+        },
+        ".detail .number": {
+          "text": "U53131KA2023PTC103014",
+          "family": "\"IBM Plex Mono\", Consolas, \"Liberation Mono\", monospace",
+          "weight": "600",
+          "size": "13.76px",
+          "lineHeight": "19.264px",
+          "color": "rgb(29, 56, 92)",
+          "background": "rgb(237, 242, 248)",
+          "contrast": 10.53,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "IBM Plex Mono SemiBold",
+              "postScriptName": "IBMPlexMono-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        },
+        ".detail:nth-child(3) span:last-child": {
+          "text": "Karnataka",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 9
+            }
+          ]
+        },
+        ".badge": {
+          "text": "Active",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "17.472px",
+          "color": "rgb(18, 91, 65)",
+          "background": "rgb(225, 243, 233)",
+          "contrast": 7,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        ".detail:last-child span:last-child": {
+          "text": "20 Feb 2023",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 11
+            }
+          ]
+        },
+        ".reason": {
+          "text": "Exact name",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "18.72px",
+          "color": "rgb(36, 83, 167)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 7.32,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        ".hint": {
+          "text": "Same name, state and status. Compare company numbers and incorporation dates.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.72px",
+          "lineHeight": "22.08px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(234, 241, 255)",
+          "contrast": 8.51,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 77
+            }
+          ]
+        },
+        "footer span": {
+          "text": "Searches stay on this device",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.28px",
+          "lineHeight": "20.584px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 28
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "overflow": []
+      },
+      "fonts": {
+        "status": "loaded",
+        "faces": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "600",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "800",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "resources": [
+          {
+            "file": "manrope-800.woff2",
+            "bytes": 13912
+          },
+          {
+            "file": "manrope-500.woff2",
+            "bytes": 14336
+          },
+          {
+            "file": "manrope-700.woff2",
+            "bytes": 14456
+          },
+          {
+            "file": "ibm-plex-mono-500.woff2",
+            "bytes": 14904
+          },
+          {
+            "file": "ibm-plex-mono-600.woff2",
+            "bytes": 15588
+          }
+        ]
+      },
+      "screen": "reports\\typography-round2\\screenshots\\before-1440-results.png"
+    },
+    {
+      "label": "1440-broad",
+      "styles": {
+        ".brand": {
+          "text": "\n        \n          \n          \n          \n        FileSure\n      ",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "25.12px",
+          "lineHeight": "27.632px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        "h1": {
+          "text": "Find a company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "50.4px",
+          "lineHeight": "56.952px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 13.72,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".intro label": {
+          "text": "Search by company name, former name or company number.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "16.32px",
+          "lineHeight": "25.296px",
+          "color": "rgb(220, 232, 250)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 11.09,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 54
+            }
+          ]
+        },
+        "#query": {
+          "text": "Healthcare",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "17.92px",
+          "lineHeight": "27.776px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#state": {
+          "text": "All statesDelhiGujaratKarnatakaKeralaMaharashtraRajasthanTamil NaduTelanganaUttar PradeshWest Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#status": {
+          "text": "All statusesActiveAmalgamatedStrike OffUnder Liquidation",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 12
+            }
+          ]
+        },
+        ".filter-label": {
+          "text": "State",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.8px",
+          "lineHeight": "19.2px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 5
+            }
+          ]
+        },
+        "#submit": {
+          "text": "Search",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "15.04px",
+          "lineHeight": "23.312px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(34, 84, 197)",
+          "contrast": 6.68,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        "#results h2": {
+          "text": "65 matches",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "22.72px",
+          "lineHeight": "30.672px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 13.67,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        ".columns span": {
+          "text": "Company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.32px",
+          "lineHeight": "17.248px",
+          "color": "rgb(68, 91, 119)",
+          "background": "rgb(234, 240, 247)",
+          "contrast": 6.08,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 7
+            }
+          ]
+        },
+        ".identity h3": {
+          "text": "Yashodeep Healthcare (India) Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "16.64px",
+          "lineHeight": "23.296px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 44
+            }
+          ]
+        },
+        ".detail .number": {
+          "text": "U12678GJ2013PTC167952",
+          "family": "\"IBM Plex Mono\", Consolas, \"Liberation Mono\", monospace",
+          "weight": "600",
+          "size": "13.76px",
+          "lineHeight": "19.264px",
+          "color": "rgb(29, 56, 92)",
+          "background": "rgb(237, 242, 248)",
+          "contrast": 10.53,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "IBM Plex Mono SemiBold",
+              "postScriptName": "IBMPlexMono-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        },
+        ".detail:nth-child(3) span:last-child": {
+          "text": "Gujarat",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 7
+            }
+          ]
+        },
+        ".badge": {
+          "text": "Amalgamated",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "17.472px",
+          "color": "rgb(57, 78, 104)",
+          "background": "rgb(233, 238, 245)",
+          "contrast": 7.31,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 11
+            }
+          ]
+        },
+        ".detail:last-child span:last-child": {
+          "text": "22 Apr 2013",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 11
+            }
+          ]
+        },
+        ".reason": {
+          "text": "Contains your text",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "18.72px",
+          "color": "rgb(36, 83, 167)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 7.32,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 18
+            }
+          ]
+        },
+        ".history": {
+          "text": "Formerly Everline Steels Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.76px",
+          "lineHeight": "20.64px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 5.81,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 40
+            }
+          ]
+        },
+        ".former": {
+          "text": "Formerly Tarangini Healthcare Pvt Ltd",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "600",
+          "size": "13.76px",
+          "lineHeight": "20.64px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight SemiBold",
+              "postScriptName": "ManropeExtraLight-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 37
+            }
+          ]
+        },
+        ".hint": {
+          "text": "Narrow the results with an industry word, state or status.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.72px",
+          "lineHeight": "22.08px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(234, 241, 255)",
+          "contrast": 8.51,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 58
+            }
+          ]
+        },
+        ".progress": {
+          "text": "Showing 20 of 65",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "13.44px",
+          "lineHeight": "20.832px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 5.81,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 16
+            }
+          ]
+        },
+        "footer span": {
+          "text": "Searches stay on this device",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.28px",
+          "lineHeight": "20.584px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 28
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "overflow": []
+      },
+      "fonts": {
+        "status": "loaded",
+        "faces": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "600",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "800",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "status": "unloaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "resources": [
+          {
+            "file": "manrope-800.woff2",
+            "bytes": 13912
+          },
+          {
+            "file": "manrope-500.woff2",
+            "bytes": 14336
+          },
+          {
+            "file": "manrope-700.woff2",
+            "bytes": 14456
+          },
+          {
+            "file": "ibm-plex-mono-500.woff2",
+            "bytes": 14904
+          },
+          {
+            "file": "ibm-plex-mono-600.woff2",
+            "bytes": 15588
+          },
+          {
+            "file": "manrope-600.woff2",
+            "bytes": 14352
+          }
+        ]
+      },
+      "screen": "reports\\typography-round2\\screenshots\\before-1440-broad.png"
+    },
+    {
+      "label": "1440-former",
+      "styles": {
+        ".brand": {
+          "text": "\n        \n          \n          \n          \n        FileSure\n      ",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "25.12px",
+          "lineHeight": "27.632px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        "h1": {
+          "text": "Find a company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "50.4px",
+          "lineHeight": "56.952px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 13.72,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".intro label": {
+          "text": "Search by company name, former name or company number.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "16.32px",
+          "lineHeight": "25.296px",
+          "color": "rgb(220, 232, 250)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 11.09,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 54
+            }
+          ]
+        },
+        "#query": {
+          "text": "Everline Foods Pvt Ltd",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "17.92px",
+          "lineHeight": "27.776px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 22
+            }
+          ]
+        },
+        "#state": {
+          "text": "All statesDelhiGujaratKarnatakaKeralaMaharashtraRajasthanTamil NaduTelanganaUttar PradeshWest Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#status": {
+          "text": "All statusesActiveAmalgamatedStrike OffUnder Liquidation",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 12
+            }
+          ]
+        },
+        ".filter-label": {
+          "text": "State",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.8px",
+          "lineHeight": "19.2px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 5
+            }
+          ]
+        },
+        "#submit": {
+          "text": "Search",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "15.04px",
+          "lineHeight": "23.312px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(34, 84, 197)",
+          "contrast": 6.68,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        "#results h2": {
+          "text": "1 exact match",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "22.72px",
+          "lineHeight": "30.672px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 13.67,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 13
+            }
+          ]
+        },
+        ".columns span": {
+          "text": "Company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.32px",
+          "lineHeight": "17.248px",
+          "color": "rgb(68, 91, 119)",
+          "background": "rgb(234, 240, 247)",
+          "contrast": 6.08,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 7
+            }
+          ]
+        },
+        ".identity h3": {
+          "text": "Quillon Agro India Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "16.64px",
+          "lineHeight": "23.296px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        },
+        ".detail .number": {
+          "text": "U91543WB1991PTC100411",
+          "family": "\"IBM Plex Mono\", Consolas, \"Liberation Mono\", monospace",
+          "weight": "600",
+          "size": "13.76px",
+          "lineHeight": "19.264px",
+          "color": "rgb(29, 56, 92)",
+          "background": "rgb(237, 242, 248)",
+          "contrast": 10.53,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "IBM Plex Mono SemiBold",
+              "postScriptName": "IBMPlexMono-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        },
+        ".detail:nth-child(3) span:last-child": {
+          "text": "West Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 11
+            }
+          ]
+        },
+        ".badge": {
+          "text": "Active",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "17.472px",
+          "color": "rgb(18, 91, 65)",
+          "background": "rgb(225, 243, 233)",
+          "contrast": 7,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        ".detail:last-child span:last-child": {
+          "text": "4 Oct 1991",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        ".reason": {
+          "text": "Exact former name",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "18.72px",
+          "color": "rgb(36, 83, 167)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 7.32,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 17
+            }
+          ]
+        },
+        ".former": {
+          "text": "Formerly Everline Foods Pvt Ltd",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "600",
+          "size": "13.76px",
+          "lineHeight": "20.64px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight SemiBold",
+              "postScriptName": "ManropeExtraLight-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 31
+            }
+          ]
+        },
+        "footer span": {
+          "text": "Searches stay on this device",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.28px",
+          "lineHeight": "20.584px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 28
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "overflow": []
+      },
+      "fonts": {
+        "status": "loaded",
+        "faces": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "600",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "800",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "status": "unloaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "resources": [
+          {
+            "file": "manrope-800.woff2",
+            "bytes": 13912
+          },
+          {
+            "file": "manrope-500.woff2",
+            "bytes": 14336
+          },
+          {
+            "file": "manrope-700.woff2",
+            "bytes": 14456
+          },
+          {
+            "file": "ibm-plex-mono-500.woff2",
+            "bytes": 14904
+          },
+          {
+            "file": "ibm-plex-mono-600.woff2",
+            "bytes": 15588
+          },
+          {
+            "file": "manrope-600.woff2",
+            "bytes": 14352
+          }
+        ]
+      },
+      "screen": "reports\\typography-round2\\screenshots\\before-1440-former.png"
+    },
+    {
+      "label": "390-home",
+      "styles": {
+        ".brand": {
+          "text": "\n        \n          \n          \n          \n        FileSure\n      ",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "22.88px",
+          "lineHeight": "25.168px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        "h1": {
+          "text": "Find a company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "32.64px",
+          "lineHeight": "36.8832px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 13.72,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".intro label": {
+          "text": "Search by company name, former name or company number.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(220, 232, 250)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 11.09,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 53
+            }
+          ]
+        },
+        "#query": {
+          "text": "",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "16px",
+          "lineHeight": "24.8px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 22
+            }
+          ]
+        },
+        "#state": {
+          "text": "All statesDelhiGujaratKarnatakaKeralaMaharashtraRajasthanTamil NaduTelanganaUttar PradeshWest Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.824px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#status": {
+          "text": "All statusesActiveAmalgamatedStrike OffUnder Liquidation",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.824px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 12
+            }
+          ]
+        },
+        ".filter-label": {
+          "text": "State",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.8px",
+          "lineHeight": "19.2px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 5
+            }
+          ]
+        },
+        "#submit": {
+          "text": "Search",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "15.04px",
+          "lineHeight": "23.312px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(34, 84, 197)",
+          "contrast": 6.68,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        "#examples h2": {
+          "text": "Try an example",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "20.32px",
+          "lineHeight": "27.432px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 13.67,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".example-value": {
+          "text": "Falconry Healthcare India Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "15.68px",
+          "lineHeight": "21.952px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 40
+            }
+          ]
+        },
+        ".example-value.number": {
+          "text": "U53131KA2023PTC103014",
+          "family": "\"IBM Plex Mono\", Consolas, \"Liberation Mono\", monospace",
+          "weight": "500",
+          "size": "13.44px",
+          "lineHeight": "18.816px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "IBM Plex Mono Medium",
+              "postScriptName": "IBMPlexMono-Medium",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        },
+        "footer span": {
+          "text": "Searches stay on this device",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.28px",
+          "lineHeight": "20.584px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 28
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "overflow": []
+      },
+      "fonts": {
+        "status": "loaded",
+        "faces": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "600",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "800",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "600",
+            "status": "unloaded"
+          }
+        ],
+        "resources": [
+          {
+            "file": "manrope-800.woff2",
+            "bytes": 13912
+          },
+          {
+            "file": "manrope-500.woff2",
+            "bytes": 14336
+          },
+          {
+            "file": "manrope-700.woff2",
+            "bytes": 14456
+          },
+          {
+            "file": "ibm-plex-mono-500.woff2",
+            "bytes": 14904
+          }
+        ]
+      },
+      "screen": "reports\\typography-round2\\screenshots\\before-390-home.png"
+    },
+    {
+      "label": "390-results",
+      "styles": {
+        ".brand": {
+          "text": "\n        \n          \n          \n          \n        FileSure\n      ",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "22.88px",
+          "lineHeight": "25.168px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        "h1": {
+          "text": "Find a company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "32.64px",
+          "lineHeight": "36.8832px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 13.72,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".intro label": {
+          "text": "Search by company name, former name or company number.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(220, 232, 250)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 11.09,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 53
+            }
+          ]
+        },
+        "#query": {
+          "text": "Falconry Healthcare India Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "16px",
+          "lineHeight": "24.8px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 41
+            }
+          ]
+        },
+        "#state": {
+          "text": "All statesDelhiGujaratKarnatakaKeralaMaharashtraRajasthanTamil NaduTelanganaUttar PradeshWest Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.824px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#status": {
+          "text": "All statusesActiveAmalgamatedStrike OffUnder Liquidation",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.824px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 12
+            }
+          ]
+        },
+        ".filter-label": {
+          "text": "State",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.8px",
+          "lineHeight": "19.2px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 5
+            }
+          ]
+        },
+        "#submit": {
+          "text": "Search",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "15.04px",
+          "lineHeight": "23.312px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(34, 84, 197)",
+          "contrast": 6.68,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        "#results h2": {
+          "text": "2 exact matches",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "20.32px",
+          "lineHeight": "27.432px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 13.67,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 15
+            }
+          ]
+        },
+        ".identity h3": {
+          "text": "Falconry Healthcare India Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "16.8px",
+          "lineHeight": "23.52px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 40
+            }
+          ]
+        },
+        ".detail .number": {
+          "text": "U53131KA2023PTC103014",
+          "family": "\"IBM Plex Mono\", Consolas, \"Liberation Mono\", monospace",
+          "weight": "600",
+          "size": "14.72px",
+          "lineHeight": "20.608px",
+          "color": "rgb(29, 56, 92)",
+          "background": "rgb(237, 242, 248)",
+          "contrast": 10.53,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "IBM Plex Mono SemiBold",
+              "postScriptName": "IBMPlexMono-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        },
+        ".detail:nth-child(3) span:last-child": {
+          "text": "Karnataka",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 9
+            }
+          ]
+        },
+        ".badge": {
+          "text": "Active",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.64px",
+          "lineHeight": "17.696px",
+          "color": "rgb(18, 91, 65)",
+          "background": "rgb(225, 243, 233)",
+          "contrast": 7,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        ".detail:last-child span:last-child": {
+          "text": "20 Feb 2023",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 11
+            }
+          ]
+        },
+        ".reason": {
+          "text": "Exact name",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "18.72px",
+          "color": "rgb(36, 83, 167)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 7.32,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        ".hint": {
+          "text": "Same name, state and status. Compare company numbers and incorporation dates.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.76px",
+          "lineHeight": "20.64px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(234, 241, 255)",
+          "contrast": 8.51,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 76
+            }
+          ]
+        },
+        ".key": {
+          "text": "Company number",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12px",
+          "lineHeight": "18.6px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 5.81,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        "footer span": {
+          "text": "Searches stay on this device",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.28px",
+          "lineHeight": "20.584px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 28
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "overflow": []
+      },
+      "fonts": {
+        "status": "loaded",
+        "faces": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "600",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "800",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "resources": [
+          {
+            "file": "manrope-800.woff2",
+            "bytes": 13912
+          },
+          {
+            "file": "manrope-500.woff2",
+            "bytes": 14336
+          },
+          {
+            "file": "manrope-700.woff2",
+            "bytes": 14456
+          },
+          {
+            "file": "ibm-plex-mono-500.woff2",
+            "bytes": 14904
+          },
+          {
+            "file": "ibm-plex-mono-600.woff2",
+            "bytes": 15588
+          }
+        ]
+      },
+      "screen": "reports\\typography-round2\\screenshots\\before-390-results.png"
+    },
+    {
+      "label": "390-broad",
+      "styles": {
+        ".brand": {
+          "text": "\n        \n          \n          \n          \n        FileSure\n      ",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "22.88px",
+          "lineHeight": "25.168px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        "h1": {
+          "text": "Find a company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "32.64px",
+          "lineHeight": "36.8832px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 13.72,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".intro label": {
+          "text": "Search by company name, former name or company number.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(220, 232, 250)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 11.09,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 53
+            }
+          ]
+        },
+        "#query": {
+          "text": "Healthcare",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "16px",
+          "lineHeight": "24.8px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#state": {
+          "text": "All statesDelhiGujaratKarnatakaKeralaMaharashtraRajasthanTamil NaduTelanganaUttar PradeshWest Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.824px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#status": {
+          "text": "All statusesActiveAmalgamatedStrike OffUnder Liquidation",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.824px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 12
+            }
+          ]
+        },
+        ".filter-label": {
+          "text": "State",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.8px",
+          "lineHeight": "19.2px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 5
+            }
+          ]
+        },
+        "#submit": {
+          "text": "Search",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "15.04px",
+          "lineHeight": "23.312px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(34, 84, 197)",
+          "contrast": 6.68,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        "#results h2": {
+          "text": "65 matches",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "20.32px",
+          "lineHeight": "27.432px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 13.67,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        ".identity h3": {
+          "text": "Yashodeep Healthcare (India) Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "16.8px",
+          "lineHeight": "23.52px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 43
+            }
+          ]
+        },
+        ".detail .number": {
+          "text": "U12678GJ2013PTC167952",
+          "family": "\"IBM Plex Mono\", Consolas, \"Liberation Mono\", monospace",
+          "weight": "600",
+          "size": "14.72px",
+          "lineHeight": "20.608px",
+          "color": "rgb(29, 56, 92)",
+          "background": "rgb(237, 242, 248)",
+          "contrast": 10.53,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "IBM Plex Mono SemiBold",
+              "postScriptName": "IBMPlexMono-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        },
+        ".detail:nth-child(3) span:last-child": {
+          "text": "Gujarat",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 7
+            }
+          ]
+        },
+        ".badge": {
+          "text": "Amalgamated",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.64px",
+          "lineHeight": "17.696px",
+          "color": "rgb(57, 78, 104)",
+          "background": "rgb(233, 238, 245)",
+          "contrast": 7.31,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 11
+            }
+          ]
+        },
+        ".detail:last-child span:last-child": {
+          "text": "22 Apr 2013",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 11
+            }
+          ]
+        },
+        ".reason": {
+          "text": "Contains your text",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "18.72px",
+          "color": "rgb(36, 83, 167)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 7.32,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 18
+            }
+          ]
+        },
+        ".history": {
+          "text": "Formerly Everline Steels Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.76px",
+          "lineHeight": "20.64px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 5.81,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 40
+            }
+          ]
+        },
+        ".former": {
+          "text": "Formerly Tarangini Healthcare Pvt Ltd",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "600",
+          "size": "13.76px",
+          "lineHeight": "20.64px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight SemiBold",
+              "postScriptName": "ManropeExtraLight-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 37
+            }
+          ]
+        },
+        ".hint": {
+          "text": "Narrow the results with an industry word, state or status.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.76px",
+          "lineHeight": "20.64px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(234, 241, 255)",
+          "contrast": 8.51,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 57
+            }
+          ]
+        },
+        ".progress": {
+          "text": "Showing 20 of 65",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "13.44px",
+          "lineHeight": "20.832px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 16
+            }
+          ]
+        },
+        ".key": {
+          "text": "Company number",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12px",
+          "lineHeight": "18.6px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 5.81,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        "footer span": {
+          "text": "Searches stay on this device",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.28px",
+          "lineHeight": "20.584px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 28
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "overflow": []
+      },
+      "fonts": {
+        "status": "loaded",
+        "faces": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "600",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "800",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "status": "unloaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "resources": [
+          {
+            "file": "manrope-800.woff2",
+            "bytes": 13912
+          },
+          {
+            "file": "manrope-500.woff2",
+            "bytes": 14336
+          },
+          {
+            "file": "manrope-700.woff2",
+            "bytes": 14456
+          },
+          {
+            "file": "ibm-plex-mono-500.woff2",
+            "bytes": 14904
+          },
+          {
+            "file": "ibm-plex-mono-600.woff2",
+            "bytes": 15588
+          },
+          {
+            "file": "manrope-600.woff2",
+            "bytes": 14352
+          }
+        ]
+      },
+      "screen": "reports\\typography-round2\\screenshots\\before-390-broad.png"
+    },
+    {
+      "label": "390-former",
+      "styles": {
+        ".brand": {
+          "text": "\n        \n          \n          \n          \n        FileSure\n      ",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "22.88px",
+          "lineHeight": "25.168px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 8
+            }
+          ]
+        },
+        "h1": {
+          "text": "Find a company",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "800",
+          "size": "32.64px",
+          "lineHeight": "36.8832px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 13.72,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight ExtraBold",
+              "postScriptName": "ManropeExtraLight-ExtraBold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        ".intro label": {
+          "text": "Search by company name, former name or company number.",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(220, 232, 250)",
+          "background": "rgb(20, 46, 78)",
+          "contrast": 11.09,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 53
+            }
+          ]
+        },
+        "#query": {
+          "text": "Everline Foods Pvt Ltd",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "16px",
+          "lineHeight": "24.8px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 22
+            }
+          ]
+        },
+        "#state": {
+          "text": "All statesDelhiGujaratKarnatakaKeralaMaharashtraRajasthanTamil NaduTelanganaUttar PradeshWest Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.824px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        "#status": {
+          "text": "All statusesActiveAmalgamatedStrike OffUnder Liquidation",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.08px",
+          "lineHeight": "21.824px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 12
+            }
+          ]
+        },
+        ".filter-label": {
+          "text": "State",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.8px",
+          "lineHeight": "19.2px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 5
+            }
+          ]
+        },
+        "#submit": {
+          "text": "Search",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "15.04px",
+          "lineHeight": "23.312px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(34, 84, 197)",
+          "contrast": 6.68,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        "#results h2": {
+          "text": "1 exact match",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "20.32px",
+          "lineHeight": "27.432px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 13.67,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 13
+            }
+          ]
+        },
+        ".identity h3": {
+          "text": "Quillon Agro India Private Limited",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "16.8px",
+          "lineHeight": "23.52px",
+          "color": "rgb(20, 40, 68)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 14.82,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 34
+            }
+          ]
+        },
+        ".detail .number": {
+          "text": "U91543WB1991PTC100411",
+          "family": "\"IBM Plex Mono\", Consolas, \"Liberation Mono\", monospace",
+          "weight": "600",
+          "size": "14.72px",
+          "lineHeight": "20.608px",
+          "color": "rgb(29, 56, 92)",
+          "background": "rgb(237, 242, 248)",
+          "contrast": 10.53,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "IBM Plex Mono SemiBold",
+              "postScriptName": "IBMPlexMono-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        },
+        ".detail:nth-child(3) span:last-child": {
+          "text": "West Bengal",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 11
+            }
+          ]
+        },
+        ".badge": {
+          "text": "Active",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.64px",
+          "lineHeight": "17.696px",
+          "color": "rgb(18, 91, 65)",
+          "background": "rgb(225, 243, 233)",
+          "contrast": 7,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        },
+        ".detail:last-child span:last-child": {
+          "text": "4 Oct 1991",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "14.56px",
+          "lineHeight": "22.568px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 10
+            }
+          ]
+        },
+        ".reason": {
+          "text": "Exact former name",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12.48px",
+          "lineHeight": "18.72px",
+          "color": "rgb(36, 83, 167)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 7.32,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 17
+            }
+          ]
+        },
+        ".former": {
+          "text": "Formerly Everline Foods Pvt Ltd",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "600",
+          "size": "13.76px",
+          "lineHeight": "20.64px",
+          "color": "rgb(50, 70, 95)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 9.65,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight SemiBold",
+              "postScriptName": "ManropeExtraLight-SemiBold",
+              "isCustomFont": true,
+              "glyphCount": 31
+            }
+          ]
+        },
+        ".key": {
+          "text": "Company number",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "12px",
+          "lineHeight": "18.6px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(255, 255, 255)",
+          "contrast": 5.81,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight",
+              "postScriptName": "ManropeExtraLight-Bold",
+              "isCustomFont": true,
+              "glyphCount": 14
+            }
+          ]
+        },
+        "footer span": {
+          "text": "Searches stay on this device",
+          "family": "Manrope, \"Segoe UI\", Arial, sans-serif",
+          "weight": "500",
+          "size": "13.28px",
+          "lineHeight": "20.584px",
+          "color": "rgb(82, 103, 129)",
+          "background": "rgb(243, 246, 250)",
+          "contrast": 5.36,
+          "synthesis": "none",
+          "actualFonts": [
+            {
+              "familyName": "Manrope ExtraLight Medium",
+              "postScriptName": "ManropeExtraLight-Medium",
+              "isCustomFont": true,
+              "glyphCount": 28
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "overflow": []
+      },
+      "fonts": {
+        "status": "loaded",
+        "faces": [
+          {
+            "family": "Manrope",
+            "weight": "400",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "500",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "600",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "weight": "800",
+            "status": "loaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "500",
+            "status": "unloaded"
+          },
+          {
+            "family": "IBM Plex Mono",
+            "weight": "600",
+            "status": "loaded"
+          }
+        ],
+        "resources": [
+          {
+            "file": "manrope-800.woff2",
+            "bytes": 13912
+          },
+          {
+            "file": "manrope-500.woff2",
+            "bytes": 14336
+          },
+          {
+            "file": "manrope-700.woff2",
+            "bytes": 14456
+          },
+          {
+            "file": "ibm-plex-mono-500.woff2",
+            "bytes": 14904
+          },
+          {
+            "file": "ibm-plex-mono-600.woff2",
+            "bytes": 15588
+          },
+          {
+            "file": "manrope-600.woff2",
+            "bytes": 14352
+          }
+        ]
+      },
+      "screen": "reports\\typography-round2\\screenshots\\before-390-former.png"
+    }
+  ],
+  "errors": [],
+  "completed": true
+}

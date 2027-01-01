@@ -1,0 +1,541 @@
+{
+  "date_ist": "2026-12-31",
+  "production_url": "https://filesure-company-search.pages.dev/",
+  "verified_deployment": true,
+  "dashboard_observations": {
+    "project": "filesure-company-search",
+    "upload": "8/8 files uploaded; all files successfully uploaded",
+    "creation": "Success! with production URL; subsequent project view temporarily showed Create your first deployment",
+    "deployment_id": "f04c2927-c8c3-4a51-92ba-84bc21bead1c",
+    "deployment_url": "https://f04c2927.filesure-company-search.pages.dev/",
+    "environment": "Production",
+    "source": "main",
+    "final_status": "success",
+    "deployed_at_utc": "2026-12-30T12:35:47.509269Z",
+    "deployed_at_ist": "2026-12-30T18:05:47.509269+05:30",
+    "listed_deployments": 1,
+    "environment_variables": 0,
+    "uploaded_files": 8,
+    "dashboard_asset_paths": [
+      "assets-0387b24272e0fc72/companies.json",
+      "assets-0387b24272e0fc72/data.js",
+      "assets-0387b24272e0fc72/main.js",
+      "assets-0387b24272e0fc72/search.js",
+      "assets-0387b24272e0fc72/skyline.svg",
+      "assets-0387b24272e0fc72/styles.css",
+      "assets-0387b24272e0fc72/view.js",
+      "index.html"
+    ]
+  },
+  "evidence": {
+    "http": {
+      "url": "https://filesure-company-search.pages.dev/",
+      "checks": [
+        {
+          "file": "assets-0387b24272e0fc72/companies.json",
+          "status": 0,
+          "headers": [
+            "HTTP/1.1 200 OK",
+            "Date: Thu, 31 Dec 2026 07:02:50 GMT",
+            "Content-Type: application/json",
+            "Content-Length: 124043",
+            "Cache-Control: public, max-age=0, must-revalidate",
+            "ETag: \"7cbc192f5de77b2b6c6aacc51fb66462\"",
+            "Server: cloudflare",
+            "HTTP_FINAL=200 TLS=0"
+          ],
+          "bytes": 124043,
+          "sha256": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8",
+          "matches": true,
+          "curl_error": ""
+        },
+        {
+          "file": "assets-0387b24272e0fc72/data.js",
+          "status": 0,
+          "headers": [
+            "HTTP/1.1 200 OK",
+            "Date: Thu, 31 Dec 2026 07:02:49 GMT",
+            "Content-Type: application/javascript",
+            "Content-Length: 1920",
+            "Cache-Control: public, max-age=0, must-revalidate",
+            "ETag: \"938012ceb5fa72da87da6983c789bcc1\"",
+            "Server: cloudflare",
+            "HTTP_FINAL=200 TLS=0"
+          ],
+          "bytes": 1920,
+          "sha256": "74f4d478190e50367ae124c3e0c0195af9ec7efcf78e7e676c124d8f44d4df01",
+          "matches": true,
+          "curl_error": ""
+        },
+        {
+          "file": "assets-0387b24272e0fc72/main.js",
+          "status": 0,
+          "headers": [
+            "HTTP/1.1 200 OK",
+            "Date: Thu, 31 Dec 2026 07:02:49 GMT",
+            "Content-Type: application/javascript",
+            "Content-Length: 5391",
+            "Cache-Control: public, max-age=0, must-revalidate",
+            "ETag: \"9596e4acc3b8719e7079fb1bfdc577fa\"",
+            "Server: cloudflare",
+            "HTTP_FINAL=200 TLS=0"
+          ],
+          "bytes": 5391,
+          "sha256": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98",
+          "matches": true,
+          "curl_error": ""
+        },
+        {
+          "file": "assets-0387b24272e0fc72/search.js",
+          "status": 0,
+          "headers": [
+            "HTTP/1.1 200 OK",
+            "Date: Thu, 31 Dec 2026 07:02:53 GMT",
+            "Content-Type: application/javascript",
+            "Content-Length: 9891",
+            "Cache-Control: public, max-age=0, must-revalidate",
+            "ETag: \"ba393ff061be1d7bf64143c10af452e1\"",
+            "Server: cloudflare",
+            "HTTP_FINAL=200 TLS=0"
+          ],
+          "bytes": 9891,
+          "sha256": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae",
+          "matches": true,
+          "curl_error": ""
+        },
+        {
+          "file": "assets-0387b24272e0fc72/skyline.svg",
+          "status": 0,
+          "headers": [
+            "HTTP/1.1 200 OK",
+            "Date: Thu, 31 Dec 2026 07:02:53 GMT",
+            "Content-Type: image/svg+xml",
+            "Content-Length: 5223",
+            "Cache-Control: public, max-age=0, must-revalidate",
+            "ETag: \"0bc948f285d6d4fcba9344c4215bd2f3\"",
+            "Server: cloudflare",
+            "HTTP_FINAL=200 TLS=0"
+          ],
+          "bytes": 5223,
+          "sha256": "8f81d10a1b418835350e696027d2fd806aa8fb945f184cc81ce2f9ee0b26f158",
+          "matches": true,
+          "curl_error": ""
+        },
+        {
+          "file": "assets-0387b24272e0fc72/styles.css",
+          "status": 0,
+          "headers": [
+            "HTTP/1.1 200 OK",
+            "Date: Thu, 31 Dec 2026 07:02:53 GMT",
+            "Content-Type: text/css; charset=utf-8",
+            "Content-Length: 13358",
+            "Cache-Control: public, max-age=0, must-revalidate",
+            "ETag: \"0578d1ceb4cdde4a82a1a33fa261b11c\"",
+            "Server: cloudflare",
+            "HTTP_FINAL=200 TLS=0"
+          ],
+          "bytes": 13358,
+          "sha256": "e4583c35e8f6d69ccdbd26705fdda55debb2cefac6a406f4441f6c7026365d84",
+          "matches": true,
+          "curl_error": ""
+        },
+        {
+          "file": "assets-0387b24272e0fc72/view.js",
+          "status": 0,
+          "headers": [
+            "HTTP/1.1 200 OK",
+            "Date: Thu, 31 Dec 2026 07:02:56 GMT",
+            "Content-Type: application/javascript",
+            "Content-Length: 10253",
+            "Cache-Control: public, max-age=0, must-revalidate",
+            "ETag: \"c4810a27f70deb3b90d34737d356ed31\"",
+            "Server: cloudflare",
+            "HTTP_FINAL=200 TLS=0"
+          ],
+          "bytes": 10253,
+          "sha256": "38c8102e7876d71bf4900dcf95a812884b3cac0650e026981badd51a2dcc34dc",
+          "matches": true,
+          "curl_error": ""
+        },
+        {
+          "file": "index.html",
+          "status": 0,
+          "headers": [
+            "HTTP/1.1 200 OK",
+            "Date: Thu, 31 Dec 2026 07:02:56 GMT",
+            "Content-Type: text/html; charset=utf-8",
+            "Cache-Control: public, max-age=0, must-revalidate",
+            "Server: cloudflare",
+            "HTTP_FINAL=200 TLS=0"
+          ],
+          "bytes": 7915,
+          "sha256": "ae6e2bc3370d7d3af33c7dc020b6f1bf767d3b5a6390a996d35afca9a22a83fa",
+          "matches": true,
+          "curl_error": ""
+        }
+      ]
+    },
+    "path_probes": [
+      {
+        "path": "/index.html",
+        "http": "308",
+        "bytes": 0,
+        "index_body": false,
+        "safe": false,
+        "curl_exit": 0
+      },
+      {
+        "path": "/README.md",
+        "http": "200",
+        "bytes": 7915,
+        "index_body": true,
+        "safe": true,
+        "curl_exit": 0
+      },
+      {
+        "path": "/experiments/input/companies.csv",
+        "http": "200",
+        "bytes": 7915,
+        "index_body": true,
+        "safe": true,
+        "curl_exit": 0
+      },
+      {
+        "path": "/evidence/phase6/release-results.json",
+        "http": "200",
+        "bytes": 7915,
+        "index_body": true,
+        "safe": true,
+        "curl_exit": 0
+      },
+      {
+        "path": "/ai-chats/",
+        "http": "200",
+        "bytes": 7915,
+        "index_body": true,
+        "safe": true,
+        "curl_exit": 0
+      },
+      {
+        "path": "/FileSure_Phase6_Release_Candidate.zip",
+        "http": "200",
+        "bytes": 7915,
+        "index_body": true,
+        "safe": true,
+        "curl_exit": 0
+      },
+      {
+        "path": "/.env",
+        "http": "200",
+        "bytes": 7915,
+        "index_body": true,
+        "safe": true,
+        "curl_exit": 0
+      },
+      {
+        "path": "/.git/config",
+        "http": "200",
+        "bytes": 7915,
+        "index_body": true,
+        "safe": true,
+        "curl_exit": 0
+      }
+    ],
+    "direct_index_navigation": "308 Permanent Redirect; Location: /; root 200 and hash matched",
+    "browser": {
+      "url": "https://filesure-company-search.pages.dev/",
+      "mode": "public",
+      "results": {
+        "Firefox": {
+          "passed": [],
+          "errors": [],
+          "responses": [],
+          "checksums": {},
+          "warnings": [],
+          "stopped": "launch",
+          "failure": "browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launched> pid=130300\n[pid=130300][err] *** You are running in headless mode.\n[pid=130300][err] JavaScript warning: resource://services-settings/Utils.sys.mjs, line 125: unreachable code after return statement\n[pid=130300][err] JavaScript error: resource:///modules/InstallerPrefs.sys.mjs, line 133: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWindowsRegKey.create]\n[pid=130300] <process did exit: exitCode=3221225477, signal=null>\n[pid=130300] starting temporary directories cleanup"
+        },
+        "Chromium": {
+          "passed": [],
+          "errors": [
+            "net::ERR_NETWORK_ACCESS_DENIED"
+          ],
+          "responses": [],
+          "checksums": {},
+          "warnings": [],
+          "version": "153.0.8010.12",
+          "stopped": "direct load + 600",
+          "failure": "page.goto: net::ERR_NETWORK_ACCESS_DENIED at https://filesure-company-search.pages.dev/\nCall log:\n\u001b[2m  - navigating to \"https://filesure-company-search.pages.dev/\", waiting until \"load\"\u001b[22m\n"
+        },
+        "WebKit": {
+          "passed": [
+            "direct load + 600",
+            "number",
+            "registered",
+            "former",
+            "spelling",
+            "unconfirmed",
+            "twins",
+            "state",
+            "combined",
+            "status",
+            "filter conflict + recovery",
+            "empty",
+            "absent + recovery",
+            "100000 characters",
+            "reject",
+            "accept",
+            "undo",
+            "refresh",
+            "mobile width + landscape",
+            "load more"
+          ],
+          "errors": [],
+          "responses": [
+            [
+              "index.html",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/main.js",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/styles.css",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/data.js",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/search.js",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/view.js",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/skyline.svg",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/companies.json",
+              200
+            ],
+            [
+              "index.html",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/styles.css",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/main.js",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/data.js",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/search.js",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/skyline.svg",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/view.js",
+              200
+            ],
+            [
+              "assets-0387b24272e0fc72/companies.json",
+              200
+            ]
+          ],
+          "checksums": {
+            "index.html": true,
+            "assets-0387b24272e0fc72/main.js": true,
+            "assets-0387b24272e0fc72/styles.css": true,
+            "assets-0387b24272e0fc72/data.js": true,
+            "assets-0387b24272e0fc72/search.js": true,
+            "assets-0387b24272e0fc72/view.js": true,
+            "assets-0387b24272e0fc72/skyline.svg": true,
+            "assets-0387b24272e0fc72/companies.json": true
+          },
+          "warnings": [],
+          "version": "26.6"
+        },
+        "Chrome": {
+          "passed": [],
+          "errors": [
+            "net::ERR_NETWORK_ACCESS_DENIED"
+          ],
+          "responses": [],
+          "checksums": {},
+          "warnings": [],
+          "version": "159.0.8154.113",
+          "stopped": "direct load + 600",
+          "failure": "page.goto: net::ERR_NETWORK_ACCESS_DENIED at https://filesure-company-search.pages.dev/\nCall log:\n\u001b[2m  - navigating to \"https://filesure-company-search.pages.dev/\", waiting until \"load\"\u001b[22m\n"
+        },
+        "Edge": {
+          "passed": [],
+          "errors": [],
+          "responses": [],
+          "checksums": {},
+          "warnings": [],
+          "stopped": "launch",
+          "failure": "browserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launched> pid=111144\n[pid=111144][err] [1231/123242.633:ERROR:third_party\\crashpad\\crashpad\\util\\win\\registration_protocol_win.cc:136] TransactNamedPipe: The pipe has been ended. (0x6D)\nCall log:\n\u001b[2m  - <launched> pid=111144\u001b[22m\n\u001b[2m  - [pid=111144][err] [1231/123242.633:ERROR:third_party\\crashpad\\crashpad\\util\\win\\registration_protocol_win.cc:136] TransactNamedPipe: The pipe has been ended. (0x6D)\u001b[22m\n\u001b[2m  - [pid=111144] <gracefully close start>\u001b[22m"
+        },
+        "Brave": {
+          "passed": [],
+          "errors": [
+            "net::ERR_NETWORK_ACCESS_DENIED"
+          ],
+          "responses": [],
+          "checksums": {},
+          "warnings": [],
+          "version": "159.0.8154.113",
+          "stopped": "direct load + 600",
+          "failure": "page.goto: net::ERR_NETWORK_ACCESS_DENIED at https://filesure-company-search.pages.dev/\nCall log:\n\u001b[2m  - navigating to \"https://filesure-company-search.pages.dev/\", waiting until \"load\"\u001b[22m\n"
+        }
+      }
+    },
+    "independent_browser": {
+      "sample_label": "Sample data · 600 companies",
+      "three_twins": {
+        "ids": [
+          "U24696KA2011PTC105754",
+          "U29338KA2014PTC124523",
+          "U93119GJ2020PTC148909"
+        ],
+        "observed": true
+      },
+      "scenarios": [
+        {
+          "check": "combined filters",
+          "pass": true
+        },
+        {
+          "check": "number",
+          "pass": true
+        },
+        {
+          "check": "former name",
+          "pass": true
+        },
+        {
+          "check": "typo",
+          "pass": true
+        },
+        {
+          "check": "tentative number",
+          "pass": true
+        },
+        {
+          "check": "mobile same-name split",
+          "pass": true
+        },
+        {
+          "check": "refresh",
+          "pass": true
+        }
+      ],
+      "mobile": {
+        "width": 360,
+        "document_width": 345,
+        "numbers": [
+          {
+            "id": "U53131KA2023PTC103014",
+            "right": 216,
+            "scrollWidth": 185,
+            "clientWidth": 185
+          },
+          {
+            "id": "U86183KA1989PTC120002",
+            "right": 216,
+            "scrollWidth": 185,
+            "clientWidth": 185
+          }
+        ]
+      },
+      "console_error_warning_log": []
+    },
+    "deployment_specific": {
+      "url": "https://f04c2927.filesure-company-search.pages.dev/",
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:08:44 GMT",
+        "Content-Type: text/html; charset=utf-8",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "sha256": "ae6e2bc3370d7d3af33c7dc020b6f1bf767d3b5a6390a996d35afca9a22a83fa",
+      "matches": true,
+      "curl_exit": 0
+    }
+  },
+  "limitations": [
+    "Chrome, Brave and Chromium could not navigate in terminal sandbox (ERR_NETWORK_ACCESS_DENIED); the independent browser did reach the real public site.",
+    "Firefox registry-related startup error, Edge Crashpad startup failure; no system modifications.",
+    "No standalone Cloudflare API credential; Wrangler blocked previously by automatic approval review and not retried.",
+    "Windows curl standard TLS revocation endpoint inaccessible; used --ssl-revoke-best-effort, which retains certificate validation and only tolerates unavailable revocation endpoints.",
+    "Public site verifies fictional sample only; physical mobile, real screen reader and human participant observations pending."
+  ],
+  "physical_observations": [],
+  "participant_observations": [],
+  "release_integrity": {
+    "archive_sha256": "7296fa365ed58ef5621e195b7cb33af69ceedbc11c8b5537405029cb9c5f75e6",
+    "asset_count": 8,
+    "rows": 600,
+    "fields": 4200,
+    "archive_bytes": 35102
+  },
+  "sanitised_commands": [
+    {
+      "purpose": "Static archive hash",
+      "command": "Get-FileHash -LiteralPath FileSure_Phase6_Static.zip -Algorithm SHA256",
+      "result": "7296fa365ed58ef5621e195b7cb33af69ceedbc11c8b5537405029cb9c5f75e6"
+    },
+    {
+      "purpose": "Public HTTP headers",
+      "command": "curl.exe --ssl-revoke-best-effort --suppress-connect-headers -sS --max-time 20 -D - -o NUL -w \"Final response %{http_code}, TLS result %{ssl_verify_result}\\n\" https://filesure-company-search.pages.dev/ | Select-String '^(HTTP/|date:|content-type:|content-length:|cache-control:|etag:|server:|Final response)'",
+      "result": "HTTP/1.1 200 OK; Content-Type: text/html; charset=utf-8; Cache-Control: public, max-age=0, must-revalidate; Server: cloudflare; Final response 200, TLS result 0"
+    },
+    {
+      "purpose": "Public asset comparison",
+      "command_template": "curl.exe --ssl-revoke-best-effort --suppress-connect-headers --silent --show-error --max-time 25 --proto \"=https\" --dump-header - --output <local-file> --write-out \"HTTP_FINAL=%{http_code} TLS=%{ssl_verify_result}\" <public-asset-url>",
+      "detail": "Executed via Python subprocess for every member of the ZIP; root URL used for index.html. Python compared exact response bytes and SHA-256, manifest, extracted upload directory, dist and CSV fields.",
+      "result": "8/8 HTTP 200; 8/8 exact bodies; 600 records and 4,200 original fields retained"
+    },
+    {
+      "purpose": "Public Playwright smoke tests",
+      "command": "$env:PLAYWRIGHT_BROWSERS_PATH=\"$env:USERPROFILE\\AppData\\Local\\ms-playwright\"; node test-results/public7.mjs https://filesure-company-search.pages.dev/",
+      "result": "WebKit 26.6: 20/20, 16 HTTP 200 responses, 8/8 checksums, zero errors/warnings. Other engines blocked before loading; details in evidence."
+    },
+    {
+      "purpose": "Private file exposure probes",
+      "command_template": "curl.exe --ssl-revoke-best-effort --suppress-connect-headers --silent --show-error --max-time 15 --proto \"=https\" --write-out \"\\n%{http_code}\" <public-url-with-path>",
+      "result": "All seven development/private paths returned the exact 7,915-byte approved index body; no private content returned. /index.html returned 308 Location: /."
+    },
+    {
+      "purpose": "Deployment-specific HTTPS",
+      "command": "curl.exe --ssl-revoke-best-effort --suppress-connect-headers --silent --show-error --max-time 20 --proto \"=https\" --dump-header - --output test-results/hosted7/deployment-index.html --write-out \"HTTP_FINAL=%{http_code} TLS=%{ssl_verify_result}\" https://f04c2927.filesure-company-search.pages.dev/",
+      "result": "HTTP 200; TLS=0; SHA-256 identical to index.html in the release ZIP."
+    }
+  ],
+  "feature_freeze": {
+    "source_modified": false,
+    "production_artifacts_modified": false,
+    "repo_published": false,
+    "ai_chats_published": false,
+    "assignment_submitted": false,
+    "duplicate_project_created": false,
+    "paid_services_activated": false
+  }
+}

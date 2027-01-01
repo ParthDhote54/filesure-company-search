@@ -1,0 +1,86 @@
+{
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "methodology": "25 parse + index preparations, 100 warmups, 1300 alternating representative searches per build; wall-clock core time only; no DOM/render/network; one process, GC outside timed loop. Sequential run, not a controlled hardware benchmark.",
+  "budgets": {
+    "core_search_p95_ms": 50,
+    "filter_p95_ms": 50,
+    "index_p95_ms": 100
+  },
+  "parity": true,
+  "reports": {
+    "baseline": {
+      "bundle": "assets-0387b24272e0fc72",
+      "init_parse_and_index": {
+        "n": 25,
+        "p50_ms": 9.9374,
+        "p95_ms": 14.4533,
+        "p99_ms": 20.4174,
+        "max_ms": 20.4174
+      },
+      "searches": {
+        "n": 900,
+        "p50_ms": 0.129,
+        "p95_ms": 2.3774,
+        "p99_ms": 3.7948,
+        "max_ms": 4.9189
+      },
+      "filtered": {
+        "n": 400,
+        "p50_ms": 0.1423,
+        "p95_ms": 0.3839,
+        "p99_ms": 0.5431,
+        "max_ms": 1.067
+      },
+      "stress": {
+        "iterations": 1300,
+        "elapsed_ms": 511.69,
+        "heap_before_bytes": 10266848,
+        "heap_after_bytes": 10550624,
+        "post_gc": true
+      },
+      "frozen_outcomes": 1633
+    },
+    "candidate": {
+      "bundle": "assets-3801b69eaa1ee695",
+      "init_parse_and_index": {
+        "n": 25,
+        "p50_ms": 7.2047,
+        "p95_ms": 11.0848,
+        "p99_ms": 12.5756,
+        "max_ms": 12.5756
+      },
+      "searches": {
+        "n": 900,
+        "p50_ms": 0.1326,
+        "p95_ms": 2.3534,
+        "p99_ms": 3.0485,
+        "max_ms": 3.7917
+      },
+      "filtered": {
+        "n": 400,
+        "p50_ms": 0.147,
+        "p95_ms": 0.3037,
+        "p99_ms": 0.7313,
+        "max_ms": 1.0663
+      },
+      "stress": {
+        "iterations": 1300,
+        "elapsed_ms": 489.64,
+        "heap_before_bytes": 11736752,
+        "heap_after_bytes": 11981032,
+        "post_gc": true
+      },
+      "frozen_outcomes": 1633
+    }
+  },
+  "browser_metrics": "Not measured by this script; browser run blocked by execution policy.",
+  "budgets_pass": {
+    "search": true,
+    "filter": true,
+    "index": true
+  }
+}

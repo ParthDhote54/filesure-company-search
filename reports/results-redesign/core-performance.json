@@ -1,0 +1,86 @@
+{
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "methodology": "25 parse + index preparations, 100 warmups, 1300 alternating representative searches per build; wall-clock core time only; no DOM/render/network; one process, GC outside timed loop. Sequential run, not a controlled hardware benchmark.",
+  "budgets": {
+    "core_search_p95_ms": 50,
+    "filter_p95_ms": 50,
+    "index_p95_ms": 100
+  },
+  "parity": true,
+  "reports": {
+    "baseline": {
+      "bundle": "assets-6ed43a597fa92981",
+      "init_parse_and_index": {
+        "n": 25,
+        "p50_ms": 9.6839,
+        "p95_ms": 12.9558,
+        "p99_ms": 22.4848,
+        "max_ms": 22.4848
+      },
+      "searches": {
+        "n": 900,
+        "p50_ms": 0.1659,
+        "p95_ms": 3.3008,
+        "p99_ms": 3.8666,
+        "max_ms": 4.4971
+      },
+      "filtered": {
+        "n": 400,
+        "p50_ms": 0.1472,
+        "p95_ms": 0.3217,
+        "p99_ms": 0.4563,
+        "max_ms": 0.6673
+      },
+      "stress": {
+        "iterations": 1300,
+        "elapsed_ms": 601,
+        "heap_before_bytes": 8098368,
+        "heap_after_bytes": 8384728,
+        "post_gc": true
+      },
+      "frozen_outcomes": 1633
+    },
+    "candidate": {
+      "bundle": "assets-586a54d6f2d50b31",
+      "init_parse_and_index": {
+        "n": 25,
+        "p50_ms": 8.9232,
+        "p95_ms": 10.9789,
+        "p99_ms": 16.8146,
+        "max_ms": 16.8146
+      },
+      "searches": {
+        "n": 900,
+        "p50_ms": 0.1494,
+        "p95_ms": 2.4614,
+        "p99_ms": 3.2993,
+        "max_ms": 3.9577
+      },
+      "filtered": {
+        "n": 400,
+        "p50_ms": 0.1453,
+        "p95_ms": 0.3367,
+        "p99_ms": 0.4292,
+        "max_ms": 0.6055
+      },
+      "stress": {
+        "iterations": 1300,
+        "elapsed_ms": 519.94,
+        "heap_before_bytes": 9586448,
+        "heap_after_bytes": 9829360,
+        "post_gc": true
+      },
+      "frozen_outcomes": 1633
+    }
+  },
+  "browser_metrics": "Not measured by this core-only script; see separate browser verification.",
+  "budgets_pass": {
+    "search": true,
+    "filter": true,
+    "index": true
+  }
+}

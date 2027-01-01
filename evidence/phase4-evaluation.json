@@ -1,0 +1,6249 @@
+{
+  "asset": "assets-9e5efc215db133b6",
+  "business": {
+    "historical": {
+      "all": {
+        "ambiguous_complete_coverage": {
+          "denominator": 170,
+          "numerator": 170,
+          "rate": 1.0
+        },
+        "categories": {
+          "abbreviation": {
+            "candidate_total": 6,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 5,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 5,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "ambiguous_number_prefix": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "capitalization": {
+            "candidate_total": 6,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 4,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 4,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "deletion": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "empty": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "exact_name": {
+            "candidate_total": 1028,
+            "cases": 481,
+            "cases_with_expected": 481,
+            "complete": 481,
+            "expected_ids": 690,
+            "hit_at_5": 481,
+            "no_expected_cases": 0,
+            "retrieved_ids": 690,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "exact_number": {
+            "candidate_total": 600,
+            "cases": 600,
+            "cases_with_expected": 600,
+            "complete": 600,
+            "expected_ids": 600,
+            "hit_at_5": 600,
+            "no_expected_cases": 0,
+            "retrieved_ids": 600,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "filter_intersection": {
+            "candidate_total": 366,
+            "cases": 349,
+            "cases_with_expected": 349,
+            "complete": 349,
+            "expected_ids": 359,
+            "hit_at_5": 349,
+            "no_expected_cases": 0,
+            "retrieved_ids": 359,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "filter_state": {
+            "candidate_total": 10,
+            "cases": 10,
+            "cases_with_expected": 10,
+            "complete": 10,
+            "expected_ids": 10,
+            "hit_at_5": 10,
+            "no_expected_cases": 0,
+            "retrieved_ids": 10,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "filter_status": {
+            "candidate_total": 4,
+            "cases": 4,
+            "cases_with_expected": 4,
+            "complete": 4,
+            "expected_ids": 4,
+            "hit_at_5": 4,
+            "no_expected_cases": 0,
+            "retrieved_ids": 4,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "filtered_out": {
+            "candidate_total": 0,
+            "cases": 3,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 3,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "former_typo": {
+            "candidate_total": 5,
+            "cases": 2,
+            "cases_with_expected": 2,
+            "complete": 2,
+            "expected_ids": 5,
+            "hit_at_5": 2,
+            "no_expected_cases": 0,
+            "retrieved_ids": 5,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "generic_term": {
+            "candidate_total": 0,
+            "cases": 2,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 2,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_deletion": {
+            "candidate_total": 6,
+            "cases": 6,
+            "cases_with_expected": 6,
+            "complete": 6,
+            "expected_ids": 6,
+            "hit_at_5": 6,
+            "no_expected_cases": 0,
+            "retrieved_ids": 6,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_insertion": {
+            "candidate_total": 6,
+            "cases": 6,
+            "cases_with_expected": 6,
+            "complete": 6,
+            "expected_ids": 6,
+            "hit_at_5": 6,
+            "no_expected_cases": 0,
+            "retrieved_ids": 6,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_partial": {
+            "candidate_total": 3,
+            "cases": 3,
+            "cases_with_expected": 3,
+            "complete": 3,
+            "expected_ids": 3,
+            "hit_at_5": 3,
+            "no_expected_cases": 0,
+            "retrieved_ids": 3,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_substitution": {
+            "candidate_total": 6,
+            "cases": 6,
+            "cases_with_expected": 6,
+            "complete": 6,
+            "expected_ids": 6,
+            "hit_at_5": 6,
+            "no_expected_cases": 0,
+            "retrieved_ids": 6,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_transposition": {
+            "candidate_total": 6,
+            "cases": 6,
+            "cases_with_expected": 6,
+            "complete": 6,
+            "expected_ids": 6,
+            "hit_at_5": 6,
+            "no_expected_cases": 0,
+            "retrieved_ids": 6,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "incorrect_number": {
+            "candidate_total": 0,
+            "cases": 2,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 2,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "initials": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "insertion": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "long": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "malformed_number": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "multi_typo": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "nonsense": {
+            "candidate_total": 0,
+            "cases": 2,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 2,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "omission": {
+            "candidate_total": 9,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 2,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 2,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "one_character": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "other_field_overlap": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "partial": {
+            "candidate_total": 5,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 5,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 5,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "prefix": {
+            "candidate_total": 81,
+            "cases": 3,
+            "cases_with_expected": 3,
+            "complete": 3,
+            "expected_ids": 33,
+            "hit_at_5": 3,
+            "no_expected_cases": 0,
+            "retrieved_ids": 33,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "punctuation": {
+            "candidate_total": 1,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 1,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 1,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "punctuation_only": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "reordered": {
+            "candidate_total": 12,
+            "cases": 2,
+            "cases_with_expected": 2,
+            "complete": 2,
+            "expected_ids": 12,
+            "hit_at_5": 2,
+            "no_expected_cases": 0,
+            "retrieved_ids": 12,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "short_number": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "substitution": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "suffix_only": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "transposition": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "two_characters": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "unrelated_company": {
+            "candidate_total": 0,
+            "cases": 3,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 3,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "whitespace": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "wrong_valid_number": {
+            "candidate_total": 1,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 1,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 1,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          }
+        },
+        "complete_positive_queries": {
+          "denominator": 1609,
+          "numerator": 1609,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 600,
+          "numerator": 600,
+          "rate": 1.0
+        },
+        "exact_former_coverage": {
+          "denominator": 90,
+          "numerator": 90,
+          "rate": 1.0
+        },
+        "exact_number_top1": {
+          "denominator": 600,
+          "numerator": 600,
+          "rate": 1.0
+        },
+        "examples": {
+          "ranking_late": [
+            {
+              "acceptable": [
+                "U13791DL2006PTC170418",
+                "U28346DL1997PTC181789",
+                "U28442KL2011PTC148635",
+                "U49872DL1994PTC140004",
+                "U54574UP2006PTC170692",
+                "U87565DL2019PTC164938",
+                "U93577TG2008PTC167267"
+              ],
+              "category": "omission",
+              "eligible_candidates": 9,
+              "expected": [
+                "U53131KA2023PTC103014",
+                "U86183KA1989PTC120002"
+              ],
+              "expected_state": null,
+              "filters": {},
+              "id": "B-0005",
+              "intent": "Recall brand, geography and legal suffix but omit the industry",
+              "query": "Falconry India Private Limited",
+              "returned": [
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Packaging India Private Limited"
+                    }
+                  ],
+                  "number": "U13791DL2006PTC170418"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Software India Private Limited"
+                    }
+                  ],
+                  "number": "U28346DL1997PTC181789"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Logistics India Private Limited"
+                    }
+                  ],
+                  "number": "U28442KL2011PTC148635"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Logistics India Private Limited"
+                    }
+                  ],
+                  "number": "U49872DL1994PTC140004"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Healthcare India Private Limited"
+                    }
+                  ],
+                  "number": "U53131KA2023PTC103014"
+                }
+              ],
+              "state": "results",
+              "unfiltered_candidates": 9
+            }
+          ]
+        },
+        "expected_field_evidence": {
+          "denominator": 1883,
+          "numerator": 1883,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 373,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "filter_inclusions": {
+          "denominator": 380,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "hit_at_1": {
+          "denominator": 1609,
+          "numerator": 1603,
+          "rate": 0.996271
+        },
+        "hit_at_3": {
+          "denominator": 1609,
+          "numerator": 1608,
+          "rate": 0.999378
+        },
+        "hit_at_5": {
+          "denominator": 1609,
+          "numerator": 1609,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 1633,
+          "numerator": 170,
+          "rate": 0.104103
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 27,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_candidates": 1.406,
+        "misleading_explanations": {
+          "denominator": 2298,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 1439,
+          "numerator": 1436.5,
+          "rate": 0.998263
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 127,
+          "numerator": 127,
+          "rate": 1.0
+        },
+        "negative_false_positives": {
+          "denominator": 24,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 27,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "precision_at_1": {
+          "denominator": 1609,
+          "numerator": 1604,
+          "rate": 0.996892
+        },
+        "precision_at_3": {
+          "denominator": 2104,
+          "numerator": 1831,
+          "rate": 0.870247
+        },
+        "precision_at_5": {
+          "denominator": 2208,
+          "numerator": 1863,
+          "rate": 0.84375
+        },
+        "queries": 1633,
+        "ranking_failure": {
+          "denominator": 1845,
+          "numerator": 1,
+          "rate": 0.000542
+        },
+        "recall_at_1": {
+          "denominator": 1609,
+          "numerator": 1507.5607142857136,
+          "rate": 0.936955
+        },
+        "recall_at_3": {
+          "denominator": 1609,
+          "numerator": 1600.6821428571425,
+          "rate": 0.99483
+        },
+        "recall_at_5": {
+          "denominator": 1609,
+          "numerator": 1607.1369047619048,
+          "rate": 0.998842
+        },
+        "retrieval_failure": {
+          "denominator": 1883,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 52,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "unsupported_exact_explanations": 0
+      },
+      "development": {
+        "ambiguous_complete_coverage": {
+          "denominator": 10,
+          "numerator": 10,
+          "rate": 1.0
+        },
+        "complete_positive_queries": {
+          "denominator": 96,
+          "numerator": 96,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_former_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_number_top1": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "expected_field_evidence": {
+          "denominator": 151,
+          "numerator": 151,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "filter_inclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "hit_at_1": {
+          "denominator": 96,
+          "numerator": 90,
+          "rate": 0.9375
+        },
+        "hit_at_3": {
+          "denominator": 96,
+          "numerator": 95,
+          "rate": 0.989583
+        },
+        "hit_at_5": {
+          "denominator": 96,
+          "numerator": 96,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 96,
+          "numerator": 10,
+          "rate": 0.104167
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_candidates": 2.2292,
+        "misleading_explanations": {
+          "denominator": 216,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 86,
+          "numerator": 83.5,
+          "rate": 0.97093
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 86,
+          "numerator": 86,
+          "rate": 1.0
+        },
+        "negative_false_positives": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "precision_at_1": {
+          "denominator": 96,
+          "numerator": 91,
+          "rate": 0.947917
+        },
+        "precision_at_3": {
+          "denominator": 120,
+          "numerator": 115,
+          "rate": 0.958333
+        },
+        "precision_at_5": {
+          "denominator": 137,
+          "numerator": 131,
+          "rate": 0.956204
+        },
+        "queries": 96,
+        "ranking_failure": {
+          "denominator": 113,
+          "numerator": 1,
+          "rate": 0.00885
+        },
+        "recall_at_1": {
+          "denominator": 96,
+          "numerator": 82.92738095238096,
+          "rate": 0.863827
+        },
+        "recall_at_3": {
+          "denominator": 96,
+          "numerator": 91.28214285714286,
+          "rate": 0.950856
+        },
+        "recall_at_5": {
+          "denominator": 96,
+          "numerator": 94.13690476190476,
+          "rate": 0.980593
+        },
+        "retrieval_failure": {
+          "denominator": 151,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "unsupported_exact_explanations": 0
+      },
+      "exhaustive": {
+        "ambiguous_complete_coverage": {
+          "denominator": 160,
+          "numerator": 160,
+          "rate": 1.0
+        },
+        "complete_positive_queries": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 600,
+          "numerator": 600,
+          "rate": 1.0
+        },
+        "exact_former_coverage": {
+          "denominator": 90,
+          "numerator": 90,
+          "rate": 1.0
+        },
+        "exact_number_top1": {
+          "denominator": 600,
+          "numerator": 600,
+          "rate": 1.0
+        },
+        "expected_field_evidence": {
+          "denominator": 1663,
+          "numerator": 1663,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 373,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "filter_inclusions": {
+          "denominator": 380,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "hit_at_1": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "hit_at_3": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "hit_at_5": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 1444,
+          "numerator": 160,
+          "rate": 0.110803
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_candidates": 1.3906,
+        "misleading_explanations": {
+          "denominator": 2008,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 1284,
+          "numerator": 1284.0,
+          "rate": 1.0
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "negative_false_positives": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "precision_at_1": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "precision_at_3": {
+          "denominator": 1910,
+          "numerator": 1647,
+          "rate": 0.862304
+        },
+        "precision_at_5": {
+          "denominator": 1997,
+          "numerator": 1663,
+          "rate": 0.832749
+        },
+        "queries": 1444,
+        "ranking_failure": {
+          "denominator": 1663,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "recall_at_1": {
+          "denominator": 1444,
+          "numerator": 1355.6333333333325,
+          "rate": 0.938804
+        },
+        "recall_at_3": {
+          "denominator": 1444,
+          "numerator": 1440.4,
+          "rate": 0.997507
+        },
+        "recall_at_5": {
+          "denominator": 1444,
+          "numerator": 1444.0,
+          "rate": 1.0
+        },
+        "retrieval_failure": {
+          "denominator": 1663,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "unsupported_exact_explanations": 0
+      },
+      "held_back": {
+        "ambiguous_complete_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "complete_positive_queries": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_former_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_number_top1": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "expected_field_evidence": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "filter_inclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "hit_at_1": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "hit_at_3": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "hit_at_5": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 41,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_candidates": 1.122,
+        "misleading_explanations": {
+          "denominator": 46,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 41,
+          "numerator": 41.0,
+          "rate": 1.0
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "negative_false_positives": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "precision_at_1": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "precision_at_3": {
+          "denominator": 46,
+          "numerator": 41,
+          "rate": 0.891304
+        },
+        "precision_at_5": {
+          "denominator": 46,
+          "numerator": 41,
+          "rate": 0.891304
+        },
+        "queries": 41,
+        "ranking_failure": {
+          "denominator": 41,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "recall_at_1": {
+          "denominator": 41,
+          "numerator": 41.0,
+          "rate": 1.0
+        },
+        "recall_at_3": {
+          "denominator": 41,
+          "numerator": 41.0,
+          "rate": 1.0
+        },
+        "recall_at_5": {
+          "denominator": 41,
+          "numerator": 41.0,
+          "rate": 1.0
+        },
+        "retrieval_failure": {
+          "denominator": 41,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "unsupported_exact_explanations": 0
+      },
+      "safety": {
+        "ambiguous_complete_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "complete_positive_queries": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_former_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_number_top1": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "expected_field_evidence": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "filter_inclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "hit_at_1": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "hit_at_3": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "hit_at_5": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 52,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 27,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_candidates": 0.5385,
+        "misleading_explanations": {
+          "denominator": 28,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 28,
+          "numerator": 28.0,
+          "rate": 1.0
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "negative_false_positives": {
+          "denominator": 24,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 27,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "precision_at_1": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "precision_at_3": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "precision_at_5": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "queries": 52,
+        "ranking_failure": {
+          "denominator": 28,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "recall_at_1": {
+          "denominator": 28,
+          "numerator": 28.0,
+          "rate": 1.0
+        },
+        "recall_at_3": {
+          "denominator": 28,
+          "numerator": 28.0,
+          "rate": 1.0
+        },
+        "recall_at_5": {
+          "denominator": 28,
+          "numerator": 28.0,
+          "rate": 1.0
+        },
+        "retrieval_failure": {
+          "denominator": 28,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 52,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "unsupported_exact_explanations": 0
+      }
+    },
+    "production": {
+      "all": {
+        "ambiguous_complete_coverage": {
+          "denominator": 170,
+          "numerator": 170,
+          "rate": 1.0
+        },
+        "categories": {
+          "abbreviation": {
+            "candidate_total": 6,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 5,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 5,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "ambiguous_number_prefix": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "capitalization": {
+            "candidate_total": 6,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 4,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 4,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "deletion": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "empty": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "exact_name": {
+            "candidate_total": 1028,
+            "cases": 481,
+            "cases_with_expected": 481,
+            "complete": 481,
+            "expected_ids": 690,
+            "hit_at_5": 481,
+            "no_expected_cases": 0,
+            "retrieved_ids": 690,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "exact_number": {
+            "candidate_total": 600,
+            "cases": 600,
+            "cases_with_expected": 600,
+            "complete": 600,
+            "expected_ids": 600,
+            "hit_at_5": 600,
+            "no_expected_cases": 0,
+            "retrieved_ids": 600,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "filter_intersection": {
+            "candidate_total": 366,
+            "cases": 349,
+            "cases_with_expected": 349,
+            "complete": 349,
+            "expected_ids": 359,
+            "hit_at_5": 349,
+            "no_expected_cases": 0,
+            "retrieved_ids": 359,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "filter_state": {
+            "candidate_total": 10,
+            "cases": 10,
+            "cases_with_expected": 10,
+            "complete": 10,
+            "expected_ids": 10,
+            "hit_at_5": 10,
+            "no_expected_cases": 0,
+            "retrieved_ids": 10,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "filter_status": {
+            "candidate_total": 4,
+            "cases": 4,
+            "cases_with_expected": 4,
+            "complete": 4,
+            "expected_ids": 4,
+            "hit_at_5": 4,
+            "no_expected_cases": 0,
+            "retrieved_ids": 4,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "filtered_out": {
+            "candidate_total": 0,
+            "cases": 3,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 3,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "former_typo": {
+            "candidate_total": 5,
+            "cases": 2,
+            "cases_with_expected": 2,
+            "complete": 2,
+            "expected_ids": 5,
+            "hit_at_5": 2,
+            "no_expected_cases": 0,
+            "retrieved_ids": 5,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "generic_term": {
+            "candidate_total": 0,
+            "cases": 2,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 2,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_deletion": {
+            "candidate_total": 6,
+            "cases": 6,
+            "cases_with_expected": 6,
+            "complete": 6,
+            "expected_ids": 6,
+            "hit_at_5": 6,
+            "no_expected_cases": 0,
+            "retrieved_ids": 6,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_insertion": {
+            "candidate_total": 6,
+            "cases": 6,
+            "cases_with_expected": 6,
+            "complete": 6,
+            "expected_ids": 6,
+            "hit_at_5": 6,
+            "no_expected_cases": 0,
+            "retrieved_ids": 6,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_partial": {
+            "candidate_total": 3,
+            "cases": 3,
+            "cases_with_expected": 3,
+            "complete": 3,
+            "expected_ids": 3,
+            "hit_at_5": 3,
+            "no_expected_cases": 0,
+            "retrieved_ids": 3,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_substitution": {
+            "candidate_total": 6,
+            "cases": 6,
+            "cases_with_expected": 6,
+            "complete": 6,
+            "expected_ids": 6,
+            "hit_at_5": 6,
+            "no_expected_cases": 0,
+            "retrieved_ids": 6,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "id_transposition": {
+            "candidate_total": 6,
+            "cases": 6,
+            "cases_with_expected": 6,
+            "complete": 6,
+            "expected_ids": 6,
+            "hit_at_5": 6,
+            "no_expected_cases": 0,
+            "retrieved_ids": 6,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "incorrect_number": {
+            "candidate_total": 0,
+            "cases": 2,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 2,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "initials": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "insertion": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "long": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "malformed_number": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "multi_typo": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "nonsense": {
+            "candidate_total": 0,
+            "cases": 2,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 2,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "omission": {
+            "candidate_total": 9,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 2,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 2,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "one_character": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "other_field_overlap": {
+            "candidate_total": 65,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 1,
+            "unexpected_results": 1
+          },
+          "partial": {
+            "candidate_total": 5,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 5,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 5,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "prefix": {
+            "candidate_total": 33,
+            "cases": 3,
+            "cases_with_expected": 3,
+            "complete": 3,
+            "expected_ids": 33,
+            "hit_at_5": 3,
+            "no_expected_cases": 0,
+            "retrieved_ids": 33,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "punctuation": {
+            "candidate_total": 1,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 1,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 1,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "punctuation_only": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "reordered": {
+            "candidate_total": 12,
+            "cases": 2,
+            "cases_with_expected": 2,
+            "complete": 2,
+            "expected_ids": 12,
+            "hit_at_5": 2,
+            "no_expected_cases": 0,
+            "retrieved_ids": 12,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "short_number": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "substitution": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "suffix_only": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "transposition": {
+            "candidate_total": 27,
+            "cases": 25,
+            "cases_with_expected": 25,
+            "complete": 25,
+            "expected_ids": 25,
+            "hit_at_5": 25,
+            "no_expected_cases": 0,
+            "retrieved_ids": 25,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "two_characters": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "unrelated_company": {
+            "candidate_total": 0,
+            "cases": 3,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 3,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "whitespace": {
+            "candidate_total": 0,
+            "cases": 1,
+            "cases_with_expected": 0,
+            "complete": 0,
+            "expected_ids": 0,
+            "hit_at_5": 0,
+            "no_expected_cases": 1,
+            "retrieved_ids": 0,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          },
+          "wrong_valid_number": {
+            "candidate_total": 1,
+            "cases": 1,
+            "cases_with_expected": 1,
+            "complete": 1,
+            "expected_ids": 1,
+            "hit_at_5": 1,
+            "no_expected_cases": 0,
+            "retrieved_ids": 1,
+            "state_mismatches": 0,
+            "unexpected_results": 0
+          }
+        },
+        "complete_positive_queries": {
+          "denominator": 1609,
+          "numerator": 1609,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 600,
+          "numerator": 600,
+          "rate": 1.0
+        },
+        "exact_former_coverage": {
+          "denominator": 90,
+          "numerator": 90,
+          "rate": 1.0
+        },
+        "exact_number_top1": {
+          "denominator": 600,
+          "numerator": 600,
+          "rate": 1.0
+        },
+        "examples": {
+          "ranking_late": [
+            {
+              "acceptable": [
+                "U13791DL2006PTC170418",
+                "U28346DL1997PTC181789",
+                "U28442KL2011PTC148635",
+                "U49872DL1994PTC140004",
+                "U54574UP2006PTC170692",
+                "U87565DL2019PTC164938",
+                "U93577TG2008PTC167267"
+              ],
+              "category": "omission",
+              "eligible_candidates": 9,
+              "expected": [
+                "U53131KA2023PTC103014",
+                "U86183KA1989PTC120002"
+              ],
+              "expected_state": null,
+              "filters": {},
+              "id": "B-0005",
+              "intent": "Recall brand, geography and legal suffix but omit the industry",
+              "query": "Falconry India Private Limited",
+              "returned": [
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Packaging India Private Limited"
+                    }
+                  ],
+                  "number": "U13791DL2006PTC170418"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Software India Private Limited"
+                    }
+                  ],
+                  "number": "U28346DL1997PTC181789"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Logistics India Private Limited"
+                    }
+                  ],
+                  "number": "U28442KL2011PTC148635"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Logistics India Private Limited"
+                    }
+                  ],
+                  "number": "U49872DL1994PTC140004"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 1,
+                      "field": "current",
+                      "mode": "tokens",
+                      "value": "Falconry Healthcare India Private Limited"
+                    }
+                  ],
+                  "number": "U53131KA2023PTC103014"
+                }
+              ],
+              "state": "results",
+              "unfiltered_candidates": 9
+            }
+          ],
+          "state_mismatch": [
+            {
+              "acceptable": [],
+              "category": "other_field_overlap",
+              "eligible_candidates": 65,
+              "expected": [],
+              "expected_state": "refine",
+              "filters": {},
+              "id": "C-0052",
+              "intent": "Recall only the industry",
+              "query": "Healthcare",
+              "returned": [
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Yashodeep Healthcare (India) Private Limited"
+                    }
+                  ],
+                  "number": "U12678GJ2013PTC167952"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Chandika Healthcare Private Limited"
+                    }
+                  ],
+                  "number": "U17280KA2007PTC159458"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Sahyadriya Healthcare Private Limited"
+                    }
+                  ],
+                  "number": "U17981RJ2009PTC100822"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Devgiri Healthcare India Private Limited"
+                    }
+                  ],
+                  "number": "U23730KA2011PTC127126"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Indrayani Healthcare India Private Limited"
+                    }
+                  ],
+                  "number": "U23979UP2017PTC128770"
+                }
+              ],
+              "state": "results",
+              "unfiltered_candidates": 65
+            }
+          ],
+          "unexpected_result": [
+            {
+              "acceptable": [],
+              "category": "other_field_overlap",
+              "eligible_candidates": 65,
+              "expected": [],
+              "expected_state": "refine",
+              "filters": {},
+              "id": "C-0052",
+              "intent": "Recall only the industry",
+              "query": "Healthcare",
+              "returned": [
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Yashodeep Healthcare (India) Private Limited"
+                    }
+                  ],
+                  "number": "U12678GJ2013PTC167952"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Chandika Healthcare Private Limited"
+                    }
+                  ],
+                  "number": "U17280KA2007PTC159458"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Sahyadriya Healthcare Private Limited"
+                    }
+                  ],
+                  "number": "U17981RJ2009PTC100822"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Devgiri Healthcare India Private Limited"
+                    }
+                  ],
+                  "number": "U23730KA2011PTC127126"
+                },
+                {
+                  "evidence": [
+                    {
+                      "distance": 0,
+                      "field": "current",
+                      "mode": "partial",
+                      "value": "Indrayani Healthcare India Private Limited"
+                    }
+                  ],
+                  "number": "U23979UP2017PTC128770"
+                }
+              ],
+              "state": "results",
+              "unfiltered_candidates": 65
+            }
+          ]
+        },
+        "expected_field_evidence": {
+          "denominator": 1883,
+          "numerator": 1883,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 373,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "filter_inclusions": {
+          "denominator": 380,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "hit_at_1": {
+          "denominator": 1609,
+          "numerator": 1603,
+          "rate": 0.996271
+        },
+        "hit_at_3": {
+          "denominator": 1609,
+          "numerator": 1608,
+          "rate": 0.999378
+        },
+        "hit_at_5": {
+          "denominator": 1609,
+          "numerator": 1609,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 1633,
+          "numerator": 170,
+          "rate": 0.104103
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 27,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_candidates": 1.4164,
+        "misleading_explanations": {
+          "denominator": 2314,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 1439,
+          "numerator": 1436.5,
+          "rate": 0.998263
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 127,
+          "numerator": 127,
+          "rate": 1.0
+        },
+        "negative_false_positives": {
+          "denominator": 24,
+          "numerator": 1,
+          "rate": 0.041667
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 27,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "precision_at_1": {
+          "denominator": 1609,
+          "numerator": 1604,
+          "rate": 0.996892
+        },
+        "precision_at_3": {
+          "denominator": 2104,
+          "numerator": 1831,
+          "rate": 0.870247
+        },
+        "precision_at_5": {
+          "denominator": 2208,
+          "numerator": 1863,
+          "rate": 0.84375
+        },
+        "queries": 1633,
+        "ranking_failure": {
+          "denominator": 1845,
+          "numerator": 1,
+          "rate": 0.000542
+        },
+        "recall_at_1": {
+          "denominator": 1609,
+          "numerator": 1507.5607142857136,
+          "rate": 0.936955
+        },
+        "recall_at_3": {
+          "denominator": 1609,
+          "numerator": 1600.6821428571425,
+          "rate": 0.99483
+        },
+        "recall_at_5": {
+          "denominator": 1609,
+          "numerator": 1607.1369047619048,
+          "rate": 0.998842
+        },
+        "retrieval_failure": {
+          "denominator": 1883,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 52,
+          "numerator": 1,
+          "rate": 0.019231
+        },
+        "unsupported_exact_explanations": 0
+      },
+      "development": {
+        "ambiguous_complete_coverage": {
+          "denominator": 10,
+          "numerator": 10,
+          "rate": 1.0
+        },
+        "complete_positive_queries": {
+          "denominator": 96,
+          "numerator": 96,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_former_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_number_top1": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "expected_field_evidence": {
+          "denominator": 151,
+          "numerator": 151,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "filter_inclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "hit_at_1": {
+          "denominator": 96,
+          "numerator": 90,
+          "rate": 0.9375
+        },
+        "hit_at_3": {
+          "denominator": 96,
+          "numerator": 95,
+          "rate": 0.989583
+        },
+        "hit_at_5": {
+          "denominator": 96,
+          "numerator": 96,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 96,
+          "numerator": 10,
+          "rate": 0.104167
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_candidates": 1.7292,
+        "misleading_explanations": {
+          "denominator": 166,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 86,
+          "numerator": 83.5,
+          "rate": 0.97093
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 86,
+          "numerator": 86,
+          "rate": 1.0
+        },
+        "negative_false_positives": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "precision_at_1": {
+          "denominator": 96,
+          "numerator": 91,
+          "rate": 0.947917
+        },
+        "precision_at_3": {
+          "denominator": 120,
+          "numerator": 115,
+          "rate": 0.958333
+        },
+        "precision_at_5": {
+          "denominator": 137,
+          "numerator": 131,
+          "rate": 0.956204
+        },
+        "queries": 96,
+        "ranking_failure": {
+          "denominator": 113,
+          "numerator": 1,
+          "rate": 0.00885
+        },
+        "recall_at_1": {
+          "denominator": 96,
+          "numerator": 82.92738095238096,
+          "rate": 0.863827
+        },
+        "recall_at_3": {
+          "denominator": 96,
+          "numerator": 91.28214285714286,
+          "rate": 0.950856
+        },
+        "recall_at_5": {
+          "denominator": 96,
+          "numerator": 94.13690476190476,
+          "rate": 0.980593
+        },
+        "retrieval_failure": {
+          "denominator": 151,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "unsupported_exact_explanations": 0
+      },
+      "exhaustive": {
+        "ambiguous_complete_coverage": {
+          "denominator": 160,
+          "numerator": 160,
+          "rate": 1.0
+        },
+        "complete_positive_queries": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 600,
+          "numerator": 600,
+          "rate": 1.0
+        },
+        "exact_former_coverage": {
+          "denominator": 90,
+          "numerator": 90,
+          "rate": 1.0
+        },
+        "exact_number_top1": {
+          "denominator": 600,
+          "numerator": 600,
+          "rate": 1.0
+        },
+        "expected_field_evidence": {
+          "denominator": 1663,
+          "numerator": 1663,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 373,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "filter_inclusions": {
+          "denominator": 380,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "hit_at_1": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "hit_at_3": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "hit_at_5": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 1444,
+          "numerator": 160,
+          "rate": 0.110803
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_candidates": 1.3906,
+        "misleading_explanations": {
+          "denominator": 2008,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 1284,
+          "numerator": 1284.0,
+          "rate": 1.0
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "negative_false_positives": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "precision_at_1": {
+          "denominator": 1444,
+          "numerator": 1444,
+          "rate": 1.0
+        },
+        "precision_at_3": {
+          "denominator": 1910,
+          "numerator": 1647,
+          "rate": 0.862304
+        },
+        "precision_at_5": {
+          "denominator": 1997,
+          "numerator": 1663,
+          "rate": 0.832749
+        },
+        "queries": 1444,
+        "ranking_failure": {
+          "denominator": 1663,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "recall_at_1": {
+          "denominator": 1444,
+          "numerator": 1355.6333333333325,
+          "rate": 0.938804
+        },
+        "recall_at_3": {
+          "denominator": 1444,
+          "numerator": 1440.4,
+          "rate": 0.997507
+        },
+        "recall_at_5": {
+          "denominator": 1444,
+          "numerator": 1444.0,
+          "rate": 1.0
+        },
+        "retrieval_failure": {
+          "denominator": 1663,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "unsupported_exact_explanations": 0
+      },
+      "held_back": {
+        "ambiguous_complete_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "complete_positive_queries": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_former_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_number_top1": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "expected_field_evidence": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "filter_inclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "hit_at_1": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "hit_at_3": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "hit_at_5": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 41,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_candidates": 1.122,
+        "misleading_explanations": {
+          "denominator": 46,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 41,
+          "numerator": 41.0,
+          "rate": 1.0
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "negative_false_positives": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "precision_at_1": {
+          "denominator": 41,
+          "numerator": 41,
+          "rate": 1.0
+        },
+        "precision_at_3": {
+          "denominator": 46,
+          "numerator": 41,
+          "rate": 0.891304
+        },
+        "precision_at_5": {
+          "denominator": 46,
+          "numerator": 41,
+          "rate": 0.891304
+        },
+        "queries": 41,
+        "ranking_failure": {
+          "denominator": 41,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "recall_at_1": {
+          "denominator": 41,
+          "numerator": 41.0,
+          "rate": 1.0
+        },
+        "recall_at_3": {
+          "denominator": 41,
+          "numerator": 41.0,
+          "rate": 1.0
+        },
+        "recall_at_5": {
+          "denominator": 41,
+          "numerator": 41.0,
+          "rate": 1.0
+        },
+        "retrieval_failure": {
+          "denominator": 41,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "unsupported_exact_explanations": 0
+      },
+      "safety": {
+        "ambiguous_complete_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "complete_positive_queries": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "duplicate_results": 0,
+        "exact_current_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_former_coverage": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "exact_number_top1": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "expected_field_evidence": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "filter_exclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "filter_inclusions": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "hit_at_1": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "hit_at_3": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "hit_at_5": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "identity_ambiguity": {
+          "denominator": 52,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "incorrect_identifier_suggestions": {
+          "denominator": 27,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_candidates": 1.7885,
+        "misleading_explanations": {
+          "denominator": 94,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mrr_single_intent": {
+          "denominator": 28,
+          "numerator": 28.0,
+          "rate": 1.0
+        },
+        "name_typo_hit_at_5": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "negative_false_positives": {
+          "denominator": 24,
+          "numerator": 1,
+          "rate": 0.041667
+        },
+        "overconfident_identifier_suggestions": {
+          "denominator": 27,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "precision_at_1": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "precision_at_3": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "precision_at_5": {
+          "denominator": 28,
+          "numerator": 28,
+          "rate": 1.0
+        },
+        "queries": 52,
+        "ranking_failure": {
+          "denominator": 28,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "recall_at_1": {
+          "denominator": 28,
+          "numerator": 28.0,
+          "rate": 1.0
+        },
+        "recall_at_3": {
+          "denominator": 28,
+          "numerator": 28.0,
+          "rate": 1.0
+        },
+        "recall_at_5": {
+          "denominator": 28,
+          "numerator": 28.0,
+          "rate": 1.0
+        },
+        "retrieval_failure": {
+          "denominator": 28,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "state_mismatch": {
+          "denominator": 52,
+          "numerator": 1,
+          "rate": 0.019231
+        },
+        "unsupported_exact_explanations": 0
+      }
+    }
+  },
+  "data": {
+    "build_bytes": 175158,
+    "current": 600,
+    "fields": 4200,
+    "former": 90,
+    "numbers": 600,
+    "source_sha256": "fad7d590ec092e0fd3c67a2cd499b39f7e7a84906cfc5357fde6277b1a572e09"
+  },
+  "distribution": {
+    "closest_examples": [
+      [
+        6,
+        "U11134TN2000PTC130551",
+        "U51131TN2014PTC120550"
+      ],
+      [
+        6,
+        "U20168UP2022PTC176172",
+        "U70567UP2022PTC176720"
+      ],
+      [
+        6,
+        "U28050GJ2000PTC178227",
+        "U68150GJ2015PTC138223"
+      ],
+      [
+        6,
+        "U28442KL2011PTC148635",
+        "U77445KL2011PTC134935"
+      ],
+      [
+        6,
+        "U43191KA2020PTC101644",
+        "U53131KA2023PTC103014"
+      ],
+      [
+        6,
+        "U49853GJ1988PTC142196",
+        "U49858GJ1988PTC107672"
+      ]
+    ],
+    "hamming": {
+      "6": 9,
+      "7": 85,
+      "8": 443,
+      "9": 1754,
+      "10": 5718,
+      "11": 14191,
+      "12": 26705,
+      "13": 36413,
+      "14": 35421,
+      "15": 30480,
+      "16": 22970,
+      "17": 5511
+    },
+    "lengths": {
+      "21": 600
+    },
+    "min_hamming": 6,
+    "pairs": 179700,
+    "prefixes": {
+      "2": {
+        "ambiguous": 9,
+        "example": "U4",
+        "groups": 9,
+        "max_candidates": 76
+      },
+      "4": {
+        "ambiguous": 128,
+        "example": "U111",
+        "groups": 440,
+        "max_candidates": 4
+      },
+      "6": {
+        "ambiguous": 0,
+        "example": "U10105",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "8": {
+        "ambiguous": 0,
+        "example": "U10105KL",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "10": {
+        "ambiguous": 0,
+        "example": "U10105KL20",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "12": {
+        "ambiguous": 0,
+        "example": "U10105KL2018",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "14": {
+        "ambiguous": 0,
+        "example": "U10105KL2018PL",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "16": {
+        "ambiguous": 0,
+        "example": "U10105KL2018PLC1",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "19": {
+        "ambiguous": 0,
+        "example": "U10105KL2018PLC1376",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "20": {
+        "ambiguous": 0,
+        "example": "U10105KL2018PLC13767",
+        "groups": 600,
+        "max_candidates": 1
+      }
+    },
+    "shared_one_deletion_count": 0,
+    "shared_one_deletion_examples": {},
+    "single_adjacent_swap_pairs": 0,
+    "two_substitution_midpoints": []
+  },
+  "edges": {
+    "differences": [
+      {
+        "classification": "previously unidentified experimental limitation: non-ASCII casefold",
+        "production": {
+          "hits": [
+            {
+              "evidence": [
+                {
+                  "distance": 1,
+                  "field": "former",
+                  "mode": "approximate_name",
+                  "original": "Everline Foods Pvt Ltd"
+                }
+              ],
+              "number": "U91543WB1991PTC100411"
+            }
+          ],
+          "state": "results",
+          "unfilteredCount": 1
+        },
+        "python": {
+          "hits": [
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "exact",
+                  "original": "Everline Foods Pvt Ltd"
+                }
+              ],
+              "number": "U91543WB1991PTC100411"
+            }
+          ],
+          "state": "results",
+          "unfilteredCount": 1
+        },
+        "query": "Everline Foodſ Pvt Ltd"
+      },
+      {
+        "classification": "previously unidentified experimental limitation: punctuation before digit run",
+        "production": {
+          "hits": [],
+          "state": "invalid_identifier",
+          "unfilteredCount": 0
+        },
+        "python": {
+          "hits": [],
+          "state": "no_match",
+          "unfilteredCount": 0
+        },
+        "query": "U-53131KA2023PTC103014"
+      }
+    ],
+    "distance_checks": 262,
+    "distance_failures": [],
+    "invalid_request_rejections": 4,
+    "probes": 27
+  },
+  "fixture_sha256": "090b46ffc9d0d4b0aca3c5ef2b2b9798ee2d5c468c888d02aed135c89699dc15",
+  "gates": {
+    "business": true,
+    "edges": true,
+    "identifiers": true,
+    "invariants": true,
+    "parity": true,
+    "source": true,
+    "supplement_recovery": true,
+    "supplement_safety": true
+  },
+  "identifiers": {
+    "below_11": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "deletion": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "eligible_approx": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "exact": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "filtered_approx": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "filtered_exact": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "filtered_prefix": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "insertion": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "long_23": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "lowercase": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "malformed": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "other_valid": {
+      "checks": 1,
+      "examples": [],
+      "failures": 0
+    },
+    "prefix_12": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "prefix_14": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "prefix_20": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "short_damaged_19": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "substitution": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "synthetic_collision": {
+      "checks": 6,
+      "examples": [],
+      "failures": 0
+    },
+    "transposition": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "two_errors": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    },
+    "unrelated": {
+      "checks": 2,
+      "examples": [],
+      "failures": 0
+    },
+    "whitespace": {
+      "checks": 600,
+      "examples": [],
+      "failures": 0
+    }
+  },
+  "invariants": {
+    "INV-01": {
+      "counterexamples": [],
+      "executed": 1444,
+      "violations": 0
+    },
+    "INV-02": {
+      "counterexamples": [],
+      "executed": 4899,
+      "violations": 0
+    },
+    "INV-03": {
+      "counterexamples": [],
+      "executed": 366,
+      "violations": 0
+    },
+    "INV-04": {
+      "counterexamples": [],
+      "executed": 170,
+      "violations": 0
+    },
+    "INV-05": {
+      "counterexamples": [],
+      "executed": 41,
+      "same_record": 12,
+      "violations": 0
+    },
+    "INV-06": {
+      "counterexamples": [],
+      "executed": 1447,
+      "forced_pairs": [
+        {
+          "exact": {
+            "evidence": [
+              {
+                "distance": 0,
+                "field": "current",
+                "mode": "exact",
+                "original": "Aarohan Infra India Private Limited"
+              }
+            ],
+            "number": "U63509RJ2008PTC123427"
+          },
+          "query": "Aarohan Infra India Private Limited",
+          "weaker": {
+            "evidence": [
+              {
+                "distance": 2,
+                "field": "current",
+                "mode": "approximate_name",
+                "original": "Aarohan Infra (India) Private Limited"
+              }
+            ],
+            "number": "U81513WB1996PTC161102"
+          }
+        },
+        {
+          "exact": {
+            "evidence": [
+              {
+                "distance": 0,
+                "field": "current",
+                "mode": "exact",
+                "original": "Everline Textiles India Private Limited"
+              }
+            ],
+            "number": "U61171KL2018PTC156718"
+          },
+          "query": "Everline Textiles India Private Limited",
+          "weaker": {
+            "evidence": [
+              {
+                "distance": 2,
+                "field": "current",
+                "mode": "approximate_name",
+                "original": "Everline Textiles (India) Private Limited"
+              }
+            ],
+            "number": "U60933GJ1991PTC175213"
+          }
+        },
+        {
+          "exact": {
+            "evidence": [
+              {
+                "distance": 0,
+                "field": "current",
+                "mode": "exact",
+                "original": "Indrayani Packaging (India) Private Limited"
+              }
+            ],
+            "number": "U89691DL2001PTC106302"
+          },
+          "query": "Indrayani Packaging (India) Private Limited",
+          "weaker": {
+            "evidence": [
+              {
+                "distance": 2,
+                "field": "current",
+                "mode": "approximate_name",
+                "original": "Indrayani Packaging India Private Limited"
+              }
+            ],
+            "number": "U80723TN2002PTC165623"
+          }
+        }
+      ],
+      "violations": 0
+    }
+  },
+  "parity": {
+    "cases": 1633,
+    "differences": {
+      "B-0003": {
+        "classification": "approved intentional difference",
+        "first_differing_rank": 25,
+        "production": {
+          "correction": null,
+          "exactEligible": 0,
+          "exactTotal": 0,
+          "hits": [
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Agro India Private Limited"
+                }
+              ],
+              "number": "U12898WB2018PTC135209"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Infra Private Limited"
+                }
+              ],
+              "number": "U18004TN2023PTC141237"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Logistics India Private Limited"
+                }
+              ],
+              "number": "U20168UP2022PTC176172"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Packaging India Private Limited"
+                }
+              ],
+              "number": "U26741RJ2019PTC146717"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Textiles India Private Limited"
+                }
+              ],
+              "number": "U27176KA1989PTC131921"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Trading Private Limited"
+                }
+              ],
+              "number": "U28700RJ2014PTC163705"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Healthcare Private Limited"
+                }
+              ],
+              "number": "U29988TG1989PTC117262"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Foods India Private Limited"
+                }
+              ],
+              "number": "U30258TG2003PTC141100"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Steels Private Limited"
+                }
+              ],
+              "number": "U33749TN1987PTC162198"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Textiles Private Limited"
+                }
+              ],
+              "number": "U46570DL2021PTC171377"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Steels India Private Limited"
+                }
+              ],
+              "number": "U49748UP2014PTC119317"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Chemicals Limited"
+                }
+              ],
+              "number": "U50278KA2022PLC117125"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Healthcare Private Limited"
+                }
+              ],
+              "number": "U53158WB1994PTC171788"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Software Private Limited"
+                }
+              ],
+              "number": "U53223KL1998PTC139182"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Steels Private Limited"
+                }
+              ],
+              "number": "U59928MH2024PTC157540"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Infra Private Limited"
+                }
+              ],
+              "number": "U67470KL2012PTC111371"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Chemicals India Private Limited"
+                }
+              ],
+              "number": "U69587KA1997PTC128907"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Infra (India) Limited"
+                }
+              ],
+              "number": "U75355DL2019PLC103562"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Textiles Private Limited"
+                }
+              ],
+              "number": "U83978KL2015PTC168774"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Trading India Limited"
+                }
+              ],
+              "number": "U84345TG1997PLC146306"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Steels Limited"
+                }
+              ],
+              "number": "U87799RJ2020PLC131784"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Trading Limited"
+                }
+              ],
+              "number": "U96644TG2011PLC145073"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "prefix",
+                  "original": "Girnar Foods Pvt Ltd"
+                }
+              ],
+              "number": "U17177GJ1985PTC173980"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "prefix",
+                  "original": "Girnar Chemicals Private Limited"
+                }
+              ],
+              "number": "U49872DL1994PTC140004"
+            }
+          ],
+          "state": "results",
+          "unfilteredCount": 24
+        },
+        "python": {
+          "hits": [
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Agro India Private Limited"
+                }
+              ],
+              "number": "U12898WB2018PTC135209"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Infra Private Limited"
+                }
+              ],
+              "number": "U18004TN2023PTC141237"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Logistics India Private Limited"
+                }
+              ],
+              "number": "U20168UP2022PTC176172"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Packaging India Private Limited"
+                }
+              ],
+              "number": "U26741RJ2019PTC146717"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Textiles India Private Limited"
+                }
+              ],
+              "number": "U27176KA1989PTC131921"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Trading Private Limited"
+                }
+              ],
+              "number": "U28700RJ2014PTC163705"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Healthcare Private Limited"
+                }
+              ],
+              "number": "U29988TG1989PTC117262"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Foods India Private Limited"
+                }
+              ],
+              "number": "U30258TG2003PTC141100"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Steels Private Limited"
+                }
+              ],
+              "number": "U33749TN1987PTC162198"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Textiles Private Limited"
+                }
+              ],
+              "number": "U46570DL2021PTC171377"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Steels India Private Limited"
+                }
+              ],
+              "number": "U49748UP2014PTC119317"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Chemicals Limited"
+                }
+              ],
+              "number": "U50278KA2022PLC117125"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Healthcare Private Limited"
+                }
+              ],
+              "number": "U53158WB1994PTC171788"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Software Private Limited"
+                }
+              ],
+              "number": "U53223KL1998PTC139182"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Steels Private Limited"
+                }
+              ],
+              "number": "U59928MH2024PTC157540"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Infra Private Limited"
+                }
+              ],
+              "number": "U67470KL2012PTC111371"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Chemicals India Private Limited"
+                }
+              ],
+              "number": "U69587KA1997PTC128907"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Infra (India) Limited"
+                }
+              ],
+              "number": "U75355DL2019PLC103562"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Textiles Private Limited"
+                }
+              ],
+              "number": "U83978KL2015PTC168774"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Trading India Limited"
+                }
+              ],
+              "number": "U84345TG1997PLC146306"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Steels Limited"
+                }
+              ],
+              "number": "U87799RJ2020PLC131784"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "prefix",
+                  "original": "Girnar Trading Limited"
+                }
+              ],
+              "number": "U96644TG2011PLC145073"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "prefix",
+                  "original": "Girnar Foods Pvt Ltd"
+                }
+              ],
+              "number": "U17177GJ1985PTC173980"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "prefix",
+                  "original": "Girnar Chemicals Private Limited"
+                }
+              ],
+              "number": "U49872DL1994PTC140004"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Textiles Limited"
+                }
+              ],
+              "number": "U13715WB2013PLC106028"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Trading Private Limited"
+                }
+              ],
+              "number": "U15982MH2003PTC128633"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Steels India Private Limited"
+                }
+              ],
+              "number": "U17006TN2015PTC180967"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Agro India Private Limited"
+                }
+              ],
+              "number": "U18346GJ2013PTC126030"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Packaging India Private Limited"
+                }
+              ],
+              "number": "U19841WB2015PTC105480"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Textiles Limited"
+                }
+              ],
+              "number": "U21877DL1996PLC154115"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Logistics Private Limited"
+                }
+              ],
+              "number": "U22407TN1988PTC121509"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Healthcare India Private Limited"
+                }
+              ],
+              "number": "U23730KA2011PTC127126"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Electricals Private Limited"
+                }
+              ],
+              "number": "U24572WB2003PTC170966"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Trading Limited"
+                }
+              ],
+              "number": "U32248DL2004PLC134661"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Infra Private Limited"
+                }
+              ],
+              "number": "U32719MH1985PTC157951"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Agro Private Limited"
+                }
+              ],
+              "number": "U36884MH2011PTC119728"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Steels Limited"
+                }
+              ],
+              "number": "U47416MH2018PLC172884"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Infra India Private Limited"
+                }
+              ],
+              "number": "U49388TG1992PTC168363"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Healthcare Private Limited"
+                }
+              ],
+              "number": "U49503GJ2005PTC178364"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Infra India Private Limited"
+                }
+              ],
+              "number": "U51131TN2014PTC120550"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Chemicals Private Limited"
+                }
+              ],
+              "number": "U52469TN2007PTC116303"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Chemicals Private Limited"
+                }
+              ],
+              "number": "U53599GJ2003PTC105617"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Agro India Private Limited"
+                },
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Nilgirica Healthcare Private Limited"
+                }
+              ],
+              "number": "U53987GJ2022PTC151101"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Packaging Private Limited"
+                }
+              ],
+              "number": "U56181UP1985PTC179871"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Infra Private Limited"
+                }
+              ],
+              "number": "U57268TN2013PTC125482"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Healthcare India Limited"
+                }
+              ],
+              "number": "U57420DL2017PLC108768"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Software Private Limited"
+                }
+              ],
+              "number": "U58578KA1989PTC136031"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Agro India Limited"
+                }
+              ],
+              "number": "U62464DL2024PLC108631"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Textiles India Limited"
+                }
+              ],
+              "number": "U62601MH2000PLC118221"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Textiles Private Limited"
+                }
+              ],
+              "number": "U63084KA1992PTC113563"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Healthcare Private Limited"
+                }
+              ],
+              "number": "U65809MH2001PTC150964"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Agro Private Limited"
+                }
+              ],
+              "number": "U68945UP1997PTC109727"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Healthcare India Limited"
+                }
+              ],
+              "number": "U72868GJ2008PLC181926"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Trading India Private Limited"
+                }
+              ],
+              "number": "U72894GJ2012PTC144251"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Chemicals Private Limited"
+                }
+              ],
+              "number": "U82121TN2018PTC174117"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Agro Private Limited"
+                }
+              ],
+              "number": "U83523UP2008PTC136853"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Foods Private Limited"
+                }
+              ],
+              "number": "U84331KA1987PTC148498"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Packaging Private Limited"
+                }
+              ],
+              "number": "U85016WB1997PTC140689"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Foods Limited"
+                }
+              ],
+              "number": "U85618WB2013PLC102466"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Packaging Private Limited"
+                }
+              ],
+              "number": "U85803TG1991PTC109042"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Electricals Private Limited"
+                },
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Nilgirica Foods Private Limited"
+                }
+              ],
+              "number": "U89543RJ2020PTC122468"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Logistics India Private Limited"
+                }
+              ],
+              "number": "U91605KA2002PTC118358"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Textiles Private Limited"
+                }
+              ],
+              "number": "U93600GJ1999PTC133154"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Textiles Private Limited"
+                }
+              ],
+              "number": "U93631MH2005PTC109864"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Packaging Private Limited"
+                }
+              ],
+              "number": "U94639MH2013PTC158636"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Chemicals Private Limited"
+                }
+              ],
+              "number": "U97758MH2006PTC122331"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Chemicals Private Limited"
+                }
+              ],
+              "number": "U99128UP1986PTC150553"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Infra Private Limited"
+                }
+              ],
+              "number": "U99924WB1995PTC116988"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Devgiri Software Pvt Ltd"
+                }
+              ],
+              "number": "U42433UP1990PTC116029"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Devgiri Electricals Private Limited"
+                }
+              ],
+              "number": "U66355MH2003PTC146991"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Devgiri Chemicals Limited"
+                }
+              ],
+              "number": "U79601GJ1996PLC163431"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Nilgirica Logistics Private Limited"
+                }
+              ],
+              "number": "U87565DL2019PTC164938"
+            }
+          ],
+          "state": "results",
+          "unfilteredCount": 72
+        },
+        "query": "Gir"
+      },
+      "C-0052": {
+        "classification": "approved intentional difference",
+        "first_differing_rank": 1,
+        "production": {
+          "correction": null,
+          "exactEligible": 0,
+          "exactTotal": 0,
+          "hits": [
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Yashodeep Healthcare (India) Private Limited"
+                }
+              ],
+              "number": "U12678GJ2013PTC167952"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Chandika Healthcare Private Limited"
+                }
+              ],
+              "number": "U17280KA2007PTC159458"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Sahyadriya Healthcare Private Limited"
+                }
+              ],
+              "number": "U17981RJ2009PTC100822"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Healthcare India Private Limited"
+                }
+              ],
+              "number": "U23730KA2011PTC127126"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Indrayani Healthcare India Private Limited"
+                }
+              ],
+              "number": "U23979UP2017PTC128770"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Zephyrus Healthcare India Private Limited"
+                }
+              ],
+              "number": "U24696KA2011PTC105754"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Manthan Healthcare Private Limited"
+                }
+              ],
+              "number": "U25695RJ1996PTC134524"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Bluepeak Healthcare Private Limited"
+                }
+              ],
+              "number": "U26088TG2021PTC126852"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Rangoliya Healthcare Private Limited"
+                }
+              ],
+              "number": "U27372DL2018PTC146580"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Sahyadriya Healthcare Private Limited"
+                }
+              ],
+              "number": "U29020RJ1998PTC111234"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Zephyrus Healthcare India Private Limited"
+                }
+              ],
+              "number": "U29338KA2014PTC124523"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Girnar Healthcare Private Limited"
+                },
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Tarangini Healthcare Pvt Ltd"
+                }
+              ],
+              "number": "U29988TG1989PTC117262"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Udayan Healthcare Private Limited"
+                }
+              ],
+              "number": "U31713TG2013PTC153841"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Orchidale Healthcare India Private Limited"
+                }
+              ],
+              "number": "U33383KA2020PTC173843"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Udayan Healthcare Limited"
+                }
+              ],
+              "number": "U36867UP2001PLC136990"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Parvatiya Healthcare Private Limited"
+                }
+              ],
+              "number": "U37376DL1997PTC122742"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Udayan Healthcare Limited"
+                }
+              ],
+              "number": "U42279DL2015PLC104384"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Everline Healthcare Private Limited"
+                }
+              ],
+              "number": "U42594TN2009PTC114933"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Vasundhra Healthcare India Private Limited"
+                }
+              ],
+              "number": "U43824KA2019PTC172473"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Jaldhara Healthcare Private Limited"
+                }
+              ],
+              "number": "U44194RJ1995PTC142881"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Rangoliya Healthcare Private Limited"
+                }
+              ],
+              "number": "U45965TN1987PTC103836"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Healthcare Private Limited"
+                }
+              ],
+              "number": "U49503GJ2005PTC178364"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Rangoliya Healthcare India Private Limited"
+                }
+              ],
+              "number": "U50539TG2009PTC127674"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Vasundhra Healthcare India Private Limited"
+                }
+              ],
+              "number": "U51307DL2011PTC152060"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Falconry Healthcare India Private Limited"
+                }
+              ],
+              "number": "U53131KA2023PTC103014"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Girnar Healthcare Private Limited"
+                }
+              ],
+              "number": "U53158WB1994PTC171788"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Yashodeep Healthcare India Private Limited"
+                }
+              ],
+              "number": "U53191MH2017PTC167130"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Yashodeep Healthcare India Private Limited"
+                }
+              ],
+              "number": "U53389TG2014PTC159869"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Nilgirica Healthcare India Limited"
+                }
+              ],
+              "number": "U57420DL2017PLC108768"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Tarangini Healthcare Private Limited"
+                }
+              ],
+              "number": "U59649WB2003PTC144114"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Parvatiya Healthcare Private Limited"
+                }
+              ],
+              "number": "U62560GJ2000PTC147402"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Healthcare Private Limited"
+                }
+              ],
+              "number": "U65809MH2001PTC150964"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Jaldhara Healthcare Private Limited"
+                }
+              ],
+              "number": "U68183UP1994PTC132058"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Vasundhra Healthcare Private Limited"
+                }
+              ],
+              "number": "U69439KL2013PTC117536"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Yashodeep Healthcare Private Limited"
+                }
+              ],
+              "number": "U71724WB2016PTC157814"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Devgiri Healthcare India Limited"
+                }
+              ],
+              "number": "U72868GJ2008PLC181926"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Parvatiya Healthcare India Limited"
+                }
+              ],
+              "number": "U75574TN2011PLC169459"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Orchidale Healthcare India Private Limited"
+                }
+              ],
+              "number": "U76073DL2005PTC175898"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Indrayani Healthcare Private Limited"
+                }
+              ],
+              "number": "U76948MH1992PTC107398"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Udayan Healthcare Private Limited"
+                }
+              ],
+              "number": "U77644KL2022PTC152334"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Sahyadriya Healthcare Private Limited"
+                }
+              ],
+              "number": "U77904TG2017PTC148772"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Parvatiya Healthcare Limited"
+                }
+              ],
+              "number": "U79184TG2002PLC114522"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Vasundhra Healthcare Private Limited"
+                }
+              ],
+              "number": "U80635KL2019PTC169733"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Westbrooke Healthcare Private Limited"
+                }
+              ],
+              "number": "U84481UP1999PTC159184"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Indrayani Healthcare Private Limited"
+                }
+              ],
+              "number": "U85430KL1987PTC142059"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Falconry Healthcare India Private Limited"
+                }
+              ],
+              "number": "U86183KA1989PTC120002"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Lotusfield Healthcare Private Limited"
+                }
+              ],
+              "number": "U90022DL2017PTC126578"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Harbourly Healthcare India Limited"
+                }
+              ],
+              "number": "U92234UP1995PLC119454"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Zephyrus Healthcare India Private Limited"
+                }
+              ],
+              "number": "U93119GJ2020PTC148909"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Jaldhara Healthcare Private Limited"
+                }
+              ],
+              "number": "U93293UP1990PTC158225"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Zephyrus Healthcare Private Limited"
+                }
+              ],
+              "number": "U94503KA2024PTC130140"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Quillon Healthcare Private Limited"
+                }
+              ],
+              "number": "U97647KA2016PTC115892"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "current",
+                  "mode": "partial",
+                  "original": "Quillon Healthcare Private Limited"
+                }
+              ],
+              "number": "U97677WB2009PTC112604"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Jaldhara Healthcare Private Limited"
+                }
+              ],
+              "number": "U18346GJ2013PTC126030"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Westbrooke Healthcare Private Limited"
+                }
+              ],
+              "number": "U19826UP2022PTC129318"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Indrayani Healthcare Private Limited"
+                }
+              ],
+              "number": "U24017WB2005PTC127948"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Indrayani Healthcare Private Limited"
+                }
+              ],
+              "number": "U28050GJ2000PTC178227"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Vasundhra Healthcare Private Limited"
+                }
+              ],
+              "number": "U42723KL2017PTC114385"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Nilgirica Healthcare Private Limited"
+                }
+              ],
+              "number": "U53987GJ2022PTC151101"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Manthan Healthcare Pvt Ltd"
+                }
+              ],
+              "number": "U56181UP1985PTC179871"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Lotusfield Healthcare Pvt Ltd"
+                }
+              ],
+              "number": "U60065GJ2012PTC149868"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Jaldhara Healthcare Limited"
+                }
+              ],
+              "number": "U71702UP2017PLC170144"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Udayan Healthcare Limited"
+                }
+              ],
+              "number": "U86586MH2014PLC102740"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Lotusfield Healthcare Pvt Ltd"
+                }
+              ],
+              "number": "U95186RJ1992PTC115207"
+            },
+            {
+              "evidence": [
+                {
+                  "distance": 0,
+                  "field": "former",
+                  "mode": "partial",
+                  "original": "Parvatiya Healthcare Limited"
+                }
+              ],
+              "number": "U98966KA1996PLC120413"
+            }
+          ],
+          "state": "results",
+          "unfilteredCount": 65
+        },
+        "python": {
+          "hits": [],
+          "state": "refine",
+          "unfilteredCount": 0
+        },
+        "query": "Healthcare"
+      }
+    },
+    "frozen_sha256": "c54f198cbcfff27107c2a4f03f20438b7476966e21757a46f006c312b86f3485",
+    "identical": 1631,
+    "independent_exact_counts": 1633,
+    "new_phrase_offers": [],
+    "production_equivalent_fields_sha256": "8622356ade60cb71c8c293072a515183179af53b2f90f9edcb727c5d3d5b2c69",
+    "unexplained": []
+  },
+  "permutations": {
+    "1907": {
+      "checks": 1633,
+      "failures": [],
+      "spellingFailures": []
+    },
+    "741": {
+      "checks": 1633,
+      "failures": [],
+      "spellingFailures": []
+    },
+    "reverse": {
+      "checks": 1633,
+      "failures": [],
+      "spellingFailures": []
+    }
+  },
+  "post_selection_unscored": {
+    "Bluepeak Tradings": {
+      "correction": "Bluepeak Trading",
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [],
+      "state": "no_match",
+      "unfilteredCount": 0
+    },
+    "Everline Floods": {
+      "correction": "Everline Foods",
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [],
+      "state": "no_match",
+      "unfilteredCount": 0
+    },
+    "Everline Food": {
+      "correction": null,
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [
+        {
+          "evidence": [
+            {
+              "distance": 0,
+              "field": "former",
+              "mode": "prefix",
+              "original": "Everline Foods Pvt Ltd"
+            }
+          ],
+          "number": "U91543WB1991PTC100411"
+        }
+      ],
+      "state": "results",
+      "unfilteredCount": 1
+    },
+    "Everline Foodies": {
+      "correction": null,
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [],
+      "state": "no_match",
+      "unfilteredCount": 0
+    },
+    "Everline Foodz": {
+      "correction": null,
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [],
+      "state": "no_match",
+      "unfilteredCount": 0
+    },
+    "Everline Fords": {
+      "correction": null,
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [],
+      "state": "no_match",
+      "unfilteredCount": 0
+    },
+    "Everline Goods": {
+      "correction": null,
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [],
+      "state": "no_match",
+      "unfilteredCount": 0
+    },
+    "Everline Moods": {
+      "correction": null,
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [],
+      "state": "no_match",
+      "unfilteredCount": 0
+    },
+    "Everline Wood": {
+      "correction": null,
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [],
+      "state": "no_match",
+      "unfilteredCount": 0
+    }
+  },
+  "precision": {
+    "exact_queries": 481,
+    "examples": {
+      "Everline Goods": {
+        "bands": {},
+        "correction": null,
+        "exact": 0,
+        "ordered_ids": [],
+        "state": "no_match",
+        "total": 0
+      },
+      "Everlne Foods": {
+        "bands": {},
+        "correction": "Everline Foods",
+        "exact": 0,
+        "ordered_ids": [],
+        "state": "no_match",
+        "total": 0
+      },
+      "Falconry Healthcare India Private Limited": {
+        "bands": {
+          "current/exact": 2
+        },
+        "correction": null,
+        "exact": 2,
+        "ordered_ids": [
+          "U53131KA2023PTC103014",
+          "U86183KA1989PTC120002"
+        ],
+        "state": "results",
+        "total": 2
+      },
+      "Falconry India Private Limited": {
+        "bands": {
+          "current/tokens": 9
+        },
+        "correction": null,
+        "exact": 0,
+        "ordered_ids": [
+          "U13791DL2006PTC170418",
+          "U28346DL1997PTC181789",
+          "U28442KL2011PTC148635",
+          "U49872DL1994PTC140004",
+          "U53131KA2023PTC103014",
+          "U54574UP2006PTC170692",
+          "U86183KA1989PTC120002",
+          "U87565DL2019PTC164938",
+          "U93577TG2008PTC167267"
+        ],
+        "state": "results",
+        "total": 9
+      },
+      "Gir": {
+        "bands": {
+          "current/prefix": 22,
+          "former/prefix": 2
+        },
+        "correction": null,
+        "exact": 0,
+        "ordered_ids": [
+          "U12898WB2018PTC135209",
+          "U18004TN2023PTC141237",
+          "U20168UP2022PTC176172",
+          "U26741RJ2019PTC146717",
+          "U27176KA1989PTC131921",
+          "U28700RJ2014PTC163705",
+          "U29988TG1989PTC117262",
+          "U30258TG2003PTC141100",
+          "U33749TN1987PTC162198",
+          "U46570DL2021PTC171377",
+          "U49748UP2014PTC119317",
+          "U50278KA2022PLC117125",
+          "U53158WB1994PTC171788",
+          "U53223KL1998PTC139182",
+          "U59928MH2024PTC157540",
+          "U67470KL2012PTC111371",
+          "U69587KA1997PTC128907",
+          "U75355DL2019PLC103562",
+          "U83978KL2015PTC168774",
+          "U84345TG1997PLC146306",
+          "U87799RJ2020PLC131784",
+          "U96644TG2011PLC145073",
+          "U17177GJ1985PTC173980",
+          "U49872DL1994PTC140004"
+        ],
+        "state": "results",
+        "total": 24
+      },
+      "Healthcare": {
+        "bands": {
+          "current/partial": 53,
+          "former/partial": 12
+        },
+        "correction": null,
+        "exact": 0,
+        "ordered_ids": [
+          "U12678GJ2013PTC167952",
+          "U17280KA2007PTC159458",
+          "U17981RJ2009PTC100822",
+          "U23730KA2011PTC127126",
+          "U23979UP2017PTC128770",
+          "U24696KA2011PTC105754",
+          "U25695RJ1996PTC134524",
+          "U26088TG2021PTC126852",
+          "U27372DL2018PTC146580",
+          "U29020RJ1998PTC111234",
+          "U29338KA2014PTC124523",
+          "U29988TG1989PTC117262",
+          "U31713TG2013PTC153841",
+          "U33383KA2020PTC173843",
+          "U36867UP2001PLC136990",
+          "U37376DL1997PTC122742",
+          "U42279DL2015PLC104384",
+          "U42594TN2009PTC114933",
+          "U43824KA2019PTC172473",
+          "U44194RJ1995PTC142881",
+          "U45965TN1987PTC103836",
+          "U49503GJ2005PTC178364",
+          "U50539TG2009PTC127674",
+          "U51307DL2011PTC152060",
+          "U53131KA2023PTC103014",
+          "U53158WB1994PTC171788",
+          "U53191MH2017PTC167130",
+          "U53389TG2014PTC159869",
+          "U57420DL2017PLC108768",
+          "U59649WB2003PTC144114",
+          "U62560GJ2000PTC147402",
+          "U65809MH2001PTC150964",
+          "U68183UP1994PTC132058",
+          "U69439KL2013PTC117536",
+          "U71724WB2016PTC157814",
+          "U72868GJ2008PLC181926",
+          "U75574TN2011PLC169459",
+          "U76073DL2005PTC175898",
+          "U76948MH1992PTC107398",
+          "U77644KL2022PTC152334",
+          "U77904TG2017PTC148772",
+          "U79184TG2002PLC114522",
+          "U80635KL2019PTC169733",
+          "U84481UP1999PTC159184",
+          "U85430KL1987PTC142059",
+          "U86183KA1989PTC120002",
+          "U90022DL2017PTC126578",
+          "U92234UP1995PLC119454",
+          "U93119GJ2020PTC148909",
+          "U93293UP1990PTC158225",
+          "U94503KA2024PTC130140",
+          "U97647KA2016PTC115892",
+          "U97677WB2009PTC112604",
+          "U18346GJ2013PTC126030",
+          "U19826UP2022PTC129318",
+          "U24017WB2005PTC127948",
+          "U28050GJ2000PTC178227",
+          "U42723KL2017PTC114385",
+          "U53987GJ2022PTC151101",
+          "U56181UP1985PTC179871",
+          "U60065GJ2012PTC149868",
+          "U71702UP2017PLC170144",
+          "U86586MH2014PLC102740",
+          "U95186RJ1992PTC115207",
+          "U98966KA1996PLC120413"
+        ],
+        "state": "results",
+        "total": 65
+      },
+      "Ind": {
+        "bands": {
+          "current/prefix": 28,
+          "former/prefix": 5
+        },
+        "correction": null,
+        "exact": 0,
+        "ordered_ids": [
+          "U13967KL2020PTC130962",
+          "U17727GJ1991PTC129455",
+          "U19835RJ2017PTC143429",
+          "U23979UP2017PTC128770",
+          "U25393KL2019PTC110686",
+          "U26723RJ1993PLC130688",
+          "U28295RJ2014PTC169596",
+          "U54287WB1991PTC139593",
+          "U56674RJ1991PTC160417",
+          "U60298KA1989PTC177542",
+          "U70674RJ1993PTC164253",
+          "U71702UP2017PLC170144",
+          "U71977RJ1991PTC131099",
+          "U73134KA1985PLC138086",
+          "U76948MH1992PTC107398",
+          "U77207UP1990PTC163842",
+          "U80127TN2004PTC147950",
+          "U80723TN2002PTC165623",
+          "U80811WB2021PLC107124",
+          "U85430KL1987PTC142059",
+          "U87127GJ2011PTC125619",
+          "U88166TG2004PTC165212",
+          "U89020GJ2020PTC155622",
+          "U89670UP1998PTC167541",
+          "U89691DL2001PTC106302",
+          "U90388TN1995PTC128359",
+          "U92391RJ2004PTC176994",
+          "U95914UP2005PLC175487",
+          "U24017WB2005PTC127948",
+          "U28050GJ2000PTC178227",
+          "U52197KA2009PTC169048",
+          "U68183UP1994PTC132058",
+          "U96644TG2011PLC145073"
+        ],
+        "state": "results",
+        "total": 33
+      },
+      "Kaveriya Chemicals Private Limited": {
+        "bands": {
+          "current/exact": 3,
+          "current/tokens": 2,
+          "former/exact": 1
+        },
+        "correction": null,
+        "exact": 4,
+        "ordered_ids": [
+          "U27588WB2018PTC134387",
+          "U55876TG1990PTC102192",
+          "U83575UP2009PTC143840",
+          "U58638TG1987PTC139867",
+          "U10886GJ2013PTC147128",
+          "U70639DL1991PTC135620"
+        ],
+        "state": "results",
+        "total": 6
+      },
+      "Manthan Logistics Private Limited": {
+        "bands": {
+          "current/exact": 5,
+          "current/tokens": 1
+        },
+        "correction": null,
+        "exact": 5,
+        "ordered_ids": [
+          "U10578RJ2006PTC147813",
+          "U16488TG1997PTC100685",
+          "U36240MH2012PTC125756",
+          "U41667KA1994PTC104110",
+          "U98736TG2000PTC157129",
+          "U42931RJ2008PTC175761"
+        ],
+        "state": "results",
+        "total": 6
+      },
+      "Textiles": {
+        "bands": {
+          "current/partial": 60,
+          "former/partial": 4
+        },
+        "correction": null,
+        "exact": 0,
+        "ordered_ids": [
+          "U11129GJ2002PTC116714",
+          "U11134TN2000PTC130551",
+          "U13715WB2013PLC106028",
+          "U17727GJ1991PTC129455",
+          "U19068TN2023PTC166308",
+          "U21877DL1996PLC154115",
+          "U25734RJ2017PTC138634",
+          "U27176KA1989PTC131921",
+          "U32625GJ1999PTC144525",
+          "U33420WB1989PTC120824",
+          "U33655GJ1999PTC105206",
+          "U33735DL1986PTC169185",
+          "U36960RJ1996PTC164116",
+          "U37990DL2004PTC118632",
+          "U38652MH2013PTC134798",
+          "U39395MH1999PTC101781",
+          "U39765UP1992PTC173021",
+          "U42714GJ2022PTC149594",
+          "U45582DL2000PTC112056",
+          "U45844DL2005PTC107535",
+          "U46570DL2021PTC171377",
+          "U48131KA2018PTC181652",
+          "U48161TG1999PTC154389",
+          "U48178TN2017PTC155211",
+          "U48920KL2017PTC144662",
+          "U52197KA2009PTC169048",
+          "U56060KL2000PTC130277",
+          "U56965RJ2019PTC139456",
+          "U57887TG1997PTC111782",
+          "U60933GJ1991PTC175213",
+          "U61171KL2018PTC156718",
+          "U62601MH2000PLC118221",
+          "U63084KA1992PTC113563",
+          "U63241UP2023PTC100000",
+          "U64234WB1998PTC181515",
+          "U66016DL1992PTC126167",
+          "U66525TN1999PTC142333",
+          "U68176GJ1988PTC156033",
+          "U70567UP2022PTC176720",
+          "U70670WB2013PTC118084",
+          "U72573WB2013PTC107809",
+          "U81496TG1999PTC173432",
+          "U83648DL2019PTC167678",
+          "U83978KL2015PTC168774",
+          "U84444MH1986PTC107261",
+          "U85502WB1985PTC117810",
+          "U86288KA2010PTC106576",
+          "U86644WB2004PTC161376",
+          "U87942KA2007PLC135072",
+          "U88166TG2004PTC165212",
+          "U89024DL1997PTC154937",
+          "U90331WB2002PLC153978",
+          "U91028WB2016PTC142744",
+          "U93600GJ1999PTC133154",
+          "U93631MH2005PTC109864",
+          "U94166RJ1997PTC180693",
+          "U95914UP2005PLC175487",
+          "U95995MH2011PTC125345",
+          "U96730KL2011PTC162335",
+          "U98873UP2015PTC162061",
+          "U45900GJ1986PLC177405",
+          "U46621GJ2024PTC145621",
+          "U49748UP2014PTC119317",
+          "U85430KL1987PTC142059"
+        ],
+        "state": "results",
+        "total": 64
+      }
+    },
+    "karnataka": {
+      "correction": null,
+      "exactEligible": 0,
+      "exactTotal": 0,
+      "hits": [
+        {
+          "evidence": [
+            {
+              "distance": 1,
+              "field": "current",
+              "mode": "tokens",
+              "original": "Falconry Healthcare India Private Limited"
+            }
+          ],
+          "number": "U53131KA2023PTC103014"
+        },
+        {
+          "evidence": [
+            {
+              "distance": 1,
+              "field": "current",
+              "mode": "tokens",
+              "original": "Falconry Healthcare India Private Limited"
+            }
+          ],
+          "number": "U86183KA1989PTC120002"
+        }
+      ],
+      "state": "results",
+      "unfilteredCount": 9
+    },
+    "other_rows": 338,
+    "with_related": 215
+  },
+  "spelling": {
+    "criteria": [
+      "First preserve all original hits and reasons, filters, state and query until explicit acceptance. A suggestion is never an identity.",
+      "At least four of the six known positive development tasks must recover the full eligible ID set after acceptance. Zero wrong phrases, negative offers, filtered leaks or collision offers. Prefer the simplest qualifying policy with best recovery.",
+      "Choose using development only. On the separate evaluation tasks require zero unsafe offers, at least half of positive tasks solved and no lost expected ID for an accepted correct phrase. Include hard misses in the denominator. Report all exceptions and the no-retry baseline.",
+      "Check existing literal, filter and identifier states separately. Artificial ambiguous rows are not counted as real tasks."
+    ],
+    "development": {
+      "cases": [
+        {
+          "accepted_ids": [
+            "U34950MH2019PTC101370",
+            "U36548UP1993PTC155348",
+            "U50182KA1985PTC129592",
+            "U63583TN2003PTC100274",
+            "U66002MH2011PTC161650",
+            "U80190KA2024PTC165760"
+          ],
+          "expected_ids": [
+            "U34950MH2019PTC101370",
+            "U36548UP1993PTC155348",
+            "U50182KA1985PTC129592",
+            "U63583TN2003PTC100274",
+            "U66002MH2011PTC161650",
+            "U80190KA2024PTC165760"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Kaveriya Trading",
+          "query": "Kaveriya Tradng",
+          "state": "no_match",
+          "target": "Kaveriya Trading",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U53131KA2023PTC103014",
+            "U86183KA1989PTC120002"
+          ],
+          "expected_ids": [
+            "U53131KA2023PTC103014",
+            "U86183KA1989PTC120002"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Falconry Healthcare",
+          "query": "Falcorny Healthcare",
+          "state": "no_match",
+          "target": "Falconry Healthcare",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U91543WB1991PTC100411"
+          ],
+          "expected_ids": [
+            "U91543WB1991PTC100411"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Everline Foods",
+          "query": "Everlne Foods",
+          "state": "no_match",
+          "target": "Everline Foods",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U10105KL2018PLC137675",
+            "U10578RJ2006PTC147813",
+            "U16488TG1997PTC100685",
+            "U36240MH2012PTC125756",
+            "U41667KA1994PTC104110",
+            "U42931RJ2008PTC175761",
+            "U98736TG2000PTC157129"
+          ],
+          "expected_ids": [
+            "U10105KL2018PLC137675",
+            "U10578RJ2006PTC147813",
+            "U16488TG1997PTC100685",
+            "U36240MH2012PTC125756",
+            "U41667KA1994PTC104110",
+            "U42931RJ2008PTC175761",
+            "U98736TG2000PTC157129"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Manthan Logistics",
+          "query": "Manthan Logistcs",
+          "state": "no_match",
+          "target": "Manthan Logistics",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U39395MH1999PTC101781",
+            "U48131KA2018PTC181652",
+            "U63241UP2023PTC100000",
+            "U64234WB1998PTC181515",
+            "U70567UP2022PTC176720"
+          ],
+          "expected_ids": [
+            "U39395MH1999PTC101781",
+            "U48131KA2018PTC181652",
+            "U63241UP2023PTC100000",
+            "U64234WB1998PTC181515",
+            "U70567UP2022PTC176720"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Textiles Chandika",
+          "query": "Textiles Chandka",
+          "state": "no_match",
+          "target": "Textiles Chandika",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U18004TN2023PTC141237",
+            "U67470KL2012PTC111371",
+            "U75355DL2019PLC103562"
+          ],
+          "expected_ids": [
+            "U18004TN2023PTC141237",
+            "U67470KL2012PTC111371",
+            "U75355DL2019PLC103562"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Girnar Infra",
+          "query": "Girnar Infrra",
+          "state": "no_match",
+          "target": "Girnar Infra",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Everline Goods",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Falconry Healthcarexpress",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Kaveriya Finance",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Manthan Logic",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Chandika Motors",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Girnar Power",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Everline Folds",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [
+            "U91543WB1991PTC100411"
+          ],
+          "expected_ids": [
+            "U91543WB1991PTC100411"
+          ],
+          "filters": {
+            "state": "West Bengal",
+            "status": "Active"
+          },
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Everline Foods",
+          "query": "Everlne Foods",
+          "state": "no_match",
+          "target": "Everline Foods",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {
+            "state": "Delhi"
+          },
+          "initial_count": 0,
+          "kind": "guard",
+          "offer": null,
+          "query": "Everlne Foods",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        }
+      ],
+      "counts": {
+        "abstentions": 8,
+        "ambiguous_targets": 5,
+        "collision_offers": 0,
+        "complete_recovery": 7,
+        "correct": 7,
+        "direct_ok": 0,
+        "expected_memberships": 25,
+        "expected_when_accepted": 25,
+        "guard": 1,
+        "guard_offers": 0,
+        "incorrect": 0,
+        "initial_hits": 0,
+        "missed": 0,
+        "missing_after_accept": 0,
+        "negative_offers": 0,
+        "none": 7,
+        "offers": 7,
+        "positive": 7,
+        "recovered": 25,
+        "repeated_ids": 0,
+        "safe_abstention_ok": 8,
+        "tasks": 15,
+        "unexpected_after_accept": 0,
+        "unexpected_initial": 0,
+        "unsafe": 0
+      }
+    },
+    "development_comparison": {
+      "no retry": {
+        "offers": {},
+        "qualified": false,
+        "six_original_recoveries": 0,
+        "solved": [],
+        "unsafe": []
+      },
+      "unique one-edit phrase": {
+        "offers": {
+          "1": "kaveriya trading",
+          "13": "everline foods",
+          "14": "everline foods",
+          "2": "falconry healthcare",
+          "3": "everline foods",
+          "4": "manthan logistics",
+          "5": "textiles chandika",
+          "6": "girnar infra",
+          "7": "everline foods"
+        },
+        "qualified": false,
+        "six_original_recoveries": 6,
+        "solved": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          14
+        ],
+        "unsafe": [
+          7,
+          13
+        ]
+      },
+      "unique one-edit phrase without substitutions": {
+        "offers": {
+          "1": "kaveriya trading",
+          "14": "everline foods",
+          "2": "falconry healthcare",
+          "3": "everline foods",
+          "4": "manthan logistics",
+          "5": "textiles chandika",
+          "6": "girnar infra"
+        },
+        "qualified": true,
+        "six_original_recoveries": 6,
+        "solved": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          14
+        ],
+        "unsafe": []
+      }
+    },
+    "evaluation": {
+      "cases": [
+        {
+          "accepted_ids": [
+            "U42433UP1990PTC116029",
+            "U58578KA1989PTC136031"
+          ],
+          "expected_ids": [
+            "U42433UP1990PTC116029",
+            "U58578KA1989PTC136031"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Devgiri Software",
+          "query": "Devgri Software",
+          "state": "no_match",
+          "target": "Devgiri Software",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U42723KL2017PTC114385",
+            "U43824KA2019PTC172473",
+            "U51307DL2011PTC152060",
+            "U69439KL2013PTC117536",
+            "U80635KL2019PTC169733"
+          ],
+          "expected_ids": [
+            "U42723KL2017PTC114385",
+            "U43824KA2019PTC172473",
+            "U51307DL2011PTC152060",
+            "U69439KL2013PTC117536",
+            "U80635KL2019PTC169733"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Vasundhra Healthcare",
+          "query": "Vasundra Healthcare",
+          "state": "no_match",
+          "target": "Vasundhra Healthcare",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U33639UP1993PTC111097"
+          ],
+          "expected_ids": [
+            "U33639UP1993PTC111097"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Logistics Parvatiya",
+          "query": "Logistcis Parvatiya",
+          "state": "no_match",
+          "target": "Logistics Parvatiya",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U11129GJ2002PTC116714",
+            "U36960RJ1996PTC164116",
+            "U45582DL2000PTC112056"
+          ],
+          "expected_ids": [
+            "U11129GJ2002PTC116714",
+            "U36960RJ1996PTC164116",
+            "U45582DL2000PTC112056"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Orchidale Textiles",
+          "query": "Orchidlae Textiles",
+          "state": "no_match",
+          "target": "Orchidale Textiles",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U32547RJ2023PTC168911",
+            "U79363DL2021PTC176583",
+            "U95885KL2008PTC102329",
+            "U98966KA1996PLC120413",
+            "U99784MH2000PTC127263"
+          ],
+          "expected_ids": [
+            "U32547RJ2023PTC168911",
+            "U79363DL2021PTC176583",
+            "U95885KL2008PTC102329",
+            "U98966KA1996PLC120413",
+            "U99784MH2000PTC127263"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Yashodeep Chemicals",
+          "query": "Yashodeep Chemicalls",
+          "state": "no_match",
+          "target": "Yashodeep Chemicals",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [
+            "U18201KL2015PLC112193",
+            "U70324KL1998PTC122057"
+          ],
+          "expected_ids": [
+            "U18201KL2015PLC112193",
+            "U70324KL1998PTC122057"
+          ],
+          "filters": {
+            "state": "Kerala",
+            "status": "Active"
+          },
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": "Quillon Trading",
+          "query": "Quilon Trading",
+          "state": "no_match",
+          "target": "Quillon Trading",
+          "verdict": "recovered"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [
+            "U15116WB1993PTC101096",
+            "U82471KL2017PTC178090",
+            "U97771WB2000PTC128496"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": null,
+          "query": "Bluepeok Trading",
+          "state": "no_match",
+          "target": "Bluepeak Trading",
+          "verdict": "missed"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [
+            "U49858GJ1988PTC107672",
+            "U78359TG1985PTC155759",
+            "U99973WB1988PLC103699"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": null,
+          "query": "Rangoliya Tradung",
+          "state": "no_match",
+          "target": "Rangoliya Trading",
+          "verdict": "missed"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [
+            "U42433UP1990PTC116029",
+            "U58578KA1989PTC136031"
+          ],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "positive",
+          "offer": null,
+          "query": "DevgrI Softwre",
+          "state": "no_match",
+          "target": "Devgiri Software",
+          "verdict": "missed"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Westbrooke Hoods",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Quillon Agra",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Yashodeep Feeds",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Orchidale Steelworks",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Aarohan Capital",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "none",
+          "offer": null,
+          "query": "Bluepeak Tools",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {
+            "state": "Kerala",
+            "status": "Amalgamated"
+          },
+          "initial_count": 0,
+          "kind": "guard",
+          "offer": null,
+          "query": "Devgri Software",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 7,
+          "kind": "direct",
+          "offer": null,
+          "query": "Kaveriya T",
+          "state": "results",
+          "target": null,
+          "verdict": "direct"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 9,
+          "kind": "direct",
+          "offer": null,
+          "query": "Falconry India Private Limited",
+          "state": "results",
+          "target": null,
+          "verdict": "direct"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 3,
+          "kind": "direct",
+          "offer": null,
+          "query": "Bluepeak Trading",
+          "state": "results",
+          "target": null,
+          "verdict": "direct"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 65,
+          "kind": "direct",
+          "offer": null,
+          "query": "Healthcare",
+          "state": "results",
+          "target": null,
+          "verdict": "direct"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 33,
+          "kind": "direct",
+          "offer": null,
+          "query": "Ind",
+          "state": "results",
+          "target": null,
+          "verdict": "direct"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "guard",
+          "offer": null,
+          "query": "Gi",
+          "state": "refine",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "guard",
+          "offer": null,
+          "query": "India Softwre",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "guard",
+          "offer": null,
+          "query": "Private Tradng",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "guard",
+          "offer": null,
+          "query": "U49859GJ1988",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "guard",
+          "offer": null,
+          "query": "U53131KA20",
+          "state": "refine_identifier",
+          "target": null,
+          "verdict": "safe_abstention"
+        }
+      ],
+      "counts": {
+        "abstentions": 20,
+        "ambiguous_targets": 8,
+        "collision_offers": 0,
+        "complete_recovery": 6,
+        "correct": 6,
+        "direct": 5,
+        "direct_ok": 5,
+        "expected_memberships": 26,
+        "expected_when_accepted": 18,
+        "guard": 6,
+        "guard_offers": 0,
+        "incorrect": 0,
+        "initial_hits": 5,
+        "missed": 3,
+        "missing_after_accept": 0,
+        "negative_offers": 0,
+        "none": 6,
+        "offers": 6,
+        "positive": 9,
+        "recovered": 18,
+        "repeated_ids": 0,
+        "safe_abstention_ok": 12,
+        "tasks": 26,
+        "unexpected_after_accept": 0,
+        "unexpected_initial": 0,
+        "unsafe": 0
+      }
+    },
+    "label_sha256": "b1b1aa58bac148871dbf030a83e1c93d57fea561fb9077ca2a8a320529b25649",
+    "synthetic": {
+      "cases": [
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {},
+          "initial_count": 0,
+          "kind": "collision",
+          "offer": null,
+          "query": "Alden Foods",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        },
+        {
+          "accepted_ids": [],
+          "expected_ids": [],
+          "filters": {
+            "state": "Delhi"
+          },
+          "initial_count": 0,
+          "kind": "collision",
+          "offer": null,
+          "query": "Alden Foods",
+          "state": "no_match",
+          "target": null,
+          "verdict": "safe_abstention"
+        }
+      ],
+      "counts": {
+        "abstentions": 2,
+        "ambiguous_targets": 0,
+        "collision": 2,
+        "collision_offers": 0,
+        "complete_recovery": 0,
+        "correct": 0,
+        "direct_ok": 0,
+        "expected_memberships": 0,
+        "guard_offers": 0,
+        "incorrect": 0,
+        "initial_hits": 0,
+        "missed": 0,
+        "negative_offers": 0,
+        "offers": 0,
+        "safe_abstention_ok": 2,
+        "tasks": 2,
+        "unexpected_initial": 0,
+        "unsafe": 0
+      }
+    }
+  }
+}

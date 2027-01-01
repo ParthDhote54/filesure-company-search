@@ -1,0 +1,602 @@
+{
+  "asset": "assets-0387b24272e0fc72",
+  "chromium": {
+    "version": "153.0.8010.12",
+    "paths": {
+      "/": {
+        "refresh": true,
+        "results": [
+          {
+            "name": "exact",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former peers",
+            "seen": [
+              "U60065GJ2012PTC149868",
+              "U95186RJ1992PTC115207"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former typo and normalized peer",
+            "seen": [
+              "U90022DL2017PTC126578",
+              "U60065GJ2012PTC149868",
+              "U95186RJ1992PTC115207"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former vs current",
+            "seen": [
+              "U53389TG2014PTC159869"
+            ],
+            "pass": true
+          },
+          {
+            "name": "suffix distinction",
+            "seen": [
+              "U38706TN2009PLC115618"
+            ],
+            "pass": true
+          },
+          {
+            "name": "identical",
+            "seen": [
+              "U24696KA2011PTC105754",
+              "U29338KA2014PTC124523",
+              "U93119GJ2020PTC148909"
+            ],
+            "pass": true
+          },
+          {
+            "name": "partial",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "short number",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "digit swap",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "typo",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "adjacent swap",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "suffix abbreviation",
+            "seen": [
+              "U52013DL2011PTC154526",
+              "U98362GJ2011PTC102877"
+            ],
+            "pass": true
+          },
+          {
+            "name": "reordered",
+            "seen": [
+              "U38706TN2009PLC115618",
+              "U28743DL2016PLC178501",
+              "U52013DL2011PTC154526",
+              "U98362GJ2011PTC102877"
+            ],
+            "pass": true
+          },
+          {
+            "name": "combined",
+            "seen": [
+              "U29338KA2014PTC124523"
+            ],
+            "pass": true
+          },
+          {
+            "name": "conflict",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "ambiguous",
+            "seen": [
+              "U30110DL2009PTC144936",
+              "U67848KL2024PTC159732"
+            ],
+            "pass": true
+          },
+          {
+            "name": "absent",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "extreme",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "rapid",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "unicode control",
+            "seen": [],
+            "pass": true
+          }
+        ]
+      },
+      "/FileSure/": {
+        "refresh": true,
+        "results": [
+          {
+            "name": "exact",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former peers",
+            "seen": [
+              "U60065GJ2012PTC149868",
+              "U95186RJ1992PTC115207"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former typo and normalized peer",
+            "seen": [
+              "U90022DL2017PTC126578",
+              "U60065GJ2012PTC149868",
+              "U95186RJ1992PTC115207"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former vs current",
+            "seen": [
+              "U53389TG2014PTC159869"
+            ],
+            "pass": true
+          },
+          {
+            "name": "suffix distinction",
+            "seen": [
+              "U38706TN2009PLC115618"
+            ],
+            "pass": true
+          },
+          {
+            "name": "identical",
+            "seen": [
+              "U24696KA2011PTC105754",
+              "U29338KA2014PTC124523",
+              "U93119GJ2020PTC148909"
+            ],
+            "pass": true
+          },
+          {
+            "name": "partial",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "short number",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "digit swap",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "typo",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "adjacent swap",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "suffix abbreviation",
+            "seen": [
+              "U52013DL2011PTC154526",
+              "U98362GJ2011PTC102877"
+            ],
+            "pass": true
+          },
+          {
+            "name": "reordered",
+            "seen": [
+              "U38706TN2009PLC115618",
+              "U28743DL2016PLC178501",
+              "U52013DL2011PTC154526",
+              "U98362GJ2011PTC102877"
+            ],
+            "pass": true
+          },
+          {
+            "name": "combined",
+            "seen": [
+              "U29338KA2014PTC124523"
+            ],
+            "pass": true
+          },
+          {
+            "name": "conflict",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "ambiguous",
+            "seen": [
+              "U30110DL2009PTC144936",
+              "U67848KL2024PTC159732"
+            ],
+            "pass": true
+          },
+          {
+            "name": "absent",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "extreme",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "rapid",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "unicode control",
+            "seen": [],
+            "pass": true
+          }
+        ]
+      }
+    },
+    "errors": []
+  },
+  "webkit": {
+    "version": "26.6",
+    "paths": {
+      "/": {
+        "refresh": true,
+        "results": [
+          {
+            "name": "exact",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former peers",
+            "seen": [
+              "U60065GJ2012PTC149868",
+              "U95186RJ1992PTC115207"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former typo and normalized peer",
+            "seen": [
+              "U90022DL2017PTC126578",
+              "U60065GJ2012PTC149868",
+              "U95186RJ1992PTC115207"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former vs current",
+            "seen": [
+              "U53389TG2014PTC159869"
+            ],
+            "pass": true
+          },
+          {
+            "name": "suffix distinction",
+            "seen": [
+              "U38706TN2009PLC115618"
+            ],
+            "pass": true
+          },
+          {
+            "name": "identical",
+            "seen": [
+              "U24696KA2011PTC105754",
+              "U29338KA2014PTC124523",
+              "U93119GJ2020PTC148909"
+            ],
+            "pass": true
+          },
+          {
+            "name": "partial",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "short number",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "digit swap",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "typo",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "adjacent swap",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "suffix abbreviation",
+            "seen": [
+              "U52013DL2011PTC154526",
+              "U98362GJ2011PTC102877"
+            ],
+            "pass": true
+          },
+          {
+            "name": "reordered",
+            "seen": [
+              "U38706TN2009PLC115618",
+              "U28743DL2016PLC178501",
+              "U52013DL2011PTC154526",
+              "U98362GJ2011PTC102877"
+            ],
+            "pass": true
+          },
+          {
+            "name": "combined",
+            "seen": [
+              "U29338KA2014PTC124523"
+            ],
+            "pass": true
+          },
+          {
+            "name": "conflict",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "ambiguous",
+            "seen": [
+              "U30110DL2009PTC144936",
+              "U67848KL2024PTC159732"
+            ],
+            "pass": true
+          },
+          {
+            "name": "absent",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "extreme",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "rapid",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "unicode control",
+            "seen": [],
+            "pass": true
+          }
+        ]
+      },
+      "/FileSure/": {
+        "refresh": true,
+        "results": [
+          {
+            "name": "exact",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former peers",
+            "seen": [
+              "U60065GJ2012PTC149868",
+              "U95186RJ1992PTC115207"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former typo and normalized peer",
+            "seen": [
+              "U90022DL2017PTC126578",
+              "U60065GJ2012PTC149868",
+              "U95186RJ1992PTC115207"
+            ],
+            "pass": true
+          },
+          {
+            "name": "former vs current",
+            "seen": [
+              "U53389TG2014PTC159869"
+            ],
+            "pass": true
+          },
+          {
+            "name": "suffix distinction",
+            "seen": [
+              "U38706TN2009PLC115618"
+            ],
+            "pass": true
+          },
+          {
+            "name": "identical",
+            "seen": [
+              "U24696KA2011PTC105754",
+              "U29338KA2014PTC124523",
+              "U93119GJ2020PTC148909"
+            ],
+            "pass": true
+          },
+          {
+            "name": "partial",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "short number",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "digit swap",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "typo",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "adjacent swap",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "suffix abbreviation",
+            "seen": [
+              "U52013DL2011PTC154526",
+              "U98362GJ2011PTC102877"
+            ],
+            "pass": true
+          },
+          {
+            "name": "reordered",
+            "seen": [
+              "U38706TN2009PLC115618",
+              "U28743DL2016PLC178501",
+              "U52013DL2011PTC154526",
+              "U98362GJ2011PTC102877"
+            ],
+            "pass": true
+          },
+          {
+            "name": "combined",
+            "seen": [
+              "U29338KA2014PTC124523"
+            ],
+            "pass": true
+          },
+          {
+            "name": "conflict",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "ambiguous",
+            "seen": [
+              "U30110DL2009PTC144936",
+              "U67848KL2024PTC159732"
+            ],
+            "pass": true
+          },
+          {
+            "name": "absent",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "extreme",
+            "seen": [],
+            "pass": true
+          },
+          {
+            "name": "rapid",
+            "seen": [
+              "U33615TN2016PTC143566"
+            ],
+            "pass": true
+          },
+          {
+            "name": "unicode control",
+            "seen": [],
+            "pass": true
+          }
+        ]
+      }
+    },
+    "errors": []
+  },
+  "firefox": {
+    "launch": "failed before navigation",
+    "diagnostic": [
+      "[err] JavaScript error: resource:///modules/InstallerPrefs.sys.mjs, line 133: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWindowsRegKey.create]",
+      "<process did exit: exitCode=3221225477, signal=null>"
+    ]
+  }
+}

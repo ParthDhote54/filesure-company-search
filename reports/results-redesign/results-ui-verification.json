@@ -1,0 +1,7166 @@
+{
+  "completed": true,
+  "bundles": {
+    "before": "assets-6ed43a597fa92981",
+    "after": "assets-586a54d6f2d50b31"
+  },
+  "assetParity": {
+    "companies.json": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8",
+    "search.js": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae",
+    "data.js": "2ee119284f9294887506d3cd96b88d071065f0355dd2707888170a7883772d70",
+    "main.js": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98",
+    "plus-jakarta-sans-400.woff2": "f282de8041ff1231d64336ab69ecea03f2a31c127fe509ec7b99814ff2fb9b41",
+    "plus-jakarta-sans-500.woff2": "82230f155c78b9de1a3773bab92f6a90b23c702410133fe7fd656fb2750c5f03",
+    "plus-jakarta-sans-600.woff2": "16387125b045457b8d49123d31bcc143e696cf9e867831f8ae41eb244b11106e",
+    "plus-jakarta-sans-700.woff2": "8d76ee4c4f645bc12ebdeae87f8ec2468bade2d4f04458416848229bcc804342",
+    "plus-jakarta-sans-800.woff2": "c4c1c8447c65415eaca5caccd25a9699bfa03f8c0176b63e42ac5631006c88b7",
+    "ibm-plex-mono-600.woff2": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1"
+  },
+  "views": [
+    {
+      "engine": "chromium",
+      "mode": "before",
+      "w": 1440,
+      "h": 900,
+      "case": "single",
+      "layout": null,
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 121,
+          "y": 564.90625,
+          "width": 1198,
+          "height": 95.796875,
+          "bottom": 660.703125
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 7,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "before",
+      "w": 1440,
+      "h": 900,
+      "case": "duplicate",
+      "layout": null,
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 121,
+          "y": 621.46875,
+          "width": 1198,
+          "height": 95.796875,
+          "bottom": 717.265625
+        },
+        {
+          "x": 121,
+          "y": 717.265625,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 814.0625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 2,
+      "contrastMin": 7,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "before",
+      "w": 1440,
+      "h": 900,
+      "case": "broad",
+      "layout": null,
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 121,
+          "y": 671.796875,
+          "width": 1198,
+          "height": 95.796875,
+          "bottom": 767.59375
+        },
+        {
+          "x": 121,
+          "y": 767.59375,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 864.390625
+        },
+        {
+          "x": 121,
+          "y": 864.390625,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 961.1875
+        },
+        {
+          "x": 121,
+          "y": 961.1875,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 1057.984375
+        },
+        {
+          "x": 121,
+          "y": 1057.984375,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 1154.78125
+        },
+        {
+          "x": 121,
+          "y": 1154.78125,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 1251.578125
+        },
+        {
+          "x": 121,
+          "y": 1251.578125,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 1348.375
+        },
+        {
+          "x": 121,
+          "y": 1348.375,
+          "width": 1198,
+          "height": 122.671875,
+          "bottom": 1471.046875
+        },
+        {
+          "x": 121,
+          "y": 1471.046875,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 1567.84375
+        },
+        {
+          "x": 121,
+          "y": 1567.84375,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 1664.640625
+        },
+        {
+          "x": 121,
+          "y": 1664.640625,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 1761.4375
+        },
+        {
+          "x": 121,
+          "y": 1761.4375,
+          "width": 1198,
+          "height": 149.625,
+          "bottom": 1911.0625
+        },
+        {
+          "x": 121,
+          "y": 1911.0625,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 2007.859375
+        },
+        {
+          "x": 121,
+          "y": 2007.859375,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 2104.65625
+        },
+        {
+          "x": 121,
+          "y": 2104.65625,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 2201.453125
+        },
+        {
+          "x": 121,
+          "y": 2201.453125,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 2298.25
+        },
+        {
+          "x": 121,
+          "y": 2298.25,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 2395.046875
+        },
+        {
+          "x": 121,
+          "y": 2395.046875,
+          "width": 1198,
+          "height": 122.671875,
+          "bottom": 2517.71875
+        },
+        {
+          "x": 121,
+          "y": 2517.71875,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 2614.515625
+        },
+        {
+          "x": 121,
+          "y": 2614.515625,
+          "width": 1198,
+          "height": 96.796875,
+          "bottom": 2711.3125
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 2,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "chromium",
+      "mode": "before",
+      "w": 390,
+      "h": 844,
+      "case": "duplicate",
+      "layout": null,
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 604.671875,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 925.703125
+        },
+        {
+          "x": 18,
+          "y": 937.703125,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 1258.734375
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 7,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "before",
+      "w": 390,
+      "h": 844,
+      "case": "broad",
+      "layout": null,
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 645,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 966.03125
+        },
+        {
+          "x": 18,
+          "y": 978.03125,
+          "width": 354,
+          "height": 296.734375,
+          "bottom": 1274.765625
+        },
+        {
+          "x": 18,
+          "y": 1286.765625,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 1607.796875
+        },
+        {
+          "x": 18,
+          "y": 1619.796875,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 1940.828125
+        },
+        {
+          "x": 18,
+          "y": 1952.828125,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 2273.859375
+        },
+        {
+          "x": 18,
+          "y": 2285.859375,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 2606.890625
+        },
+        {
+          "x": 18,
+          "y": 2618.890625,
+          "width": 354,
+          "height": 296.734375,
+          "bottom": 2915.625
+        },
+        {
+          "x": 18,
+          "y": 2927.625,
+          "width": 354,
+          "height": 322.609375,
+          "bottom": 3250.234375
+        },
+        {
+          "x": 18,
+          "y": 3262.234375,
+          "width": 354,
+          "height": 296.734375,
+          "bottom": 3558.96875
+        },
+        {
+          "x": 18,
+          "y": 3570.96875,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 3892
+        },
+        {
+          "x": 18,
+          "y": 3904,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 4225.03125
+        },
+        {
+          "x": 18,
+          "y": 4237.03125,
+          "width": 354,
+          "height": 349.5625,
+          "bottom": 4586.59375
+        },
+        {
+          "x": 18,
+          "y": 4598.59375,
+          "width": 354,
+          "height": 296.734375,
+          "bottom": 4895.328125
+        },
+        {
+          "x": 18,
+          "y": 4907.328125,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 5228.359375
+        },
+        {
+          "x": 18,
+          "y": 5240.359375,
+          "width": 354,
+          "height": 296.734375,
+          "bottom": 5537.09375
+        },
+        {
+          "x": 18,
+          "y": 5549.09375,
+          "width": 354,
+          "height": 296.734375,
+          "bottom": 5845.828125
+        },
+        {
+          "x": 18,
+          "y": 5857.828125,
+          "width": 354,
+          "height": 296.734375,
+          "bottom": 6154.5625
+        },
+        {
+          "x": 18,
+          "y": 6166.5625,
+          "width": 354,
+          "height": 322.609375,
+          "bottom": 6489.171875
+        },
+        {
+          "x": 18,
+          "y": 6501.171875,
+          "width": 354,
+          "height": 321.03125,
+          "bottom": 6822.203125
+        },
+        {
+          "x": 18,
+          "y": 6834.203125,
+          "width": 354,
+          "height": 296.734375,
+          "bottom": 7130.9375
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "single",
+      "layout": "single",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 327.140625,
+          "width": 1200,
+          "height": 184.09375,
+          "bottom": 511.234375
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 408.078125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 661.03125
+        },
+        {
+          "x": 726,
+          "y": 408.078125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 661.03125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 499.9375,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 565.0625
+          },
+          {
+            "x": 137,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 328.328125,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 519.65625,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 499.9375,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 565.0625
+          },
+          {
+            "x": 743,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 934.328125,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 1125.65625,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "max-group",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 408.078125,
+          "width": 594,
+          "height": 276.90625,
+          "bottom": 684.984375
+        },
+        {
+          "x": 726,
+          "y": 408.078125,
+          "width": 594,
+          "height": 276.90625,
+          "bottom": 684.984375
+        },
+        {
+          "x": 120,
+          "y": 696.984375,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 949.9375
+        },
+        {
+          "x": 726,
+          "y": 696.984375,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 949.9375
+        },
+        {
+          "x": 120,
+          "y": 961.9375,
+          "width": 594,
+          "height": 276.90625,
+          "bottom": 1238.84375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 523.890625,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 589.015625
+          },
+          {
+            "x": 137,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          },
+          {
+            "x": 328.328125,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          },
+          {
+            "x": 519.65625,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 523.890625,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 589.015625
+          },
+          {
+            "x": 743,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          },
+          {
+            "x": 934.328125,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          },
+          {
+            "x": 1125.65625,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U10578RJ2006PTC147813",
+        "U16488TG1997PTC100685",
+        "U36240MH2012PTC125756",
+        "U41667KA1994PTC104110",
+        "U98736TG2000PTC157129"
+      ],
+      "primaryCount": 5
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "long-status",
+      "layout": "table",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 121,
+          "y": 479.125,
+          "width": 1198,
+          "height": 71.328125,
+          "bottom": 550.453125
+        },
+        {
+          "x": 121,
+          "y": 550.453125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 622.78125
+        },
+        {
+          "x": 121,
+          "y": 622.78125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 695.109375
+        },
+        {
+          "x": 121,
+          "y": 695.109375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 767.4375
+        },
+        {
+          "x": 121,
+          "y": 767.4375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 839.765625
+        },
+        {
+          "x": 121,
+          "y": 839.765625,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 912.09375
+        },
+        {
+          "x": 121,
+          "y": 912.09375,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1008.375
+        },
+        {
+          "x": 121,
+          "y": 1008.375,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1104.65625
+        },
+        {
+          "x": 121,
+          "y": 1104.65625,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1200.9375
+        },
+        {
+          "x": 121,
+          "y": 1200.9375,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1297.21875
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 5,
+      "contrastMin": 6.57,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U37376DL1997PTC122742",
+        "U50539TG2009PTC127674",
+        "U69439KL2013PTC117536",
+        "U79184TG2002PLC114522",
+        "U28050GJ2000PTC178227",
+        "U53987GJ2022PTC151101",
+        "U60065GJ2012PTC149868",
+        "U86586MH2014PLC102740"
+      ],
+      "primaryCount": 10
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "ambiguous",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 408.078125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 661.03125
+        },
+        {
+          "x": 726,
+          "y": 408.078125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 661.03125
+        },
+        {
+          "x": 120,
+          "y": 673.03125,
+          "width": 594,
+          "height": 276.90625,
+          "bottom": 949.9375
+        },
+        {
+          "x": 726,
+          "y": 673.03125,
+          "width": 594,
+          "height": 276.90625,
+          "bottom": 949.9375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 499.9375,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 565.0625
+          },
+          {
+            "x": 137,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 328.328125,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 519.65625,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 499.9375,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 565.0625
+          },
+          {
+            "x": 743,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 934.328125,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 1125.65625,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27588WB2018PTC134387",
+        "U55876TG1990PTC102192",
+        "U83575UP2009PTC143840",
+        "U58638TG1987PTC139867"
+      ],
+      "primaryCount": 4
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "possible",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 408.078125,
+          "width": 594,
+          "height": 276.90625,
+          "bottom": 684.984375
+        },
+        {
+          "x": 726,
+          "y": 408.078125,
+          "width": 594,
+          "height": 276.90625,
+          "bottom": 684.984375
+        },
+        {
+          "x": 120,
+          "y": 696.984375,
+          "width": 594,
+          "height": 276.90625,
+          "bottom": 973.890625
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 523.890625,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 589.015625
+          },
+          {
+            "x": 137,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          },
+          {
+            "x": 328.328125,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          },
+          {
+            "x": 519.65625,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 523.890625,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 589.015625
+          },
+          {
+            "x": 743,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          },
+          {
+            "x": 934.328125,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          },
+          {
+            "x": 1125.65625,
+            "y": 599.015625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 667.984375
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.12,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U90022DL2017PTC126578",
+        "U60065GJ2012PTC149868",
+        "U95186RJ1992PTC115207"
+      ],
+      "primaryCount": 3
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "variant",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 408.078125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 661.03125
+        },
+        {
+          "x": 726,
+          "y": 408.078125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 661.03125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 499.9375,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 565.0625
+          },
+          {
+            "x": 137,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 328.328125,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 519.65625,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 499.9375,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 565.0625
+          },
+          {
+            "x": 743,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 934.328125,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          },
+          {
+            "x": 1125.65625,
+            "y": 575.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 644.03125
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U52013DL2011PTC154526",
+        "U98362GJ2011PTC102877"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "broad",
+      "layout": "table",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 121,
+          "y": 461.453125,
+          "width": 1198,
+          "height": 71.328125,
+          "bottom": 532.78125
+        },
+        {
+          "x": 121,
+          "y": 532.78125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 605.109375
+        },
+        {
+          "x": 121,
+          "y": 605.109375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 677.4375
+        },
+        {
+          "x": 121,
+          "y": 677.4375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 749.765625
+        },
+        {
+          "x": 121,
+          "y": 749.765625,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 822.09375
+        },
+        {
+          "x": 121,
+          "y": 822.09375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 894.421875
+        },
+        {
+          "x": 121,
+          "y": 894.421875,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 966.75
+        },
+        {
+          "x": 121,
+          "y": 966.75,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1063.03125
+        },
+        {
+          "x": 121,
+          "y": 1063.03125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1135.359375
+        },
+        {
+          "x": 121,
+          "y": 1135.359375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1207.6875
+        },
+        {
+          "x": 121,
+          "y": 1207.6875,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1280.015625
+        },
+        {
+          "x": 121,
+          "y": 1280.015625,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1376.296875
+        },
+        {
+          "x": 121,
+          "y": 1376.296875,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1448.625
+        },
+        {
+          "x": 121,
+          "y": 1448.625,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1520.953125
+        },
+        {
+          "x": 121,
+          "y": 1520.953125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1593.28125
+        },
+        {
+          "x": 121,
+          "y": 1593.28125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1665.609375
+        },
+        {
+          "x": 121,
+          "y": 1665.609375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1737.9375
+        },
+        {
+          "x": 121,
+          "y": 1737.9375,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1834.21875
+        },
+        {
+          "x": 121,
+          "y": 1834.21875,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1906.546875
+        },
+        {
+          "x": 121,
+          "y": 1906.546875,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1978.875
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 6,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "long-name",
+      "layout": "single",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 327.140625,
+          "width": 1200,
+          "height": 184.09375,
+          "bottom": 511.234375
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U21285UP1992PTC156855"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "former",
+      "layout": "single",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 327.140625,
+          "width": 1200,
+          "height": 184.09375,
+          "bottom": 511.234375
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U91543WB1991PTC100411"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "filtered",
+      "layout": "table",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 121,
+          "y": 479.125,
+          "width": 1198,
+          "height": 71.328125,
+          "bottom": 550.453125
+        },
+        {
+          "x": 121,
+          "y": 550.453125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 622.78125
+        },
+        {
+          "x": 121,
+          "y": 622.78125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 695.109375
+        },
+        {
+          "x": 121,
+          "y": 695.109375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 767.4375
+        },
+        {
+          "x": 121,
+          "y": 767.4375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 839.765625
+        },
+        {
+          "x": 121,
+          "y": 839.765625,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 912.09375
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 5,
+      "contrastMin": 7,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U29338KA2014PTC124523",
+        "U33383KA2020PTC173843",
+        "U43824KA2019PTC172473",
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002",
+        "U94503KA2024PTC130140"
+      ],
+      "primaryCount": 6
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "filtered-twin",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 468.078125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 721.03125
+        },
+        {
+          "x": 726,
+          "y": 468.078125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 721.03125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 559.9375,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 625.0625
+          },
+          {
+            "x": 137,
+            "y": 635.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 704.03125
+          },
+          {
+            "x": 328.328125,
+            "y": 635.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 704.03125
+          },
+          {
+            "x": 519.65625,
+            "y": 635.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 704.03125
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 559.9375,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 625.0625
+          },
+          {
+            "x": 743,
+            "y": 635.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 704.03125
+          },
+          {
+            "x": 934.328125,
+            "y": 635.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 704.03125
+          },
+          {
+            "x": 1125.65625,
+            "y": 635.0625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 704.03125
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "filtered-empty",
+      "layout": null,
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": null,
+      "font": null,
+      "headers": 0,
+      "status": "loaded",
+      "ids": [],
+      "primaryCount": 0
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "empty",
+      "layout": null,
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": null,
+      "font": null,
+      "headers": 0,
+      "status": "loaded",
+      "ids": [],
+      "primaryCount": 0
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "single",
+      "layout": "single",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 491.046875,
+          "width": 354,
+          "height": 331.609375,
+          "bottom": 822.65625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 616.625,
+          "width": 354,
+          "height": 331.609375,
+          "bottom": 948.234375
+        },
+        {
+          "x": 18,
+          "y": 958.234375,
+          "width": 354,
+          "height": 331.609375,
+          "bottom": 1289.84375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 725.015625,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 788.140625
+          },
+          {
+            "x": 32,
+            "y": 796.140625,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 863.109375
+          },
+          {
+            "x": 200,
+            "y": 796.140625,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 863.109375
+          },
+          {
+            "x": 32,
+            "y": 871.109375,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 934.234375
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 1066.625,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1129.75
+          },
+          {
+            "x": 32,
+            "y": 1137.75,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1204.71875
+          },
+          {
+            "x": 200,
+            "y": 1137.75,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1204.71875
+          },
+          {
+            "x": 32,
+            "y": 1212.71875,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1275.84375
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "max-group",
+      "layout": "comparison",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 637.953125,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 946.34375
+        },
+        {
+          "x": 18,
+          "y": 956.34375,
+          "width": 354,
+          "height": 332.34375,
+          "bottom": 1288.6875
+        },
+        {
+          "x": 18,
+          "y": 1298.6875,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 1607.078125
+        },
+        {
+          "x": 18,
+          "y": 1617.078125,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 1925.46875
+        },
+        {
+          "x": 18,
+          "y": 1935.46875,
+          "width": 354,
+          "height": 332.34375,
+          "bottom": 2267.8125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 723.125,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 786.25
+          },
+          {
+            "x": 32,
+            "y": 794.25,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 861.21875
+          },
+          {
+            "x": 200,
+            "y": 794.25,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 861.21875
+          },
+          {
+            "x": 32,
+            "y": 869.21875,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 932.34375
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 1065.46875,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1128.59375
+          },
+          {
+            "x": 32,
+            "y": 1136.59375,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1203.5625
+          },
+          {
+            "x": 200,
+            "y": 1136.59375,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1203.5625
+          },
+          {
+            "x": 32,
+            "y": 1211.5625,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1274.6875
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U10578RJ2006PTC147813",
+        "U16488TG1997PTC100685",
+        "U36240MH2012PTC125756",
+        "U41667KA1994PTC104110",
+        "U98736TG2000PTC157129"
+      ],
+      "primaryCount": 5
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "long-status",
+      "layout": "table",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 19,
+          "y": 621.265625,
+          "width": 352,
+          "height": 207.796875,
+          "bottom": 829.0625
+        },
+        {
+          "x": 19,
+          "y": 829.0625,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 1037.859375
+        },
+        {
+          "x": 19,
+          "y": 1037.859375,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 1246.65625
+        },
+        {
+          "x": 19,
+          "y": 1246.65625,
+          "width": 352,
+          "height": 231.171875,
+          "bottom": 1477.828125
+        },
+        {
+          "x": 19,
+          "y": 1477.828125,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 1686.625
+        },
+        {
+          "x": 19,
+          "y": 1686.625,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 1895.421875
+        },
+        {
+          "x": 19,
+          "y": 1895.421875,
+          "width": 352,
+          "height": 232.75,
+          "bottom": 2128.171875
+        },
+        {
+          "x": 19,
+          "y": 2128.171875,
+          "width": 352,
+          "height": 232.75,
+          "bottom": 2360.921875
+        },
+        {
+          "x": 19,
+          "y": 2360.921875,
+          "width": 352,
+          "height": 232.75,
+          "bottom": 2593.671875
+        },
+        {
+          "x": 19,
+          "y": 2593.671875,
+          "width": 352,
+          "height": 232.75,
+          "bottom": 2826.421875
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.57,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U37376DL1997PTC122742",
+        "U50539TG2009PTC127674",
+        "U69439KL2013PTC117536",
+        "U79184TG2002PLC114522",
+        "U28050GJ2000PTC178227",
+        "U53987GJ2022PTC151101",
+        "U60065GJ2012PTC149868",
+        "U86586MH2014PLC102740"
+      ],
+      "primaryCount": 10
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "ambiguous",
+      "layout": "comparison",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 637.953125,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 946.34375
+        },
+        {
+          "x": 18,
+          "y": 956.34375,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 1264.734375
+        },
+        {
+          "x": 18,
+          "y": 1274.734375,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 1583.125
+        },
+        {
+          "x": 18,
+          "y": 1593.125,
+          "width": 354,
+          "height": 332.34375,
+          "bottom": 1925.46875
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 723.125,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 786.25
+          },
+          {
+            "x": 32,
+            "y": 794.25,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 861.21875
+          },
+          {
+            "x": 200,
+            "y": 794.25,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 861.21875
+          },
+          {
+            "x": 32,
+            "y": 869.21875,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 932.34375
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 1041.515625,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1104.640625
+          },
+          {
+            "x": 32,
+            "y": 1112.640625,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1179.609375
+          },
+          {
+            "x": 200,
+            "y": 1112.640625,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1179.609375
+          },
+          {
+            "x": 32,
+            "y": 1187.609375,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1250.734375
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27588WB2018PTC134387",
+        "U55876TG1990PTC102192",
+        "U83575UP2009PTC143840",
+        "U58638TG1987PTC139867"
+      ],
+      "primaryCount": 4
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "possible",
+      "layout": "comparison",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 637.953125,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 946.34375
+        },
+        {
+          "x": 18,
+          "y": 956.34375,
+          "width": 354,
+          "height": 349.234375,
+          "bottom": 1305.578125
+        },
+        {
+          "x": 18,
+          "y": 1315.578125,
+          "width": 354,
+          "height": 332.34375,
+          "bottom": 1647.921875
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 723.125,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 786.25
+          },
+          {
+            "x": 32,
+            "y": 794.25,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 861.21875
+          },
+          {
+            "x": 200,
+            "y": 794.25,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 861.21875
+          },
+          {
+            "x": 32,
+            "y": 869.21875,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 932.34375
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 1065.46875,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1128.59375
+          },
+          {
+            "x": 32,
+            "y": 1136.59375,
+            "width": 158,
+            "height": 83.859375,
+            "bottom": 1220.453125
+          },
+          {
+            "x": 200,
+            "y": 1136.59375,
+            "width": 158,
+            "height": 83.859375,
+            "bottom": 1220.453125
+          },
+          {
+            "x": 32,
+            "y": 1228.453125,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1291.578125
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.12,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U90022DL2017PTC126578",
+        "U60065GJ2012PTC149868",
+        "U95186RJ1992PTC115207"
+      ],
+      "primaryCount": 3
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "variant",
+      "layout": "comparison",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 637.953125,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 946.34375
+        },
+        {
+          "x": 18,
+          "y": 956.34375,
+          "width": 354,
+          "height": 308.390625,
+          "bottom": 1264.734375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 723.125,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 786.25
+          },
+          {
+            "x": 32,
+            "y": 794.25,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 861.21875
+          },
+          {
+            "x": 200,
+            "y": 794.25,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 861.21875
+          },
+          {
+            "x": 32,
+            "y": 869.21875,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 932.34375
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 1041.515625,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1104.640625
+          },
+          {
+            "x": 32,
+            "y": 1112.640625,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1179.609375
+          },
+          {
+            "x": 200,
+            "y": 1112.640625,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1179.609375
+          },
+          {
+            "x": 32,
+            "y": 1187.609375,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1250.734375
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U52013DL2011PTC154526",
+        "U98362GJ2011PTC102877"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "broad",
+      "layout": "table",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 19,
+          "y": 603.59375,
+          "width": 352,
+          "height": 230.171875,
+          "bottom": 833.765625
+        },
+        {
+          "x": 19,
+          "y": 833.765625,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 1027
+        },
+        {
+          "x": 19,
+          "y": 1027,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 1235.796875
+        },
+        {
+          "x": 19,
+          "y": 1235.796875,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 1429.03125
+        },
+        {
+          "x": 19,
+          "y": 1429.03125,
+          "width": 352,
+          "height": 231.171875,
+          "bottom": 1660.203125
+        },
+        {
+          "x": 19,
+          "y": 1660.203125,
+          "width": 352,
+          "height": 231.171875,
+          "bottom": 1891.375
+        },
+        {
+          "x": 19,
+          "y": 1891.375,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 2084.609375
+        },
+        {
+          "x": 19,
+          "y": 2084.609375,
+          "width": 352,
+          "height": 217.1875,
+          "bottom": 2301.796875
+        },
+        {
+          "x": 19,
+          "y": 2301.796875,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 2510.59375
+        },
+        {
+          "x": 19,
+          "y": 2510.59375,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 2719.390625
+        },
+        {
+          "x": 19,
+          "y": 2719.390625,
+          "width": 352,
+          "height": 215.609375,
+          "bottom": 2935
+        },
+        {
+          "x": 19,
+          "y": 2935,
+          "width": 352,
+          "height": 241.140625,
+          "bottom": 3176.140625
+        },
+        {
+          "x": 19,
+          "y": 3176.140625,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 3384.9375
+        },
+        {
+          "x": 19,
+          "y": 3384.9375,
+          "width": 352,
+          "height": 215.609375,
+          "bottom": 3600.546875
+        },
+        {
+          "x": 19,
+          "y": 3600.546875,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 3793.78125
+        },
+        {
+          "x": 19,
+          "y": 3793.78125,
+          "width": 352,
+          "height": 208.796875,
+          "bottom": 4002.578125
+        },
+        {
+          "x": 19,
+          "y": 4002.578125,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 4195.8125
+        },
+        {
+          "x": 19,
+          "y": 4195.8125,
+          "width": 352,
+          "height": 232.75,
+          "bottom": 4428.5625
+        },
+        {
+          "x": 19,
+          "y": 4428.5625,
+          "width": 352,
+          "height": 215.609375,
+          "bottom": 4644.171875
+        },
+        {
+          "x": 19,
+          "y": 4644.171875,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 4837.40625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "long-name",
+      "layout": "single",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 491.046875,
+          "width": 354,
+          "height": 331.609375,
+          "bottom": 822.65625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U21285UP1992PTC156855"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "former",
+      "layout": "single",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 491.046875,
+          "width": 354,
+          "height": 332.34375,
+          "bottom": 823.390625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U91543WB1991PTC100411"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "filtered",
+      "layout": "table",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 19,
+          "y": 621.265625,
+          "width": 352,
+          "height": 214.609375,
+          "bottom": 835.875
+        },
+        {
+          "x": 19,
+          "y": 835.875,
+          "width": 352,
+          "height": 215.609375,
+          "bottom": 1051.484375
+        },
+        {
+          "x": 19,
+          "y": 1051.484375,
+          "width": 352,
+          "height": 215.609375,
+          "bottom": 1267.09375
+        },
+        {
+          "x": 19,
+          "y": 1267.09375,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 1460.328125
+        },
+        {
+          "x": 19,
+          "y": 1460.328125,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 1653.5625
+        },
+        {
+          "x": 19,
+          "y": 1653.5625,
+          "width": 352,
+          "height": 193.234375,
+          "bottom": 1846.796875
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.78,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U29338KA2014PTC124523",
+        "U33383KA2020PTC173843",
+        "U43824KA2019PTC172473",
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002",
+        "U94503KA2024PTC130140"
+      ],
+      "primaryCount": 6
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "filtered-twin",
+      "layout": "comparison",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 676.625,
+          "width": 354,
+          "height": 331.609375,
+          "bottom": 1008.234375
+        },
+        {
+          "x": 18,
+          "y": 1018.234375,
+          "width": 354,
+          "height": 331.609375,
+          "bottom": 1349.84375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 785.015625,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 848.140625
+          },
+          {
+            "x": 32,
+            "y": 856.140625,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 923.109375
+          },
+          {
+            "x": 200,
+            "y": 856.140625,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 923.109375
+          },
+          {
+            "x": 32,
+            "y": 931.109375,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 994.234375
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 1126.625,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1189.75
+          },
+          {
+            "x": 32,
+            "y": 1197.75,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1264.71875
+          },
+          {
+            "x": 200,
+            "y": 1197.75,
+            "width": 158,
+            "height": 66.96875,
+            "bottom": 1264.71875
+          },
+          {
+            "x": 32,
+            "y": 1272.71875,
+            "width": 326,
+            "height": 63.125,
+            "bottom": 1335.84375
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "filtered-empty",
+      "layout": null,
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": null,
+      "font": null,
+      "headers": 0,
+      "status": "loaded",
+      "ids": [],
+      "primaryCount": 0
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "empty",
+      "layout": null,
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": null,
+      "font": null,
+      "headers": 0,
+      "status": "loaded",
+      "ids": [],
+      "primaryCount": 0
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "single",
+      "layout": "single",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 12,
+          "y": 571.234375,
+          "width": 296,
+          "height": 331.15625,
+          "bottom": 902.390625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 12,
+          "y": 739.75,
+          "width": 296,
+          "height": 331.15625,
+          "bottom": 1070.90625
+        },
+        {
+          "x": 12,
+          "y": 1080.90625,
+          "width": 296,
+          "height": 331.15625,
+          "bottom": 1412.0625
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 26,
+            "y": 848.140625,
+            "width": 268,
+            "height": 63.125,
+            "bottom": 911.265625
+          },
+          {
+            "x": 26,
+            "y": 919.265625,
+            "width": 116.09375,
+            "height": 66.515625,
+            "bottom": 985.78125
+          },
+          {
+            "x": 152.09375,
+            "y": 919.265625,
+            "width": 141.90625,
+            "height": 66.515625,
+            "bottom": 985.78125
+          },
+          {
+            "x": 26,
+            "y": 993.78125,
+            "width": 268,
+            "height": 63.125,
+            "bottom": 1056.90625
+          }
+        ],
+        [
+          {
+            "x": 26,
+            "y": 1189.296875,
+            "width": 268,
+            "height": 63.125,
+            "bottom": 1252.421875
+          },
+          {
+            "x": 26,
+            "y": 1260.421875,
+            "width": 116.09375,
+            "height": 66.515625,
+            "bottom": 1326.9375
+          },
+          {
+            "x": 152.09375,
+            "y": 1260.421875,
+            "width": 141.90625,
+            "height": 66.515625,
+            "bottom": 1326.9375
+          },
+          {
+            "x": 26,
+            "y": 1334.9375,
+            "width": 268,
+            "height": 63.125,
+            "bottom": 1398.0625
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "ambiguous",
+      "layout": "comparison",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 12,
+          "y": 748.921875,
+          "width": 296,
+          "height": 351.5625,
+          "bottom": 1100.484375
+        },
+        {
+          "x": 12,
+          "y": 1110.484375,
+          "width": 296,
+          "height": 331.15625,
+          "bottom": 1441.640625
+        },
+        {
+          "x": 12,
+          "y": 1451.640625,
+          "width": 296,
+          "height": 351.5625,
+          "bottom": 1803.203125
+        },
+        {
+          "x": 12,
+          "y": 1813.203125,
+          "width": 296,
+          "height": 375.0625,
+          "bottom": 2188.265625
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 26,
+            "y": 857.3125,
+            "width": 268,
+            "height": 63.125,
+            "bottom": 920.4375
+          },
+          {
+            "x": 26,
+            "y": 928.4375,
+            "width": 116.09375,
+            "height": 86.921875,
+            "bottom": 1015.359375
+          },
+          {
+            "x": 152.09375,
+            "y": 928.4375,
+            "width": 141.90625,
+            "height": 86.921875,
+            "bottom": 1015.359375
+          },
+          {
+            "x": 26,
+            "y": 1023.359375,
+            "width": 268,
+            "height": 63.125,
+            "bottom": 1086.484375
+          }
+        ],
+        [
+          {
+            "x": 26,
+            "y": 1218.875,
+            "width": 268,
+            "height": 63.125,
+            "bottom": 1282
+          },
+          {
+            "x": 26,
+            "y": 1290,
+            "width": 116.09375,
+            "height": 66.515625,
+            "bottom": 1356.515625
+          },
+          {
+            "x": 152.09375,
+            "y": 1290,
+            "width": 141.90625,
+            "height": 66.515625,
+            "bottom": 1356.515625
+          },
+          {
+            "x": 26,
+            "y": 1364.515625,
+            "width": 268,
+            "height": 63.125,
+            "bottom": 1427.640625
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27588WB2018PTC134387",
+        "U55876TG1990PTC102192",
+        "U83575UP2009PTC143840",
+        "U58638TG1987PTC139867"
+      ],
+      "primaryCount": 4
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "long-name",
+      "layout": "single",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 12,
+          "y": 571.234375,
+          "width": 296,
+          "height": 351.5625,
+          "bottom": 922.796875
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U21285UP1992PTC156855"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "broad",
+      "layout": "table",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 13,
+          "y": 683.78125,
+          "width": 294,
+          "height": 270.28125,
+          "bottom": 954.0625
+        },
+        {
+          "x": 13,
+          "y": 954.0625,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 1225.34375
+        },
+        {
+          "x": 13,
+          "y": 1225.34375,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 1496.625
+        },
+        {
+          "x": 13,
+          "y": 1496.625,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 1767.90625
+        },
+        {
+          "x": 13,
+          "y": 1767.90625,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 2039.1875
+        },
+        {
+          "x": 13,
+          "y": 2039.1875,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 2310.46875
+        },
+        {
+          "x": 13,
+          "y": 2310.46875,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 2581.75
+        },
+        {
+          "x": 13,
+          "y": 2581.75,
+          "width": 294,
+          "height": 295.234375,
+          "bottom": 2876.984375
+        },
+        {
+          "x": 13,
+          "y": 2876.984375,
+          "width": 294,
+          "height": 288.171875,
+          "bottom": 3165.15625
+        },
+        {
+          "x": 13,
+          "y": 3165.15625,
+          "width": 294,
+          "height": 288.171875,
+          "bottom": 3453.328125
+        },
+        {
+          "x": 13,
+          "y": 3453.328125,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 3724.609375
+        },
+        {
+          "x": 13,
+          "y": 3724.609375,
+          "width": 294,
+          "height": 296.8125,
+          "bottom": 4021.421875
+        },
+        {
+          "x": 13,
+          "y": 4021.421875,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 4292.703125
+        },
+        {
+          "x": 13,
+          "y": 4292.703125,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 4563.984375
+        },
+        {
+          "x": 13,
+          "y": 4563.984375,
+          "width": 294,
+          "height": 248.90625,
+          "bottom": 4812.890625
+        },
+        {
+          "x": 13,
+          "y": 4812.890625,
+          "width": 294,
+          "height": 288.171875,
+          "bottom": 5101.0625
+        },
+        {
+          "x": 13,
+          "y": 5101.0625,
+          "width": 294,
+          "height": 248.90625,
+          "bottom": 5349.96875
+        },
+        {
+          "x": 13,
+          "y": 5349.96875,
+          "width": 294,
+          "height": 295.234375,
+          "bottom": 5645.203125
+        },
+        {
+          "x": 13,
+          "y": 5645.203125,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 5916.484375
+        },
+        {
+          "x": 13,
+          "y": 5916.484375,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 6187.765625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "long-status",
+      "layout": "table",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 13,
+          "y": 701.453125,
+          "width": 294,
+          "height": 287.171875,
+          "bottom": 988.625
+        },
+        {
+          "x": 13,
+          "y": 988.625,
+          "width": 294,
+          "height": 288.171875,
+          "bottom": 1276.796875
+        },
+        {
+          "x": 13,
+          "y": 1276.796875,
+          "width": 294,
+          "height": 288.171875,
+          "bottom": 1564.96875
+        },
+        {
+          "x": 13,
+          "y": 1564.96875,
+          "width": 294,
+          "height": 288.171875,
+          "bottom": 1853.140625
+        },
+        {
+          "x": 13,
+          "y": 1853.140625,
+          "width": 294,
+          "height": 288.171875,
+          "bottom": 2141.3125
+        },
+        {
+          "x": 13,
+          "y": 2141.3125,
+          "width": 294,
+          "height": 265.796875,
+          "bottom": 2407.109375
+        },
+        {
+          "x": 13,
+          "y": 2407.109375,
+          "width": 294,
+          "height": 332.078125,
+          "bottom": 2739.1875
+        },
+        {
+          "x": 13,
+          "y": 2739.1875,
+          "width": 294,
+          "height": 309.703125,
+          "bottom": 3048.890625
+        },
+        {
+          "x": 13,
+          "y": 3048.890625,
+          "width": 294,
+          "height": 312.125,
+          "bottom": 3361.015625
+        },
+        {
+          "x": 13,
+          "y": 3361.015625,
+          "width": 294,
+          "height": 289.75,
+          "bottom": 3650.765625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.57,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U37376DL1997PTC122742",
+        "U50539TG2009PTC127674",
+        "U69439KL2013PTC117536",
+        "U79184TG2002PLC114522",
+        "U28050GJ2000PTC178227",
+        "U53987GJ2022PTC151101",
+        "U60065GJ2012PTC149868",
+        "U86586MH2014PLC102740"
+      ],
+      "primaryCount": 10
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "filtered",
+      "layout": "table",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 13,
+          "y": 701.453125,
+          "width": 294,
+          "height": 270.28125,
+          "bottom": 971.734375
+        },
+        {
+          "x": 13,
+          "y": 971.734375,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 1243.015625
+        },
+        {
+          "x": 13,
+          "y": 1243.015625,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 1514.296875
+        },
+        {
+          "x": 13,
+          "y": 1514.296875,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 1785.578125
+        },
+        {
+          "x": 13,
+          "y": 1785.578125,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 2056.859375
+        },
+        {
+          "x": 13,
+          "y": 2056.859375,
+          "width": 294,
+          "height": 271.28125,
+          "bottom": 2328.140625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.78,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U29338KA2014PTC124523",
+        "U33383KA2020PTC173843",
+        "U43824KA2019PTC172473",
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002",
+        "U94503KA2024PTC130140"
+      ],
+      "primaryCount": 6
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "empty",
+      "layout": null,
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": null,
+      "font": null,
+      "headers": 0,
+      "status": "loaded",
+      "ids": [],
+      "primaryCount": 0
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 844,
+      "h": 390,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 24,
+          "y": 484.140625,
+          "width": 796,
+          "height": 237.265625,
+          "bottom": 721.40625
+        },
+        {
+          "x": 24,
+          "y": 731.40625,
+          "width": 796,
+          "height": 237.265625,
+          "bottom": 968.671875
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 38,
+            "y": 569.3125,
+            "width": 767.984375,
+            "height": 63.125,
+            "bottom": 632.4375
+          },
+          {
+            "x": 38,
+            "y": 640.4375,
+            "width": 249.328125,
+            "height": 66.96875,
+            "bottom": 707.40625
+          },
+          {
+            "x": 297.328125,
+            "y": 640.4375,
+            "width": 249.328125,
+            "height": 66.96875,
+            "bottom": 707.40625
+          },
+          {
+            "x": 556.65625,
+            "y": 640.4375,
+            "width": 249.328125,
+            "height": 66.96875,
+            "bottom": 707.40625
+          }
+        ],
+        [
+          {
+            "x": 38,
+            "y": 816.578125,
+            "width": 767.984375,
+            "height": 63.125,
+            "bottom": 879.703125
+          },
+          {
+            "x": 38,
+            "y": 887.703125,
+            "width": 249.328125,
+            "height": 66.96875,
+            "bottom": 954.671875
+          },
+          {
+            "x": 297.328125,
+            "y": 887.703125,
+            "width": 249.328125,
+            "height": 66.96875,
+            "bottom": 954.671875
+          },
+          {
+            "x": 556.65625,
+            "y": 887.703125,
+            "width": 249.328125,
+            "height": 66.96875,
+            "bottom": 954.671875
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 844,
+      "h": 390,
+      "case": "broad",
+      "layout": "table",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 25,
+          "y": 494.140625,
+          "width": 794,
+          "height": 196.6875,
+          "bottom": 690.828125
+        },
+        {
+          "x": 25,
+          "y": 690.828125,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 888.515625
+        },
+        {
+          "x": 25,
+          "y": 888.515625,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1086.203125
+        },
+        {
+          "x": 25,
+          "y": 1086.203125,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1283.890625
+        },
+        {
+          "x": 25,
+          "y": 1283.890625,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1481.578125
+        },
+        {
+          "x": 25,
+          "y": 1481.578125,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1679.265625
+        },
+        {
+          "x": 25,
+          "y": 1679.265625,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1876.953125
+        },
+        {
+          "x": 25,
+          "y": 1876.953125,
+          "width": 794,
+          "height": 221.640625,
+          "bottom": 2098.59375
+        },
+        {
+          "x": 25,
+          "y": 2098.59375,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 2296.28125
+        },
+        {
+          "x": 25,
+          "y": 2296.28125,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 2493.96875
+        },
+        {
+          "x": 25,
+          "y": 2493.96875,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 2691.65625
+        },
+        {
+          "x": 25,
+          "y": 2691.65625,
+          "width": 794,
+          "height": 221.640625,
+          "bottom": 2913.296875
+        },
+        {
+          "x": 25,
+          "y": 2913.296875,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 3110.984375
+        },
+        {
+          "x": 25,
+          "y": 3110.984375,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 3308.671875
+        },
+        {
+          "x": 25,
+          "y": 3308.671875,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 3506.359375
+        },
+        {
+          "x": 25,
+          "y": 3506.359375,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 3704.046875
+        },
+        {
+          "x": 25,
+          "y": 3704.046875,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 3901.734375
+        },
+        {
+          "x": 25,
+          "y": 3901.734375,
+          "width": 794,
+          "height": 221.640625,
+          "bottom": 4123.375
+        },
+        {
+          "x": 25,
+          "y": 4123.375,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 4321.0625
+        },
+        {
+          "x": 25,
+          "y": 4321.0625,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 4518.75
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 844,
+      "h": 390,
+      "case": "long-status",
+      "layout": "table",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 25,
+          "y": 511.8125,
+          "width": 794,
+          "height": 196.6875,
+          "bottom": 708.5
+        },
+        {
+          "x": 25,
+          "y": 708.5,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 906.1875
+        },
+        {
+          "x": 25,
+          "y": 906.1875,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1103.875
+        },
+        {
+          "x": 25,
+          "y": 1103.875,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1301.5625
+        },
+        {
+          "x": 25,
+          "y": 1301.5625,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1499.25
+        },
+        {
+          "x": 25,
+          "y": 1499.25,
+          "width": 794,
+          "height": 197.6875,
+          "bottom": 1696.9375
+        },
+        {
+          "x": 25,
+          "y": 1696.9375,
+          "width": 794,
+          "height": 221.640625,
+          "bottom": 1918.578125
+        },
+        {
+          "x": 25,
+          "y": 1918.578125,
+          "width": 794,
+          "height": 221.640625,
+          "bottom": 2140.21875
+        },
+        {
+          "x": 25,
+          "y": 2140.21875,
+          "width": 794,
+          "height": 221.640625,
+          "bottom": 2361.859375
+        },
+        {
+          "x": 25,
+          "y": 2361.859375,
+          "width": 794,
+          "height": 221.640625,
+          "bottom": 2583.5
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.57,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U37376DL1997PTC122742",
+        "U50539TG2009PTC127674",
+        "U69439KL2013PTC117536",
+        "U79184TG2002PLC114522",
+        "U28050GJ2000PTC178227",
+        "U53987GJ2022PTC151101",
+        "U60065GJ2012PTC149868",
+        "U86586MH2014PLC102740"
+      ],
+      "primaryCount": 10
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 844,
+      "h": 390,
+      "case": "long-name",
+      "layout": "single",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 24,
+          "y": 403.203125,
+          "width": 796,
+          "height": 237.265625,
+          "bottom": 640.46875
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U21285UP1992PTC156855"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 768,
+      "h": 1024,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 528.59375,
+          "width": 732,
+          "height": 237.265625,
+          "bottom": 765.859375
+        },
+        {
+          "x": 18,
+          "y": 775.859375,
+          "width": 732,
+          "height": 237.265625,
+          "bottom": 1013.125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 613.765625,
+            "width": 704,
+            "height": 63.125,
+            "bottom": 676.890625
+          },
+          {
+            "x": 32,
+            "y": 684.890625,
+            "width": 228,
+            "height": 66.96875,
+            "bottom": 751.859375
+          },
+          {
+            "x": 270,
+            "y": 684.890625,
+            "width": 228,
+            "height": 66.96875,
+            "bottom": 751.859375
+          },
+          {
+            "x": 508,
+            "y": 684.890625,
+            "width": 228,
+            "height": 66.96875,
+            "bottom": 751.859375
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 861.03125,
+            "width": 704,
+            "height": 63.125,
+            "bottom": 924.15625
+          },
+          {
+            "x": 32,
+            "y": 932.15625,
+            "width": 228,
+            "height": 66.96875,
+            "bottom": 999.125
+          },
+          {
+            "x": 270,
+            "y": 932.15625,
+            "width": 228,
+            "height": 66.96875,
+            "bottom": 999.125
+          },
+          {
+            "x": 508,
+            "y": 932.15625,
+            "width": 228,
+            "height": 66.96875,
+            "bottom": 999.125
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 768,
+      "h": 1024,
+      "case": "broad",
+      "layout": "table",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 19,
+          "y": 538.59375,
+          "width": 730,
+          "height": 192.234375,
+          "bottom": 730.828125
+        },
+        {
+          "x": 19,
+          "y": 730.828125,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 924.0625
+        },
+        {
+          "x": 19,
+          "y": 924.0625,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 1117.296875
+        },
+        {
+          "x": 19,
+          "y": 1117.296875,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 1310.53125
+        },
+        {
+          "x": 19,
+          "y": 1310.53125,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 1503.765625
+        },
+        {
+          "x": 19,
+          "y": 1503.765625,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 1697
+        },
+        {
+          "x": 19,
+          "y": 1697,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 1890.234375
+        },
+        {
+          "x": 19,
+          "y": 1890.234375,
+          "width": 730,
+          "height": 217.1875,
+          "bottom": 2107.421875
+        },
+        {
+          "x": 19,
+          "y": 2107.421875,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 2300.65625
+        },
+        {
+          "x": 19,
+          "y": 2300.65625,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 2493.890625
+        },
+        {
+          "x": 19,
+          "y": 2493.890625,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 2687.125
+        },
+        {
+          "x": 19,
+          "y": 2687.125,
+          "width": 730,
+          "height": 217.1875,
+          "bottom": 2904.3125
+        },
+        {
+          "x": 19,
+          "y": 2904.3125,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 3097.546875
+        },
+        {
+          "x": 19,
+          "y": 3097.546875,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 3290.78125
+        },
+        {
+          "x": 19,
+          "y": 3290.78125,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 3484.015625
+        },
+        {
+          "x": 19,
+          "y": 3484.015625,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 3677.25
+        },
+        {
+          "x": 19,
+          "y": 3677.25,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 3870.484375
+        },
+        {
+          "x": 19,
+          "y": 3870.484375,
+          "width": 730,
+          "height": 217.1875,
+          "bottom": 4087.671875
+        },
+        {
+          "x": 19,
+          "y": 4087.671875,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 4280.90625
+        },
+        {
+          "x": 19,
+          "y": 4280.90625,
+          "width": 730,
+          "height": 193.234375,
+          "bottom": 4474.140625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 2,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1024,
+      "h": 768,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 24,
+          "y": 484.140625,
+          "width": 482,
+          "height": 252.953125,
+          "bottom": 737.09375
+        },
+        {
+          "x": 518,
+          "y": 484.140625,
+          "width": 482,
+          "height": 252.953125,
+          "bottom": 737.09375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 41,
+            "y": 576,
+            "width": 448,
+            "height": 65.125,
+            "bottom": 641.125
+          },
+          {
+            "x": 41,
+            "y": 651.125,
+            "width": 140,
+            "height": 68.96875,
+            "bottom": 720.09375
+          },
+          {
+            "x": 195,
+            "y": 651.125,
+            "width": 140,
+            "height": 68.96875,
+            "bottom": 720.09375
+          },
+          {
+            "x": 349,
+            "y": 651.125,
+            "width": 140,
+            "height": 68.96875,
+            "bottom": 720.09375
+          }
+        ],
+        [
+          {
+            "x": 535,
+            "y": 576,
+            "width": 448,
+            "height": 65.125,
+            "bottom": 641.125
+          },
+          {
+            "x": 535,
+            "y": 651.125,
+            "width": 140,
+            "height": 68.96875,
+            "bottom": 720.09375
+          },
+          {
+            "x": 689,
+            "y": 651.125,
+            "width": 140,
+            "height": 68.96875,
+            "bottom": 720.09375
+          },
+          {
+            "x": 843,
+            "y": 651.125,
+            "width": 140,
+            "height": 68.96875,
+            "bottom": 720.09375
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1024,
+      "h": 768,
+      "case": "broad",
+      "layout": "table",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 25,
+          "y": 537.515625,
+          "width": 974,
+          "height": 93.703125,
+          "bottom": 631.21875
+        },
+        {
+          "x": 25,
+          "y": 631.21875,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 703.546875
+        },
+        {
+          "x": 25,
+          "y": 703.546875,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 775.875
+        },
+        {
+          "x": 25,
+          "y": 775.875,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 848.203125
+        },
+        {
+          "x": 25,
+          "y": 848.203125,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 920.53125
+        },
+        {
+          "x": 25,
+          "y": 920.53125,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 992.859375
+        },
+        {
+          "x": 25,
+          "y": 992.859375,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1065.1875
+        },
+        {
+          "x": 25,
+          "y": 1065.1875,
+          "width": 974,
+          "height": 96.28125,
+          "bottom": 1161.46875
+        },
+        {
+          "x": 25,
+          "y": 1161.46875,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1233.796875
+        },
+        {
+          "x": 25,
+          "y": 1233.796875,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1306.125
+        },
+        {
+          "x": 25,
+          "y": 1306.125,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1378.453125
+        },
+        {
+          "x": 25,
+          "y": 1378.453125,
+          "width": 974,
+          "height": 120.234375,
+          "bottom": 1498.6875
+        },
+        {
+          "x": 25,
+          "y": 1498.6875,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1571.015625
+        },
+        {
+          "x": 25,
+          "y": 1571.015625,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1643.34375
+        },
+        {
+          "x": 25,
+          "y": 1643.34375,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1715.671875
+        },
+        {
+          "x": 25,
+          "y": 1715.671875,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1788
+        },
+        {
+          "x": 25,
+          "y": 1788,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 1860.328125
+        },
+        {
+          "x": 25,
+          "y": 1860.328125,
+          "width": 974,
+          "height": 96.28125,
+          "bottom": 1956.609375
+        },
+        {
+          "x": 25,
+          "y": 1956.609375,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 2028.9375
+        },
+        {
+          "x": 25,
+          "y": 2028.9375,
+          "width": 974,
+          "height": 72.328125,
+          "bottom": 2101.265625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 2,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1280,
+      "h": 800,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 40,
+          "y": 407.78125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 660.734375
+        },
+        {
+          "x": 646,
+          "y": 407.78125,
+          "width": 594,
+          "height": 252.953125,
+          "bottom": 660.734375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 57,
+            "y": 499.640625,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 564.765625
+          },
+          {
+            "x": 57,
+            "y": 574.765625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 643.734375
+          },
+          {
+            "x": 248.328125,
+            "y": 574.765625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 643.734375
+          },
+          {
+            "x": 439.65625,
+            "y": 574.765625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 643.734375
+          }
+        ],
+        [
+          {
+            "x": 663,
+            "y": 499.640625,
+            "width": 559.984375,
+            "height": 65.125,
+            "bottom": 564.765625
+          },
+          {
+            "x": 663,
+            "y": 574.765625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 643.734375
+          },
+          {
+            "x": 854.328125,
+            "y": 574.765625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 643.734375
+          },
+          {
+            "x": 1045.65625,
+            "y": 574.765625,
+            "width": 177.328125,
+            "height": 68.96875,
+            "bottom": 643.734375
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "chromium",
+      "mode": "after",
+      "w": 1280,
+      "h": 800,
+      "case": "broad",
+      "layout": "table",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 41,
+          "y": 461.15625,
+          "width": 1198,
+          "height": 71.328125,
+          "bottom": 532.484375
+        },
+        {
+          "x": 41,
+          "y": 532.484375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 604.8125
+        },
+        {
+          "x": 41,
+          "y": 604.8125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 677.140625
+        },
+        {
+          "x": 41,
+          "y": 677.140625,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 749.46875
+        },
+        {
+          "x": 41,
+          "y": 749.46875,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 821.796875
+        },
+        {
+          "x": 41,
+          "y": 821.796875,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 894.125
+        },
+        {
+          "x": 41,
+          "y": 894.125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 966.453125
+        },
+        {
+          "x": 41,
+          "y": 966.453125,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1062.734375
+        },
+        {
+          "x": 41,
+          "y": 1062.734375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1135.0625
+        },
+        {
+          "x": 41,
+          "y": 1135.0625,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1207.390625
+        },
+        {
+          "x": 41,
+          "y": 1207.390625,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1279.71875
+        },
+        {
+          "x": 41,
+          "y": 1279.71875,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1376
+        },
+        {
+          "x": 41,
+          "y": 1376,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1448.328125
+        },
+        {
+          "x": 41,
+          "y": 1448.328125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1520.65625
+        },
+        {
+          "x": 41,
+          "y": 1520.65625,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1592.984375
+        },
+        {
+          "x": 41,
+          "y": 1592.984375,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1665.3125
+        },
+        {
+          "x": 41,
+          "y": 1665.3125,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1737.640625
+        },
+        {
+          "x": 41,
+          "y": 1737.640625,
+          "width": 1198,
+          "height": 96.28125,
+          "bottom": 1833.921875
+        },
+        {
+          "x": 41,
+          "y": 1833.921875,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1906.25
+        },
+        {
+          "x": 41,
+          "y": 1906.25,
+          "width": 1198,
+          "height": 72.328125,
+          "bottom": 1978.578125
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 4,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "\"IBM Plex Mono\", Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "single",
+      "layout": "single",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 327.453125,
+          "width": 1200,
+          "height": 184.4375,
+          "bottom": 511.890625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 408.203125,
+          "width": 594,
+          "height": 253.28125,
+          "bottom": 661.484375
+        },
+        {
+          "x": 726,
+          "y": 408.203125,
+          "width": 594,
+          "height": 253.28125,
+          "bottom": 661.484375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 500.046875,
+            "width": 560,
+            "height": 65.109375,
+            "bottom": 565.15625
+          },
+          {
+            "x": 137,
+            "y": 575.15625,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 644.484375
+          },
+          {
+            "x": 328.328125,
+            "y": 575.15625,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 644.484375
+          },
+          {
+            "x": 519.65625,
+            "y": 575.15625,
+            "width": 177.34375,
+            "height": 69.328125,
+            "bottom": 644.484375
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 500.046875,
+            "width": 560,
+            "height": 65.109375,
+            "bottom": 565.15625
+          },
+          {
+            "x": 743,
+            "y": 575.15625,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 644.484375
+          },
+          {
+            "x": 934.328125,
+            "y": 575.15625,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 644.484375
+          },
+          {
+            "x": 1125.65625,
+            "y": 575.15625,
+            "width": 177.34375,
+            "height": 69.328125,
+            "bottom": 644.484375
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "ambiguous",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 408.203125,
+          "width": 594,
+          "height": 253.28125,
+          "bottom": 661.484375
+        },
+        {
+          "x": 726,
+          "y": 408.203125,
+          "width": 594,
+          "height": 253.28125,
+          "bottom": 661.484375
+        },
+        {
+          "x": 120,
+          "y": 673.484375,
+          "width": 594,
+          "height": 277.21875,
+          "bottom": 950.703125
+        },
+        {
+          "x": 726,
+          "y": 673.484375,
+          "width": 594,
+          "height": 277.21875,
+          "bottom": 950.703125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 500.046875,
+            "width": 560,
+            "height": 65.109375,
+            "bottom": 565.15625
+          },
+          {
+            "x": 137,
+            "y": 575.15625,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 644.484375
+          },
+          {
+            "x": 328.328125,
+            "y": 575.15625,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 644.484375
+          },
+          {
+            "x": 519.65625,
+            "y": 575.15625,
+            "width": 177.34375,
+            "height": 69.328125,
+            "bottom": 644.484375
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 500.046875,
+            "width": 560,
+            "height": 65.109375,
+            "bottom": 565.15625
+          },
+          {
+            "x": 743,
+            "y": 575.15625,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 644.484375
+          },
+          {
+            "x": 934.328125,
+            "y": 575.15625,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 644.484375
+          },
+          {
+            "x": 1125.65625,
+            "y": 575.15625,
+            "width": 177.34375,
+            "height": 69.328125,
+            "bottom": 644.484375
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27588WB2018PTC134387",
+        "U55876TG1990PTC102192",
+        "U83575UP2009PTC143840",
+        "U58638TG1987PTC139867"
+      ],
+      "primaryCount": 4
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "possible",
+      "layout": "comparison",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 120,
+          "y": 408.203125,
+          "width": 594,
+          "height": 277.21875,
+          "bottom": 685.421875
+        },
+        {
+          "x": 726,
+          "y": 408.203125,
+          "width": 594,
+          "height": 277.21875,
+          "bottom": 685.421875
+        },
+        {
+          "x": 120,
+          "y": 697.421875,
+          "width": 594,
+          "height": 277.21875,
+          "bottom": 974.640625
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 137,
+            "y": 523.984375,
+            "width": 560,
+            "height": 65.109375,
+            "bottom": 589.09375
+          },
+          {
+            "x": 137,
+            "y": 599.09375,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 668.421875
+          },
+          {
+            "x": 328.328125,
+            "y": 599.09375,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 668.421875
+          },
+          {
+            "x": 519.65625,
+            "y": 599.09375,
+            "width": 177.34375,
+            "height": 69.328125,
+            "bottom": 668.421875
+          }
+        ],
+        [
+          {
+            "x": 743,
+            "y": 523.984375,
+            "width": 560,
+            "height": 65.109375,
+            "bottom": 589.09375
+          },
+          {
+            "x": 743,
+            "y": 599.09375,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 668.421875
+          },
+          {
+            "x": 934.328125,
+            "y": 599.09375,
+            "width": 177.328125,
+            "height": 69.328125,
+            "bottom": 668.421875
+          },
+          {
+            "x": 1125.65625,
+            "y": 599.09375,
+            "width": 177.34375,
+            "height": 69.328125,
+            "bottom": 668.421875
+          }
+        ]
+      ],
+      "visibleRows": 2,
+      "contrastMin": 6.12,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U90022DL2017PTC126578",
+        "U60065GJ2012PTC149868",
+        "U95186RJ1992PTC115207"
+      ],
+      "primaryCount": 3
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "broad",
+      "layout": "table",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 121,
+          "y": 461.703125,
+          "width": 1198,
+          "height": 71.3125,
+          "bottom": 533.015625
+        },
+        {
+          "x": 121,
+          "y": 533.015625,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 605.328125
+        },
+        {
+          "x": 121,
+          "y": 605.328125,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 677.640625
+        },
+        {
+          "x": 121,
+          "y": 677.640625,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 749.953125
+        },
+        {
+          "x": 121,
+          "y": 749.953125,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 822.265625
+        },
+        {
+          "x": 121,
+          "y": 822.265625,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 894.578125
+        },
+        {
+          "x": 121,
+          "y": 894.578125,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 966.890625
+        },
+        {
+          "x": 121,
+          "y": 966.890625,
+          "width": 1198,
+          "height": 96.25,
+          "bottom": 1063.140625
+        },
+        {
+          "x": 121,
+          "y": 1063.140625,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1135.453125
+        },
+        {
+          "x": 121,
+          "y": 1135.453125,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1207.765625
+        },
+        {
+          "x": 121,
+          "y": 1207.765625,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1280.078125
+        },
+        {
+          "x": 121,
+          "y": 1280.078125,
+          "width": 1198,
+          "height": 96.25,
+          "bottom": 1376.328125
+        },
+        {
+          "x": 121,
+          "y": 1376.328125,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1448.640625
+        },
+        {
+          "x": 121,
+          "y": 1448.640625,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1520.953125
+        },
+        {
+          "x": 121,
+          "y": 1520.953125,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1593.265625
+        },
+        {
+          "x": 121,
+          "y": 1593.265625,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1665.578125
+        },
+        {
+          "x": 121,
+          "y": 1665.578125,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1737.890625
+        },
+        {
+          "x": 121,
+          "y": 1737.890625,
+          "width": 1198,
+          "height": 96.25,
+          "bottom": 1834.140625
+        },
+        {
+          "x": 121,
+          "y": 1834.140625,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1906.453125
+        },
+        {
+          "x": 121,
+          "y": 1906.453125,
+          "width": 1198,
+          "height": 72.3125,
+          "bottom": 1978.765625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 6,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 1,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "filtered-empty",
+      "layout": null,
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": null,
+      "font": null,
+      "headers": 0,
+      "status": "loaded",
+      "ids": [],
+      "primaryCount": 0
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 1440,
+      "h": 900,
+      "case": "empty",
+      "layout": null,
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": null,
+      "font": null,
+      "headers": 0,
+      "status": "loaded",
+      "ids": [],
+      "primaryCount": 0
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "single",
+      "layout": "single",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 490.96875,
+          "width": 354,
+          "height": 331.921875,
+          "bottom": 822.890625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 616.46875,
+          "width": 354,
+          "height": 331.921875,
+          "bottom": 948.390625
+        },
+        {
+          "x": 18,
+          "y": 958.390625,
+          "width": 354,
+          "height": 331.921875,
+          "bottom": 1290.3125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 724.84375,
+            "width": 326,
+            "height": 63.109375,
+            "bottom": 787.953125
+          },
+          {
+            "x": 32,
+            "y": 795.953125,
+            "width": 158,
+            "height": 67.328125,
+            "bottom": 863.28125
+          },
+          {
+            "x": 200,
+            "y": 795.953125,
+            "width": 158,
+            "height": 67.328125,
+            "bottom": 863.28125
+          },
+          {
+            "x": 32,
+            "y": 871.28125,
+            "width": 326,
+            "height": 63.109375,
+            "bottom": 934.390625
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 1066.765625,
+            "width": 326,
+            "height": 63.109375,
+            "bottom": 1129.875
+          },
+          {
+            "x": 32,
+            "y": 1137.875,
+            "width": 158,
+            "height": 67.328125,
+            "bottom": 1205.203125
+          },
+          {
+            "x": 200,
+            "y": 1137.875,
+            "width": 158,
+            "height": 67.328125,
+            "bottom": 1205.203125
+          },
+          {
+            "x": 32,
+            "y": 1213.203125,
+            "width": 326,
+            "height": 63.109375,
+            "bottom": 1276.3125
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "ambiguous",
+      "layout": "comparison",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 637.78125,
+          "width": 354,
+          "height": 308.703125,
+          "bottom": 946.484375
+        },
+        {
+          "x": 18,
+          "y": 956.484375,
+          "width": 354,
+          "height": 308.703125,
+          "bottom": 1265.1875
+        },
+        {
+          "x": 18,
+          "y": 1275.1875,
+          "width": 354,
+          "height": 308.703125,
+          "bottom": 1583.890625
+        },
+        {
+          "x": 18,
+          "y": 1593.890625,
+          "width": 354,
+          "height": 332.640625,
+          "bottom": 1926.53125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 32,
+            "y": 722.9375,
+            "width": 326,
+            "height": 63.109375,
+            "bottom": 786.046875
+          },
+          {
+            "x": 32,
+            "y": 794.046875,
+            "width": 158,
+            "height": 67.328125,
+            "bottom": 861.375
+          },
+          {
+            "x": 200,
+            "y": 794.046875,
+            "width": 158,
+            "height": 67.328125,
+            "bottom": 861.375
+          },
+          {
+            "x": 32,
+            "y": 869.375,
+            "width": 326,
+            "height": 63.109375,
+            "bottom": 932.484375
+          }
+        ],
+        [
+          {
+            "x": 32,
+            "y": 1041.640625,
+            "width": 326,
+            "height": 63.109375,
+            "bottom": 1104.75
+          },
+          {
+            "x": 32,
+            "y": 1112.75,
+            "width": 158,
+            "height": 67.328125,
+            "bottom": 1180.078125
+          },
+          {
+            "x": 200,
+            "y": 1112.75,
+            "width": 158,
+            "height": 67.328125,
+            "bottom": 1180.078125
+          },
+          {
+            "x": 32,
+            "y": 1188.078125,
+            "width": 326,
+            "height": 63.109375,
+            "bottom": 1251.1875
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27588WB2018PTC134387",
+        "U55876TG1990PTC102192",
+        "U83575UP2009PTC143840",
+        "U58638TG1987PTC139867"
+      ],
+      "primaryCount": 4
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "broad",
+      "layout": "table",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 19,
+          "y": 603.4375,
+          "width": 352,
+          "height": 230.03125,
+          "bottom": 833.46875
+        },
+        {
+          "x": 19,
+          "y": 833.46875,
+          "width": 352,
+          "height": 193.53125,
+          "bottom": 1027
+        },
+        {
+          "x": 19,
+          "y": 1027,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 1235.65625
+        },
+        {
+          "x": 19,
+          "y": 1235.65625,
+          "width": 352,
+          "height": 193.53125,
+          "bottom": 1429.1875
+        },
+        {
+          "x": 19,
+          "y": 1429.1875,
+          "width": 352,
+          "height": 231.03125,
+          "bottom": 1660.21875
+        },
+        {
+          "x": 19,
+          "y": 1660.21875,
+          "width": 352,
+          "height": 231.03125,
+          "bottom": 1891.25
+        },
+        {
+          "x": 19,
+          "y": 1891.25,
+          "width": 352,
+          "height": 193.53125,
+          "bottom": 2084.78125
+        },
+        {
+          "x": 19,
+          "y": 2084.78125,
+          "width": 352,
+          "height": 217.46875,
+          "bottom": 2302.25
+        },
+        {
+          "x": 19,
+          "y": 2302.25,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 2510.90625
+        },
+        {
+          "x": 19,
+          "y": 2510.90625,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 2719.5625
+        },
+        {
+          "x": 19,
+          "y": 2719.5625,
+          "width": 352,
+          "height": 215.90625,
+          "bottom": 2935.46875
+        },
+        {
+          "x": 19,
+          "y": 2935.46875,
+          "width": 352,
+          "height": 241.40625,
+          "bottom": 3176.875
+        },
+        {
+          "x": 19,
+          "y": 3176.875,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 3385.53125
+        },
+        {
+          "x": 19,
+          "y": 3385.53125,
+          "width": 352,
+          "height": 215.90625,
+          "bottom": 3601.4375
+        },
+        {
+          "x": 19,
+          "y": 3601.4375,
+          "width": 352,
+          "height": 193.53125,
+          "bottom": 3794.96875
+        },
+        {
+          "x": 19,
+          "y": 3794.96875,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 4003.625
+        },
+        {
+          "x": 19,
+          "y": 4003.625,
+          "width": 352,
+          "height": 193.53125,
+          "bottom": 4197.15625
+        },
+        {
+          "x": 19,
+          "y": 4197.15625,
+          "width": 352,
+          "height": 232.59375,
+          "bottom": 4429.75
+        },
+        {
+          "x": 19,
+          "y": 4429.75,
+          "width": 352,
+          "height": 215.90625,
+          "bottom": 4645.65625
+        },
+        {
+          "x": 19,
+          "y": 4645.65625,
+          "width": 352,
+          "height": 193.53125,
+          "bottom": 4839.1875
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "long-status",
+      "layout": "table",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 19,
+          "y": 621.125,
+          "width": 352,
+          "height": 207.65625,
+          "bottom": 828.78125
+        },
+        {
+          "x": 19,
+          "y": 828.78125,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 1037.4375
+        },
+        {
+          "x": 19,
+          "y": 1037.4375,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 1246.09375
+        },
+        {
+          "x": 19,
+          "y": 1246.09375,
+          "width": 352,
+          "height": 231.03125,
+          "bottom": 1477.125
+        },
+        {
+          "x": 19,
+          "y": 1477.125,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 1685.78125
+        },
+        {
+          "x": 19,
+          "y": 1685.78125,
+          "width": 352,
+          "height": 208.65625,
+          "bottom": 1894.4375
+        },
+        {
+          "x": 19,
+          "y": 1894.4375,
+          "width": 352,
+          "height": 232.59375,
+          "bottom": 2127.03125
+        },
+        {
+          "x": 19,
+          "y": 2127.03125,
+          "width": 352,
+          "height": 232.59375,
+          "bottom": 2359.625
+        },
+        {
+          "x": 19,
+          "y": 2359.625,
+          "width": 352,
+          "height": 232.59375,
+          "bottom": 2592.21875
+        },
+        {
+          "x": 19,
+          "y": 2592.21875,
+          "width": 352,
+          "height": 232.59375,
+          "bottom": 2824.8125
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.57,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U37376DL1997PTC122742",
+        "U50539TG2009PTC127674",
+        "U69439KL2013PTC117536",
+        "U79184TG2002PLC114522",
+        "U28050GJ2000PTC178227",
+        "U53987GJ2022PTC151101",
+        "U60065GJ2012PTC149868",
+        "U86586MH2014PLC102740"
+      ],
+      "primaryCount": 10
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 390,
+      "h": 844,
+      "case": "long-name",
+      "layout": "single",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 18,
+          "y": 490.96875,
+          "width": 354,
+          "height": 331.921875,
+          "bottom": 822.890625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 1,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "15.2px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U21285UP1992PTC156855"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 12,
+          "y": 739.546875,
+          "width": 296,
+          "height": 331.46875,
+          "bottom": 1071.015625
+        },
+        {
+          "x": 12,
+          "y": 1081.015625,
+          "width": 296,
+          "height": 331.46875,
+          "bottom": 1412.484375
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 26,
+            "y": 847.921875,
+            "width": 268,
+            "height": 63.109375,
+            "bottom": 911.03125
+          },
+          {
+            "x": 26,
+            "y": 919.03125,
+            "width": 116.09375,
+            "height": 66.875,
+            "bottom": 985.90625
+          },
+          {
+            "x": 152.09375,
+            "y": 919.03125,
+            "width": 141.90625,
+            "height": 66.875,
+            "bottom": 985.90625
+          },
+          {
+            "x": 26,
+            "y": 993.90625,
+            "width": 268,
+            "height": 63.109375,
+            "bottom": 1057.015625
+          }
+        ],
+        [
+          {
+            "x": 26,
+            "y": 1189.390625,
+            "width": 268,
+            "height": 63.109375,
+            "bottom": 1252.5
+          },
+          {
+            "x": 26,
+            "y": 1260.5,
+            "width": 116.09375,
+            "height": 66.875,
+            "bottom": 1327.375
+          },
+          {
+            "x": 152.09375,
+            "y": 1260.5,
+            "width": 141.90625,
+            "height": 66.875,
+            "bottom": 1327.375
+          },
+          {
+            "x": 26,
+            "y": 1335.375,
+            "width": 268,
+            "height": 63.109375,
+            "bottom": 1398.484375
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "long-name",
+      "layout": "single",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 12,
+          "y": 571.15625,
+          "width": 296,
+          "height": 351.5,
+          "bottom": 922.65625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.37,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U21285UP1992PTC156855"
+      ],
+      "primaryCount": 1
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "broad",
+      "layout": "table",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 13,
+          "y": 683.625,
+          "width": 294,
+          "height": 270.578125,
+          "bottom": 954.203125
+        },
+        {
+          "x": 13,
+          "y": 954.203125,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 1225.78125
+        },
+        {
+          "x": 13,
+          "y": 1225.78125,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 1497.359375
+        },
+        {
+          "x": 13,
+          "y": 1497.359375,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 1768.9375
+        },
+        {
+          "x": 13,
+          "y": 1768.9375,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 2040.515625
+        },
+        {
+          "x": 13,
+          "y": 2040.515625,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 2312.09375
+        },
+        {
+          "x": 13,
+          "y": 2312.09375,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 2583.671875
+        },
+        {
+          "x": 13,
+          "y": 2583.671875,
+          "width": 294,
+          "height": 295.515625,
+          "bottom": 2879.1875
+        },
+        {
+          "x": 13,
+          "y": 2879.1875,
+          "width": 294,
+          "height": 288.0625,
+          "bottom": 3167.25
+        },
+        {
+          "x": 13,
+          "y": 3167.25,
+          "width": 294,
+          "height": 288.0625,
+          "bottom": 3455.3125
+        },
+        {
+          "x": 13,
+          "y": 3455.3125,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 3726.890625
+        },
+        {
+          "x": 13,
+          "y": 3726.890625,
+          "width": 294,
+          "height": 297.078125,
+          "bottom": 4023.96875
+        },
+        {
+          "x": 13,
+          "y": 4023.96875,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 4295.546875
+        },
+        {
+          "x": 13,
+          "y": 4295.546875,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 4567.125
+        },
+        {
+          "x": 13,
+          "y": 4567.125,
+          "width": 294,
+          "height": 249.203125,
+          "bottom": 4816.328125
+        },
+        {
+          "x": 13,
+          "y": 4816.328125,
+          "width": 294,
+          "height": 288.0625,
+          "bottom": 5104.390625
+        },
+        {
+          "x": 13,
+          "y": 5104.390625,
+          "width": 294,
+          "height": 249.203125,
+          "bottom": 5353.59375
+        },
+        {
+          "x": 13,
+          "y": 5353.59375,
+          "width": 294,
+          "height": 295.515625,
+          "bottom": 5649.109375
+        },
+        {
+          "x": 13,
+          "y": 5649.109375,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 5920.6875
+        },
+        {
+          "x": 13,
+          "y": 5920.6875,
+          "width": 294,
+          "height": 271.578125,
+          "bottom": 6192.265625
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 320,
+      "h": 640,
+      "case": "long-status",
+      "layout": "table",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 13,
+          "y": 701.3125,
+          "width": 294,
+          "height": 287.0625,
+          "bottom": 988.375
+        },
+        {
+          "x": 13,
+          "y": 988.375,
+          "width": 294,
+          "height": 288.0625,
+          "bottom": 1276.4375
+        },
+        {
+          "x": 13,
+          "y": 1276.4375,
+          "width": 294,
+          "height": 288.0625,
+          "bottom": 1564.5
+        },
+        {
+          "x": 13,
+          "y": 1564.5,
+          "width": 294,
+          "height": 288.0625,
+          "bottom": 1852.5625
+        },
+        {
+          "x": 13,
+          "y": 1852.5625,
+          "width": 294,
+          "height": 288.0625,
+          "bottom": 2140.625
+        },
+        {
+          "x": 13,
+          "y": 2140.625,
+          "width": 294,
+          "height": 265.6875,
+          "bottom": 2406.3125
+        },
+        {
+          "x": 13,
+          "y": 2406.3125,
+          "width": 294,
+          "height": 331.9375,
+          "bottom": 2738.25
+        },
+        {
+          "x": 13,
+          "y": 2738.25,
+          "width": 294,
+          "height": 309.5625,
+          "bottom": 3047.8125
+        },
+        {
+          "x": 13,
+          "y": 3047.8125,
+          "width": 294,
+          "height": 312,
+          "bottom": 3359.8125
+        },
+        {
+          "x": 13,
+          "y": 3359.8125,
+          "width": 294,
+          "height": 289.625,
+          "bottom": 3649.4375
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.57,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U37376DL1997PTC122742",
+        "U50539TG2009PTC127674",
+        "U69439KL2013PTC117536",
+        "U79184TG2002PLC114522",
+        "U28050GJ2000PTC178227",
+        "U53987GJ2022PTC151101",
+        "U60065GJ2012PTC149868",
+        "U86586MH2014PLC102740"
+      ],
+      "primaryCount": 10
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 844,
+      "h": 390,
+      "case": "duplicate",
+      "layout": "comparison",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 24,
+          "y": 483.890625,
+          "width": 796,
+          "height": 237.59375,
+          "bottom": 721.484375
+        },
+        {
+          "x": 24,
+          "y": 731.484375,
+          "width": 796,
+          "height": 237.59375,
+          "bottom": 969.078125
+        }
+      ],
+      "alignment": [
+        [
+          {
+            "x": 38,
+            "y": 569.046875,
+            "width": 768,
+            "height": 63.109375,
+            "bottom": 632.15625
+          },
+          {
+            "x": 38,
+            "y": 640.15625,
+            "width": 249.328125,
+            "height": 67.328125,
+            "bottom": 707.484375
+          },
+          {
+            "x": 297.328125,
+            "y": 640.15625,
+            "width": 249.328125,
+            "height": 67.328125,
+            "bottom": 707.484375
+          },
+          {
+            "x": 556.65625,
+            "y": 640.15625,
+            "width": 249.34375,
+            "height": 67.328125,
+            "bottom": 707.484375
+          }
+        ],
+        [
+          {
+            "x": 38,
+            "y": 816.640625,
+            "width": 768,
+            "height": 63.109375,
+            "bottom": 879.75
+          },
+          {
+            "x": 38,
+            "y": 887.75,
+            "width": 249.328125,
+            "height": 67.328125,
+            "bottom": 955.078125
+          },
+          {
+            "x": 297.328125,
+            "y": 887.75,
+            "width": 249.328125,
+            "height": 67.328125,
+            "bottom": 955.078125
+          },
+          {
+            "x": 556.65625,
+            "y": 887.75,
+            "width": 249.34375,
+            "height": 67.328125,
+            "bottom": 955.078125
+          }
+        ]
+      ],
+      "visibleRows": 0,
+      "contrastMin": 6.54,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "16px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "primaryCount": 2
+    },
+    {
+      "engine": "webkit",
+      "mode": "after",
+      "w": 844,
+      "h": 390,
+      "case": "broad",
+      "layout": "table",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "boxes": [],
+      "idWrap": [],
+      "rows": [
+        {
+          "x": 25,
+          "y": 494.03125,
+          "width": 794,
+          "height": 196.984375,
+          "bottom": 691.015625
+        },
+        {
+          "x": 25,
+          "y": 691.015625,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 889
+        },
+        {
+          "x": 25,
+          "y": 889,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 1086.984375
+        },
+        {
+          "x": 25,
+          "y": 1086.984375,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 1284.96875
+        },
+        {
+          "x": 25,
+          "y": 1284.96875,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 1482.953125
+        },
+        {
+          "x": 25,
+          "y": 1482.953125,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 1680.9375
+        },
+        {
+          "x": 25,
+          "y": 1680.9375,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 1878.921875
+        },
+        {
+          "x": 25,
+          "y": 1878.921875,
+          "width": 794,
+          "height": 221.921875,
+          "bottom": 2100.84375
+        },
+        {
+          "x": 25,
+          "y": 2100.84375,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 2298.828125
+        },
+        {
+          "x": 25,
+          "y": 2298.828125,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 2496.8125
+        },
+        {
+          "x": 25,
+          "y": 2496.8125,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 2694.796875
+        },
+        {
+          "x": 25,
+          "y": 2694.796875,
+          "width": 794,
+          "height": 221.921875,
+          "bottom": 2916.71875
+        },
+        {
+          "x": 25,
+          "y": 2916.71875,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 3114.703125
+        },
+        {
+          "x": 25,
+          "y": 3114.703125,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 3312.6875
+        },
+        {
+          "x": 25,
+          "y": 3312.6875,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 3510.671875
+        },
+        {
+          "x": 25,
+          "y": 3510.671875,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 3708.65625
+        },
+        {
+          "x": 25,
+          "y": 3708.65625,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 3906.640625
+        },
+        {
+          "x": 25,
+          "y": 3906.640625,
+          "width": 794,
+          "height": 221.921875,
+          "bottom": 4128.5625
+        },
+        {
+          "x": 25,
+          "y": 4128.5625,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 4326.546875
+        },
+        {
+          "x": 25,
+          "y": 4326.546875,
+          "width": 794,
+          "height": 197.984375,
+          "bottom": 4524.53125
+        }
+      ],
+      "alignment": [],
+      "visibleRows": 0,
+      "contrastMin": 6.49,
+      "font": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "15.04px",
+        "synthesis": "none"
+      },
+      "headers": 0,
+      "status": "loaded",
+      "ids": [
+        "U12678GJ2013PTC167952",
+        "U17280KA2007PTC159458",
+        "U17981RJ2009PTC100822",
+        "U23730KA2011PTC127126",
+        "U23979UP2017PTC128770",
+        "U24696KA2011PTC105754",
+        "U25695RJ1996PTC134524",
+        "U26088TG2021PTC126852",
+        "U27372DL2018PTC146580",
+        "U29020RJ1998PTC111234",
+        "U29338KA2014PTC124523",
+        "U29988TG1989PTC117262",
+        "U31713TG2013PTC153841",
+        "U33383KA2020PTC173843",
+        "U36867UP2001PLC136990",
+        "U37376DL1997PTC122742",
+        "U42279DL2015PLC104384",
+        "U42594TN2009PTC114933",
+        "U43824KA2019PTC172473",
+        "U44194RJ1995PTC142881"
+      ],
+      "primaryCount": 65
+    }
+  ],
+  "screenshots": [
+    "reports\\results-redesign\\screenshots\\chromium-before-1440-single.png",
+    "reports\\results-redesign\\screenshots\\chromium-before-1440-duplicate.png",
+    "reports\\results-redesign\\screenshots\\chromium-before-1440-broad.png",
+    "reports\\results-redesign\\screenshots\\chromium-before-390-duplicate.png",
+    "reports\\results-redesign\\screenshots\\chromium-before-390-broad.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-single.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-duplicate.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-max-group.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-long-status.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-ambiguous.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-possible.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-variant.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-broad.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-long-name.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-former.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-filtered.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-filtered-twin.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-filtered-empty.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-1440-empty.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-single.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-duplicate.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-max-group.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-long-status.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-ambiguous.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-possible.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-variant.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-broad.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-long-name.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-former.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-filtered.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-filtered-twin.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-filtered-empty.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-390-empty.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-320-single.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-320-duplicate.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-320-ambiguous.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-320-long-name.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-320-broad.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-320-long-status.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-320-filtered.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-320-empty.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-844-duplicate.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-844-duplicate-results.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-844-broad.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-844-broad-results.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-844-long-status.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-844-long-status-results.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-844-long-name.png",
+    "reports\\results-redesign\\screenshots\\chromium-after-844-long-name-results.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-1440-single.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-1440-duplicate.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-1440-ambiguous.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-1440-possible.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-1440-broad.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-1440-filtered-empty.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-1440-empty.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-390-single.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-390-duplicate.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-390-ambiguous.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-390-broad.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-390-long-status.png",
+    "reports\\results-redesign\\screenshots\\webkit-after-390-long-name.png"
+  ],
+  "axe": [
+    {
+      "engine": "chromium",
+      "c": "single",
+      "w": 1440,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "duplicate",
+      "w": 1440,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "ambiguous",
+      "w": 1440,
+      "passes": 27,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "broad",
+      "w": 1440,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "filtered-empty",
+      "w": 1440,
+      "passes": 24,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "empty",
+      "w": 1440,
+      "passes": 24,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "single",
+      "w": 390,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "duplicate",
+      "w": 390,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "ambiguous",
+      "w": 390,
+      "passes": 27,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "broad",
+      "w": 390,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "filtered-empty",
+      "w": 390,
+      "passes": 24,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "c": "empty",
+      "w": 390,
+      "passes": 24,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "single",
+      "w": 1440,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "duplicate",
+      "w": 1440,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "ambiguous",
+      "w": 1440,
+      "passes": 27,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "broad",
+      "w": 1440,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "filtered-empty",
+      "w": 1440,
+      "passes": 24,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "empty",
+      "w": 1440,
+      "passes": 24,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "single",
+      "w": 390,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "duplicate",
+      "w": 390,
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "ambiguous",
+      "w": 390,
+      "passes": 27,
+      "violations": []
+    },
+    {
+      "engine": "webkit",
+      "c": "broad",
+      "w": 390,
+      "passes": 26,
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "engines": {
+    "chromium": "153.0.8010.12",
+    "webkit": "26.6"
+  },
+  "density": {
+    "before": {
+      "firstRowY": 671.796875,
+      "firstRowHeight": 95.796875,
+      "medianRowHeight": 96.796875,
+      "fullyVisibleRows": 2
+    },
+    "after": {
+      "firstRowY": 461.453125,
+      "firstRowHeight": 71.328125,
+      "medianRowHeight": 72.328125,
+      "fullyVisibleRows": 6
+    }
+  }
+}

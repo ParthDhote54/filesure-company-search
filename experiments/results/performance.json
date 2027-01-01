@@ -1,0 +1,412 @@
+{
+  "distribution": {
+    "development": 32,
+    "exhaustive": 32,
+    "held_back": 20,
+    "safety": 22
+  },
+  "loading_ms": [
+    12.6585,
+    7.0192,
+    10.6427,
+    11.346,
+    11.2558,
+    10.749,
+    9.5436
+  ],
+  "logical_cpu": 12,
+  "machine": "AMD64",
+  "os": "Windows",
+  "os_version": "11",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "repetitions": 5,
+  "runtime": "3.14.2",
+  "seed": 8291,
+  "strategies": {
+    "A literal": {
+      "approximate_engine_bytes": 718792,
+      "index_p50_ms": 0.4106,
+      "normalization_p50_ms": 8.6332,
+      "p50_ms": 0.42665,
+      "p95_ms": 1.9572,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0285
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0075
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0365
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 0.4965
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0395
+        }
+      },
+      "search_calls": 530,
+      "third_party_dependencies": 0,
+      "worst_ms": 4.1933
+    },
+    "B token": {
+      "approximate_engine_bytes": 718766,
+      "index_p50_ms": 0.4053,
+      "normalization_p50_ms": 6.477,
+      "p50_ms": 0.73295,
+      "p95_ms": 2.0203,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0319
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0082
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0377
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 1.0682
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0471
+        }
+      },
+      "search_calls": 530,
+      "third_party_dependencies": 0,
+      "worst_ms": 3.6783
+    },
+    "C edit distance": {
+      "approximate_engine_bytes": 718750,
+      "index_p50_ms": 0.5726,
+      "normalization_p50_ms": 10.2736,
+      "p50_ms": 11.2174,
+      "p95_ms": 25.1756,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0532
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.011
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0654
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 1.0555
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0494
+        }
+      },
+      "search_calls": 530,
+      "third_party_dependencies": 0,
+      "worst_ms": 29.1631
+    },
+    "D hybrid": {
+      "approximate_engine_bytes": 718719,
+      "index_p50_ms": 0.34,
+      "normalization_p50_ms": 7.403,
+      "p50_ms": 2.18095,
+      "p95_ms": 28.3349,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0554
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.011
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0444
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 1.483
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0559
+        }
+      },
+      "search_calls": 530,
+      "third_party_dependencies": 0,
+      "worst_ms": 35.205
+    },
+    "D with additive fuzzy": {
+      "approximate_engine_bytes": 718660,
+      "index_p50_ms": 0.2992,
+      "normalization_p50_ms": 9.2519,
+      "p50_ms": 10.71365,
+      "p95_ms": 23.5673,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.043
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0072
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0316
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 0.7831
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0342
+        }
+      },
+      "search_calls": 212,
+      "third_party_dependencies": 0,
+      "worst_ms": 29.1956
+    },
+    "D with former-first": {
+      "approximate_engine_bytes": 718658,
+      "index_p50_ms": 0.4427,
+      "normalization_p50_ms": 8.688,
+      "p50_ms": 2.0134,
+      "p95_ms": 25.0116,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0335
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0105
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0385
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 1.5572
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0477
+        }
+      },
+      "search_calls": 212,
+      "third_party_dependencies": 0,
+      "worst_ms": 29.0034
+    },
+    "D with frequency relaxation": {
+      "approximate_engine_bytes": 720078,
+      "index_p50_ms": 1.3398,
+      "normalization_p50_ms": 10.4841,
+      "p50_ms": 1.51205,
+      "p95_ms": 19.1364,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0303
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0076
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0373
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 0.7665
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0422
+        }
+      },
+      "search_calls": 212,
+      "third_party_dependencies": 0,
+      "worst_ms": 24.2228
+    },
+    "D with one edit": {
+      "approximate_engine_bytes": 718654,
+      "index_p50_ms": 0.338,
+      "normalization_p50_ms": 6.6228,
+      "p50_ms": 1.58835,
+      "p95_ms": 9.7534,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0276
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0073
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0332
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 0.7997
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0376
+        }
+      },
+      "search_calls": 212,
+      "third_party_dependencies": 0,
+      "worst_ms": 13.0456
+    },
+    "D with suffix removal": {
+      "approximate_engine_bytes": 597860,
+      "index_p50_ms": 0.3806,
+      "normalization_p50_ms": 7.057,
+      "p50_ms": 2.7054,
+      "p95_ms": 16.8826,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0251
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0071
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0269
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 5.8457
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0935
+        }
+      },
+      "search_calls": 212,
+      "third_party_dependencies": 0,
+      "worst_ms": 20.4287
+    },
+    "D without abbreviations": {
+      "approximate_engine_bytes": 718134,
+      "index_p50_ms": 0.3237,
+      "normalization_p50_ms": 4.6928,
+      "p50_ms": 2.15415,
+      "p95_ms": 24.7855,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0441
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0105
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0488
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 1.3633
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0434
+        }
+      },
+      "search_calls": 212,
+      "third_party_dependencies": 0,
+      "worst_ms": 28.1539
+    },
+    "D without fuzzy": {
+      "approximate_engine_bytes": 718702,
+      "index_p50_ms": 0.365,
+      "normalization_p50_ms": 11.3368,
+      "p50_ms": 0.6173,
+      "p95_ms": 2.1281,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0295
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0143
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0276
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 0.7142
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.0378
+        }
+      },
+      "search_calls": 212,
+      "third_party_dependencies": 0,
+      "worst_ms": 3.5877
+    },
+    "D without tokens": {
+      "approximate_engine_bytes": 718679,
+      "index_p50_ms": 0.5448,
+      "normalization_p50_ms": 7.2442,
+      "p50_ms": 2.05245,
+      "p95_ms": 23.8315,
+      "pathological": {
+        "ambiguous_number_prefix": {
+          "max_candidates": 0,
+          "worst_ms": 0.0298
+        },
+        "long": {
+          "max_candidates": 0,
+          "worst_ms": 0.0118
+        },
+        "malformed_number": {
+          "max_candidates": 0,
+          "worst_ms": 0.0393
+        },
+        "nonsense": {
+          "max_candidates": 0,
+          "worst_ms": 1.104
+        },
+        "suffix_only": {
+          "max_candidates": 0,
+          "worst_ms": 0.033
+        }
+      },
+      "search_calls": 212,
+      "third_party_dependencies": 0,
+      "worst_ms": 29.3443
+    }
+  },
+  "warmup_queries": 24
+}

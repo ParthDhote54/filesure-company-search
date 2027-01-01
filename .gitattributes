@@ -1,0 +1,7 @@
+* text=auto eol=lf
+experiments/** -text
+*.png binary
+*.zip binary
+# Preserve original conversation export bytes, including line endings.
+ai-chats/** -text
+*.woff2 binary

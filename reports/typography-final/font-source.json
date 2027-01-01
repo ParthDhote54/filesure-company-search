@@ -1,0 +1,44 @@
+{
+  "source": "https://github.com/google/fonts/blob/main/ofl/plusjakartasans/PlusJakartaSans%5Bwght%5D.ttf",
+  "git_blob_sha1": "0cb13a998ed525ba226d911b10d6c4c4f923a961",
+  "sha256": "89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8",
+  "bytes": 176288,
+  "names": {
+    "1": "Plus Jakarta Sans",
+    "2": "Regular",
+    "6": "PlusJakartaSans-Regular",
+    "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+    "14": "https://scripts.sil.org/OFL"
+  },
+  "axes": [
+    {
+      "axis": "wght",
+      "min": 200.0,
+      "default": 400.0,
+      "max": 800.0
+    }
+  ],
+  "tables": [
+    "GDEF",
+    "GPOS",
+    "GSUB",
+    "HVAR",
+    "MVAR",
+    "OS/2",
+    "STAT",
+    "cmap",
+    "fvar",
+    "gasp",
+    "glyf",
+    "gvar",
+    "head",
+    "hhea",
+    "hmtx",
+    "loca",
+    "maxp",
+    "name",
+    "post",
+    "prep"
+  ],
+  "license_sha256": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99"
+}

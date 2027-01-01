@@ -1,0 +1,347 @@
+{
+  "asset": "assets-0387b24272e0fc72",
+  "version": "153.0.8010.12",
+  "scans": {
+    "start": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": [
+        {
+          "target": "h1",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(16, 39, 72)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 48,
+          "weight": 700,
+          "minimum": 3,
+          "worst": {
+            "rgb": "236,244,255",
+            "ratio": 13.48
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 13.863
+          },
+          "colors": 11
+        },
+        {
+          "target": "label[for=\"query\"]",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(59, 85, 118)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 17.28,
+          "weight": 400,
+          "minimum": 4.5,
+          "worst": {
+            "rgb": "234,243,255",
+            "ratio": 6.83
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 7.095
+          },
+          "colors": 14
+        }
+      ]
+    },
+    "uncertain": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": [
+        {
+          "target": "h1",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(16, 39, 72)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 48,
+          "weight": 700,
+          "minimum": 3,
+          "worst": {
+            "rgb": "236,244,255",
+            "ratio": 13.48
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 13.863
+          },
+          "colors": 11
+        },
+        {
+          "target": "label[for=\"query\"]",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(59, 85, 118)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 17.28,
+          "weight": 400,
+          "minimum": 4.5,
+          "worst": {
+            "rgb": "234,243,255",
+            "ratio": 6.83
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 7.095
+          },
+          "colors": 14
+        }
+      ]
+    },
+    "collision": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": [
+        {
+          "target": "h1",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(16, 39, 72)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 48,
+          "weight": 700,
+          "minimum": 3,
+          "worst": {
+            "rgb": "236,244,255",
+            "ratio": 13.48
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 13.863
+          },
+          "colors": 11
+        },
+        {
+          "target": "label[for=\"query\"]",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(59, 85, 118)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 17.28,
+          "weight": 400,
+          "minimum": 4.5,
+          "worst": {
+            "rgb": "234,243,255",
+            "ratio": 6.83
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 7.095
+          },
+          "colors": 14
+        }
+      ]
+    },
+    "filtered": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": [
+        {
+          "target": "h1",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(16, 39, 72)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 48,
+          "weight": 700,
+          "minimum": 3,
+          "worst": {
+            "rgb": "236,244,255",
+            "ratio": 13.48
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 13.863
+          },
+          "colors": 11
+        },
+        {
+          "target": "label[for=\"query\"]",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(59, 85, 118)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 17.28,
+          "weight": 400,
+          "minimum": 4.5,
+          "worst": {
+            "rgb": "234,243,255",
+            "ratio": 6.83
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 7.095
+          },
+          "colors": 14
+        }
+      ]
+    },
+    "twins": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": [
+        {
+          "target": "h1",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "fg": "rgb(16, 39, 72)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 29.6,
+          "weight": 700,
+          "minimum": 3,
+          "worst": {
+            "rgb": "233,243,255",
+            "ratio": 13.322
+          },
+          "best": {
+            "rgb": "242,247,255",
+            "ratio": 13.888
+          },
+          "colors": 18
+        },
+        {
+          "target": "label[for=\"query\"]",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+          "fg": "rgb(59, 85, 118)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 15.36,
+          "weight": 400,
+          "minimum": 4.5,
+          "worst": {
+            "rgb": "229,241,255",
+            "ratio": 6.683
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 7.095
+          },
+          "colors": 25
+        }
+      ]
+    },
+    "empty": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": [
+        {
+          "target": "h1",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(16, 39, 72)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 48,
+          "weight": 700,
+          "minimum": 3,
+          "worst": {
+            "rgb": "236,244,255",
+            "ratio": 13.48
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 13.863
+          },
+          "colors": 11
+        },
+        {
+          "target": "label[for=\"query\"]",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(59, 85, 118)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 17.28,
+          "weight": 400,
+          "minimum": 4.5,
+          "worst": {
+            "rgb": "234,243,255",
+            "ratio": 6.83
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 7.095
+          },
+          "colors": 14
+        }
+      ]
+    },
+    "offer": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": [
+        {
+          "target": "h1",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(16, 39, 72)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 48,
+          "weight": 700,
+          "minimum": 3,
+          "worst": {
+            "rgb": "236,244,255",
+            "ratio": 13.48
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 13.863
+          },
+          "colors": 11
+        },
+        {
+          "target": "label[for=\"query\"]",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(59, 85, 118)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 17.28,
+          "weight": 400,
+          "minimum": 4.5,
+          "worst": {
+            "rgb": "234,243,255",
+            "ratio": 6.83
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 7.095
+          },
+          "colors": 14
+        }
+      ]
+    },
+    "tips": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": []
+    },
+    "expanded": {
+      "version": "4.14.1",
+      "violations": [],
+      "exceptions": [
+        {
+          "target": "h1",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(16, 39, 72)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 48,
+          "weight": 700,
+          "minimum": 3,
+          "worst": {
+            "rgb": "236,244,255",
+            "ratio": 13.48
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 13.863
+          },
+          "colors": 11
+        },
+        {
+          "target": "label[for=\"query\"]",
+          "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background image",
+          "fg": "rgb(59, 85, 118)",
+          "css": "rgba(0, 0, 0, 0)",
+          "font": 17.28,
+          "weight": 400,
+          "minimum": 4.5,
+          "worst": {
+            "rgb": "234,243,255",
+            "ratio": 6.83
+          },
+          "best": {
+            "rgb": "241,247,255",
+            "ratio": 7.095
+          },
+          "colors": 14
+        }
+      ]
+    }
+  }
+}

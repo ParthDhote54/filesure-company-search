@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="data-integrity" content="__DATA_SRI__">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <title>Find a company · FileSure</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%231d54ce' width='32' height='32' rx='7'/%3E%3Cpath d='M8 17l5 5L24 10' stroke='white' fill='none' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preload" href="./assets/plus-jakarta-sans-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/plus-jakarta-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./assets/main.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="search-icon" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="status-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5 2.25c-1 .85-2 1.1-2 2.6M12 17h.01"/></symbol>
+    <symbol id="building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V3h10v18m0-13h4v13M8 7h.3M12 7h.3M8 11h.3M12 11h.3M8 15h.3M12 15h.3M9 21v-3h2v3"/></symbol>
+    <symbol id="history" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2"/></symbol>
+    <symbol id="hash" viewBox="0 0 24 24"><path d="M10 3 6 21M18 3l-4 18M4 9h17M3 15h17"/></symbol>
+    <symbol id="fill" viewBox="0 0 24 24"><path d="M6 6h12v12M5 19 18 6"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+    <symbol id="data" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 4 16 4 16 0v-13M4 12c0 4 16 4 16 0"/></symbol>
+  </svg>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <div class="brand">
+        <svg width="35" height="38" viewBox="0 0 36 40" aria-hidden="true">
+          <path fill="#2254c5" d="M3 6a5 5 0 0 1 5-5h13l11 11v21a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z"/>
+          <path fill="#a6c7ff" d="M21 1v7a4 4 0 0 0 4 4h7Z"/>
+          <path fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="m10 22 5 5 10-11"/>
+        </svg>FileSure
+      </div>
+      <div class="bar-actions">
+        <span id="sample"><svg class="icon" aria-hidden="true"><use href="#data"/></svg><span id="sample-text">Sample data</span></span>
+        <button class="tips" id="tips" type="button" aria-haspopup="dialog" disabled>
+          <svg class="icon" aria-hidden="true"><use href="#help"/></svg>Search tips
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="banner">
+      <div class="wrap">
+        <div class="intro">
+          <h1>Find a company</h1>
+          <label for="query">Search by company name, former name or company number.</label>
+        </div>
+        <form id="lookup" role="search" autocomplete="off" aria-label="Company search">
+          <div class="query-wrap">
+            <svg class="icon" aria-hidden="true"><use href="#search-icon"/></svg>
+            <input id="query" type="text" role="searchbox" inputmode="search" placeholder="Company name or number" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" disabled>
+            <button type="button" id="clear-query" aria-label="Clear search" hidden><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+          </div>
+          <label class="choice">
+            <span class="filter-label">State</span><svg class="icon" aria-hidden="true"><use href="#location"/></svg>
+            <select id="state" disabled><option value="">All states</option></select>
+            <svg class="icon down" aria-hidden="true"><use href="#chevron"/></svg>
+          </label>
+          <label class="choice">
+            <span class="filter-label">Status</span><svg class="icon" aria-hidden="true"><use href="#status-icon"/></svg>
+            <select id="status" disabled><option value="">All statuses</option></select>
+            <svg class="icon down" aria-hidden="true"><use href="#chevron"/></svg>
+          </label>
+          <button id="submit" class="primary" type="submit" disabled>Search</button>
+        </form>
+      </div>
+    </div>
+    <div class="wrap content">
+      <div id="filters" hidden><span id="filter-values"></span><button type="button" id="reset">Clear filters</button></div>
+      <p id="announce" class="sr-only" role="status" aria-atomic="true"></p>
+      <div id="boot">If search doesn’t start, <a href="./">reload the page</a>. JavaScript is required.</div>
+      <div id="loading" hidden>Loading company data…</div>
+      <section id="failure" class="message" hidden>
+        <h2 role="alert">Company data couldn’t load</h2>
+        <p>Check your connection and try again. Your search is still here.</p>
+        <button id="retry" type="button" class="primary">Retry</button>
+      </section>
+      <section id="examples" hidden>
+        <h2>Try an example</h2>
+        <div class="examples">
+          <button type="button" class="example">
+            <span class="kind"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#building"/></svg></span>Company name</span>
+            <span class="example-value">Falconry Healthcare India Private Limited</span>
+            <svg class="icon arrow" aria-hidden="true"><use href="#fill"/></svg>
+          </button>
+          <button type="button" class="example">
+            <span class="kind"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#history"/></svg></span>Former name</span>
+            <span class="example-value">Everline Foods Pvt Ltd</span>
+            <svg class="icon arrow" aria-hidden="true"><use href="#fill"/></svg>
+          </button>
+          <button type="button" class="example">
+            <span class="kind"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#hash"/></svg></span>Company number</span>
+            <span class="example-value number">U53131KA2023PTC103014</span>
+            <svg class="icon arrow" aria-hidden="true"><use href="#fill"/></svg>
+          </button>
+        </div>
+      </section>
+      <section id="results" hidden aria-label="Search results" tabindex="-1"></section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span><svg class="icon" aria-hidden="true"><use href="#lock"/></svg>Searches stay on this device</span>
+    <span>Fictional companies for demonstration</span>
+  </footer>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <button type="button" id="close-guide" aria-label="Close search tips" autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <h2 id="guide-title">Search tips</h2>
+    <h3>Start with a distinctive word</h3>
+    <p>Type at least three letters. Try a former name or a complete name if you’re unsure of the spelling.</p>
+    <h3>Check the company number</h3>
+    <p>Use the full 21 characters for an exact match. A fragment of at least 12 characters can suggest a company. Check it against your document.</p>
+    <h3>Compare similar companies</h3>
+    <p>Filter by state and status. Compare full numbers and incorporation dates. Status alone cannot establish creditworthiness.</p>
+  </dialog>
+</body>
+</html>

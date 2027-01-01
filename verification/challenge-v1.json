@@ -1,0 +1,18 @@
+{
+  "scope": "Deliberate author intents, no frequency estimate. Known probes excluded from new cases. Extra letter vs meaningful word, including identical input under two plausible intentions.",
+  "known": [{"query":"Everline Floods"},{"query":"Bluepeak Tradings"}],
+  "challenge": [
+    {"query":"Girnar Floods"},
+    {"query":"Harbourly Tradings"},
+    {"query":"Kaveriya Goods"},
+    {"query":"Manthan Woods"},
+    {"query":"Chandika Treading"},
+    {"query":"Indrayani Folds"},
+    {"query":"Girnar Floods","target":"Girnar Foods"},
+    {"query":"Bluepeak Fooods","target":"Bluepeak Foods"},
+    {"query":"Jaldhara Fodds","target":"Jaldhara Foods"},
+    {"query":"Quillon Traiding","target":"Quillon Trading"},
+    {"query":"Indrayani Foos","target":"Indrayani Foods"},
+    {"query":"Falconry Trdaing","target":"Falconry Trading"}
+  ]
+}

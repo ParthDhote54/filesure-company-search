@@ -1,0 +1,165 @@
+{
+  "before_asset": "assets-3801b69eaa1ee695",
+  "candidate_asset": "assets-de2d67e4981724bc",
+  "checks": {
+    "exact_source_values": true,
+    "same_search_controller_loader_dataset": true,
+    "font_faces_and_swap": true,
+    "strict_allowlist": true,
+    "csp_and_safe_dom": true,
+    "two_rebuilds_byte_identical": true
+  },
+  "rows": 600,
+  "fields": 4200,
+  "former_names": 90,
+  "source_sha256": "fad7d590ec092e0fd3c67a2cd499b39f7e7a84906cfc5357fde6277b1a572e09",
+  "initial_payload_before": {
+    "raw_bytes": 223689,
+    "gzip_bytes": 81038
+  },
+  "initial_payload_candidate_estimate": {
+    "raw_bytes": 234082,
+    "gzip_bytes": 91048
+  },
+  "all_seven_fonts": {
+    "raw_bytes": 101952,
+    "gzip_bytes": 102109
+  },
+  "initial_fonts_estimate": {
+    "raw_bytes": 57608,
+    "gzip_bytes": 57696
+  },
+  "css_before": {
+    "raw_bytes": 15299,
+    "gzip_bytes": 4143
+  },
+  "css_candidate": {
+    "raw_bytes": 15879,
+    "gzip_bytes": 4678
+  },
+  "full_package": {
+    "raw_bytes": 288476,
+    "gzip_bytes": 140120
+  },
+  "all_asset_hashes": {
+    "404.html": "18bebb03b310932444a57829138247c343484b16027b11b86976520c6e1f57b8",
+    "_headers": "0e5280c5777c2f070e59327a9fc2b0600c36e72cc1717142cdcbd6bde2f901d1",
+    "assets-de2d67e4981724bc/companies.json": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8",
+    "assets-de2d67e4981724bc/data.js": "2ee119284f9294887506d3cd96b88d071065f0355dd2707888170a7883772d70",
+    "assets-de2d67e4981724bc/ibm-plex-mono-500.woff2": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
+    "assets-de2d67e4981724bc/ibm-plex-mono-600.woff2": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1",
+    "assets-de2d67e4981724bc/ibm-plex-mono-license.txt": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+    "assets-de2d67e4981724bc/main.js": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98",
+    "assets-de2d67e4981724bc/manrope-400.woff2": "463fd434ad53bc5796edc5b39081c50c50af11e317ba4fe361bdb5313efbcf4d",
+    "assets-de2d67e4981724bc/manrope-500.woff2": "cd98ce1a554099df550ee3dc19f2919b405c3257c378b9787fd8fd99829f2ab5",
+    "assets-de2d67e4981724bc/manrope-600.woff2": "42f57bf19e3306e11323d76f19811eaf3cd20998220e0004e41bb208e4c048ff",
+    "assets-de2d67e4981724bc/manrope-700.woff2": "37385e2895792faf23d0554ef420b2cd06dd043cb455bf63462e292bcd2eac54",
+    "assets-de2d67e4981724bc/manrope-800.woff2": "b5ec27ebf81113e73b9909e7c7f6740c70419c73cc0294dfd8c95c713d684ef6",
+    "assets-de2d67e4981724bc/manrope-license.txt": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+    "assets-de2d67e4981724bc/search.js": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae",
+    "assets-de2d67e4981724bc/styles.css": "493779d0358f80598dec451bbd2e4aba107b8f9696347c47286d381a35d31430",
+    "assets-de2d67e4981724bc/view.js": "cf426d70d1c13eceb94ba3765e06768232f06a666b12a690085ce8c40d62789b",
+    "index.html": "fef564e97f60d972fc2c1c4768318e600d4e0cc82ede9ea69252553a37df8420"
+  },
+  "contrast": [
+    {
+      "pair": "hero headline",
+      "foreground": "ffffff",
+      "background": "142e4e",
+      "ratio": 13.72,
+      "minimum": 4.5
+    },
+    {
+      "pair": "hero subtitle",
+      "foreground": "dce8fa",
+      "background": "142e4e",
+      "ratio": 11.09,
+      "minimum": 4.5
+    },
+    {
+      "pair": "ink/canvas",
+      "foreground": "142844",
+      "background": "f3f6fa",
+      "ratio": 13.67,
+      "minimum": 4.5
+    },
+    {
+      "pair": "muted/canvas",
+      "foreground": "526781",
+      "background": "f3f6fa",
+      "ratio": 5.36,
+      "minimum": 4.5
+    },
+    {
+      "pair": "muted/white",
+      "foreground": "526781",
+      "background": "ffffff",
+      "ratio": 5.81,
+      "minimum": 4.5
+    },
+    {
+      "pair": "placeholder",
+      "foreground": "63778d",
+      "background": "ffffff",
+      "ratio": 4.61,
+      "minimum": 4.5
+    },
+    {
+      "pair": "button",
+      "foreground": "ffffff",
+      "background": "2254c5",
+      "ratio": 6.68,
+      "minimum": 4.5
+    },
+    {
+      "pair": "reason",
+      "foreground": "2453a7",
+      "background": "ffffff",
+      "ratio": 7.32,
+      "minimum": 4.5
+    },
+    {
+      "pair": "identifier",
+      "foreground": "1d385c",
+      "background": "edf2f8",
+      "ratio": 10.53,
+      "minimum": 4.5
+    },
+    {
+      "pair": "active",
+      "foreground": "125b41",
+      "background": "e1f3e9",
+      "ratio": 7.0,
+      "minimum": 4.5
+    },
+    {
+      "pair": "liquidation",
+      "foreground": "854500",
+      "background": "fff0d9",
+      "ratio": 6.57,
+      "minimum": 4.5
+    },
+    {
+      "pair": "strike off",
+      "foreground": "913234",
+      "background": "fbe6e7",
+      "ratio": 6.49,
+      "minimum": 4.5
+    },
+    {
+      "pair": "control",
+      "foreground": "8293a7",
+      "background": "ffffff",
+      "ratio": 3.14,
+      "minimum": 3
+    },
+    {
+      "pair": "focus",
+      "foreground": "2364e7",
+      "background": "ffffff",
+      "ratio": 5.19,
+      "minimum": 3
+    }
+  ],
+  "note": "Initial estimate counts visible homepage weights, not measured browser transfer; true loading and vitals require final browser verification. Gzip offline only."
+}

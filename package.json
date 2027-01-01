@@ -1,0 +1,21 @@
+{
+  "name": "filesure-company-search",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "python -B tools/build.py",
+    "prestart": "npm run build",
+    "start": "python -B -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "test": "npm run build && python -B -m unittest discover -s tests && node --test tests/search.test.js",
+    "test:browser": "node --test tests/browser.test.js",
+    "test:experience": "node tests/experience.mjs",
+    "test:results-ui": "node tests/results-ui.mjs",
+    "test:performance": "node tests/experience.mjs performance"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.63.0"
+  }
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "path": "web/manrope-400.woff2",
+    "bytes": 14404,
+    "sha256": "463fd434ad53bc5796edc5b39081c50c50af11e317ba4fe361bdb5313efbcf4d",
+    "names": {
+      "1": "Manrope ExtraLight",
+      "2": "Regular"
+    },
+    "weightClass": 400,
+    "axes": []
+  },
+  {
+    "path": "web/manrope-500.woff2",
+    "bytes": 14336,
+    "sha256": "cd98ce1a554099df550ee3dc19f2919b405c3257c378b9787fd8fd99829f2ab5",
+    "names": {
+      "1": "Manrope ExtraLight Medium",
+      "2": "Regular",
+      "16": "Manrope ExtraLight",
+      "17": "Medium"
+    },
+    "weightClass": 500,
+    "axes": []
+  },
+  {
+    "path": "web/manrope-600.woff2",
+    "bytes": 14352,
+    "sha256": "42f57bf19e3306e11323d76f19811eaf3cd20998220e0004e41bb208e4c048ff",
+    "names": {
+      "1": "Manrope ExtraLight SemiBold",
+      "2": "Regular",
+      "16": "Manrope ExtraLight",
+      "17": "SemiBold"
+    },
+    "weightClass": 600,
+    "axes": []
+  },
+  {
+    "path": "web/manrope-700.woff2",
+    "bytes": 14456,
+    "sha256": "37385e2895792faf23d0554ef420b2cd06dd043cb455bf63462e292bcd2eac54",
+    "names": {
+      "1": "Manrope ExtraLight",
+      "2": "Bold"
+    },
+    "weightClass": 700,
+    "axes": []
+  },
+  {
+    "path": "web/manrope-800.woff2",
+    "bytes": 13912,
+    "sha256": "b5ec27ebf81113e73b9909e7c7f6740c70419c73cc0294dfd8c95c713d684ef6",
+    "names": {
+      "1": "Manrope ExtraLight ExtraBold",
+      "2": "Regular",
+      "16": "Manrope ExtraLight",
+      "17": "ExtraBold"
+    },
+    "weightClass": 800,
+    "axes": []
+  },
+  {
+    "path": "web/ibm-plex-mono-500.woff2",
+    "bytes": 14904,
+    "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
+    "names": {
+      "1": "IBM Plex Mono Medium",
+      "2": "Regular"
+    },
+    "weightClass": 500,
+    "axes": []
+  },
+  {
+    "path": "web/ibm-plex-mono-600.woff2",
+    "bytes": 15588,
+    "sha256": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1",
+    "names": {
+      "1": "IBM Plex Mono SemiBold",
+      "2": "Regular"
+    },
+    "weightClass": 600,
+    "axes": []
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "before_asset": "assets-3801b69eaa1ee695",
+  "candidate_asset": "assets-6ed43a597fa92981",
+  "checks": {
+    "exact_source_values": true,
+    "same_search_controller_loader_dataset": true,
+    "font_faces_and_swap": true,
+    "strict_allowlist": true,
+    "csp_and_safe_dom": true,
+    "two_rebuilds_byte_identical": true
+  },
+  "rows": 600,
+  "fields": 4200,
+  "former_names": 90,
+  "source_sha256": "fad7d590ec092e0fd3c67a2cd499b39f7e7a84906cfc5357fde6277b1a572e09",
+  "initial_payload_before": {
+    "raw_bytes": 223689,
+    "gzip_bytes": 81038
+  },
+  "initial_payload_candidate_estimate": {
+    "raw_bytes": 363910,
+    "gzip_bytes": 218479
+  },
+  "all_seven_fonts": {
+    "raw_bytes": 241352,
+    "gzip_bytes": 241264
+  },
+  "initial_fonts_estimate": {
+    "raw_bytes": 184872,
+    "gzip_bytes": 184738
+  },
+  "css_before": {
+    "raw_bytes": 15299,
+    "gzip_bytes": 4143
+  },
+  "css_candidate": {
+    "raw_bytes": 18423,
+    "gzip_bytes": 5055
+  },
+  "full_package": {
+    "raw_bytes": 430470,
+    "gzip_bytes": 279681
+  },
+  "all_asset_hashes": {
+    "404.html": "a51b10683da45b4cfc3d49be53fea06cc159ac2e37dd157851fdc3ae1bd79649",
+    "_headers": "0e5280c5777c2f070e59327a9fc2b0600c36e72cc1717142cdcbd6bde2f901d1",
+    "assets-6ed43a597fa92981/companies.json": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8",
+    "assets-6ed43a597fa92981/data.js": "2ee119284f9294887506d3cd96b88d071065f0355dd2707888170a7883772d70",
+    "assets-6ed43a597fa92981/ibm-plex-mono-500.woff2": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
+    "assets-6ed43a597fa92981/ibm-plex-mono-600.woff2": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1",
+    "assets-6ed43a597fa92981/ibm-plex-mono-license.txt": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+    "assets-6ed43a597fa92981/main.js": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98",
+    "assets-6ed43a597fa92981/plus-jakarta-sans-400.woff2": "f282de8041ff1231d64336ab69ecea03f2a31c127fe509ec7b99814ff2fb9b41",
+    "assets-6ed43a597fa92981/plus-jakarta-sans-500.woff2": "82230f155c78b9de1a3773bab92f6a90b23c702410133fe7fd656fb2750c5f03",
+    "assets-6ed43a597fa92981/plus-jakarta-sans-600.woff2": "16387125b045457b8d49123d31bcc143e696cf9e867831f8ae41eb244b11106e",
+    "assets-6ed43a597fa92981/plus-jakarta-sans-700.woff2": "8d76ee4c4f645bc12ebdeae87f8ec2468bade2d4f04458416848229bcc804342",
+    "assets-6ed43a597fa92981/plus-jakarta-sans-800.woff2": "c4c1c8447c65415eaca5caccd25a9699bfa03f8c0176b63e42ac5631006c88b7",
+    "assets-6ed43a597fa92981/plus-jakarta-sans-license.txt": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99",
+    "assets-6ed43a597fa92981/search.js": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae",
+    "assets-6ed43a597fa92981/styles.css": "13a7ea31361370917690723190ae32e8db55b9b608809264e0c72ba1a30a2d0a",
+    "assets-6ed43a597fa92981/view.js": "cf426d70d1c13eceb94ba3765e06768232f06a666b12a690085ce8c40d62789b",
+    "index.html": "aed2a883f1235af73804b14c1a45411bb9a93691fa2ce268ce69aa998f6b4cb7"
+  },
+  "contrast": [
+    {
+      "pair": "hero headline",
+      "foreground": "ffffff",
+      "background": "102a49",
+      "ratio": 14.49,
+      "minimum": 4.5
+    },
+    {
+      "pair": "hero subtitle",
+      "foreground": "edf3fc",
+      "background": "102a49",
+      "ratio": 12.99,
+      "minimum": 4.5
+    },
+    {
+      "pair": "ink/canvas",
+      "foreground": "0c203b",
+      "background": "f3f6fa",
+      "ratio": 15.07,
+      "minimum": 4.5
+    },
+    {
+      "pair": "muted/canvas",
+      "foreground": "455a73",
+      "background": "f3f6fa",
+      "ratio": 6.54,
+      "minimum": 4.5
+    },
+    {
+      "pair": "muted/white",
+      "foreground": "455a73",
+      "background": "ffffff",
+      "ratio": 7.09,
+      "minimum": 4.5
+    },
+    {
+      "pair": "placeholder",
+      "foreground": "465a73",
+      "background": "ffffff",
+      "ratio": 7.07,
+      "minimum": 4.5
+    },
+    {
+      "pair": "button",
+      "foreground": "ffffff",
+      "background": "2254c5",
+      "ratio": 6.68,
+      "minimum": 4.5
+    },
+    {
+      "pair": "reason",
+      "foreground": "17439a",
+      "background": "ffffff",
+      "ratio": 9.11,
+      "minimum": 4.5
+    },
+    {
+      "pair": "identifier",
+      "foreground": "102b4e",
+      "background": "e7eef6",
+      "ratio": 12.15,
+      "minimum": 4.5
+    },
+    {
+      "pair": "active",
+      "foreground": "125b41",
+      "background": "e1f3e9",
+      "ratio": 7.0,
+      "minimum": 4.5
+    },
+    {
+      "pair": "liquidation",
+      "foreground": "854500",
+      "background": "fff0d9",
+      "ratio": 6.57,
+      "minimum": 4.5
+    },
+    {
+      "pair": "strike off",
+      "foreground": "913234",
+      "background": "fbe6e7",
+      "ratio": 6.49,
+      "minimum": 4.5
+    },
+    {
+      "pair": "control",
+      "foreground": "7588a0",
+      "background": "ffffff",
+      "ratio": 3.63,
+      "minimum": 3
+    },
+    {
+      "pair": "focus",
+      "foreground": "2364e7",
+      "background": "ffffff",
+      "ratio": 5.19,
+      "minimum": 3
+    }
+  ],
+  "note": "Initial estimate counts visible homepage weights, not measured browser transfer; true loading and vitals require final browser verification. Gzip offline only."
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "lockedBeforeStrategyComparison": true,
+  "labels": "Author-written task intent, not observed users. A correction target is a phrase. Expected IDs are all original CSV numbers containing its complete words in one name field under the stated filters. Avoid choosing one entity from a shared name. 'none' is a literal absent business, 'guard' is an unsafe correction context, 'direct' protects literal discovery. Synthetic entries are isolated copies for a collision absent in this snapshot.",
+  "acceptance": [
+    "First preserve all original hits and reasons, filters, state and query until explicit acceptance. A suggestion is never an identity.",
+    "At least four of the six known positive development tasks must recover the full eligible ID set after acceptance. Zero wrong phrases, negative offers, filtered leaks or collision offers. Prefer the simplest qualifying policy with best recovery.",
+    "Choose using development only. On the separate evaluation tasks require zero unsafe offers, at least half of positive tasks solved and no lost expected ID for an accepted correct phrase. Include hard misses in the denominator. Report all exceptions and the no-retry baseline.",
+    "Check existing literal, filter and identifier states separately. Artificial ambiguous rows are not counted as real tasks."
+  ],
+  "policies": ["no retry", "unique one-edit phrase", "unique one-edit phrase without substitutions"],
+  "development": [
+    {"query":"Kaveriya Tradng","target":"Kaveriya Trading","why":"Missing vowel in industry, several plausible entities"},
+    {"query":"Falcorny Healthcare","target":"Falconry Healthcare","why":"Transposition in the brand, same-name twins"},
+    {"query":"Everlne Foods","target":"Everline Foods","why":"Former name without the suffix"},
+    {"query":"Manthan Logistcs","target":"Manthan Logistics","why":"Repeated family, incomplete industry spelling"},
+    {"query":"Textiles Chandka","target":"Textiles Chandika","why":"Reversed terms and missing brand vowel"},
+    {"query":"Girnar Infrra","target":"Girnar Infra","why":"Double key press"},
+    {"query":"Everline Goods","kind":"none","why":"General merchandise, changing Goods to Foods changes the intent"},
+    {"query":"Falconry Healthcarexpress","kind":"none","why":"Remembered a different business"},
+    {"query":"Kaveriya Finance","kind":"none","why":"Absent industry"},
+    {"query":"Manthan Logic","kind":"none","why":"Do not complete a different sector"},
+    {"query":"Chandika Motors","kind":"none","why":"Unlisted business"},
+    {"query":"Girnar Power","kind":"none","why":"Unlisted business"},
+    {"query":"Everline Folds","kind":"none","why":"A folding business, not a food company"},
+    {"query":"Everlne Foods","filters":{"state":"West Bengal","status":"Active"},"target":"Everline Foods","why":"A document with a matching location"},
+    {"query":"Everlne Foods","filters":{"state":"Delhi"},"kind":"guard","why":"No candidate in that location. Avoid a futile suggestion"}
+  ],
+  "evaluation": [
+    {"query":"Devgri Software","target":"Devgiri Software","why":"Former spelling on a software contract"},
+    {"query":"Vasundra Healthcare","target":"Vasundhra Healthcare","why":"Omitted consonant in a former brand"},
+    {"query":"Logistcis Parvatiya","target":"Logistics Parvatiya","why":"Industry first, adjacent swap, current and former evidence"},
+    {"query":"Orchidlae Textiles","target":"Orchidale Textiles","why":"Adjacent vowels and consonants reversed in a current name"},
+    {"query":"Yashodeep Chemicalls","target":"Yashodeep Chemicals","why":"Repeated letter, legal suffix unknown"},
+    {"query":"Quilon Trading","target":"Quillon Trading","filters":{"state":"Kerala","status":"Active"},"why":"Older document with known state and status"},
+    {"query":"Bluepeok Trading","target":"Bluepeak Trading","why":"Misread one letter on a document"},
+    {"query":"Rangoliya Tradung","target":"Rangoliya Trading","why":"Neighbouring letter key"},
+    {"query":"DevgrI Softwre","target":"Devgiri Software","why":"Two damaged words, no reliable anchor"},
+    {"query":"Westbrooke Hoods","kind":"none","why":"An absent clothing name close to a food business"},
+    {"query":"Quillon Agra","kind":"none","why":"The second word is a place"},
+    {"query":"Yashodeep Feeds","kind":"none","why":"Specific absent animal-feed business"},
+    {"query":"Orchidale Steelworks","kind":"none","why":"Different trading name"},
+    {"query":"Aarohan Capital","kind":"none","why":"A lender outside the sample"},
+    {"query":"Bluepeak Tools","kind":"none","why":"Independent negative with a valid brand"},
+    {"query":"Devgri Software","filters":{"status":"Amalgamated","state":"Kerala"},"kind":"guard","why":"No supported former or current match inside both filters"},
+    {"query":"Kaveriya T","kind":"direct","why":"Short genuine start of name"},
+    {"query":"Falconry India Private Limited","kind":"direct","why":"Missing industry, keep nine plausible entities"},
+    {"query":"Bluepeak Trading","kind":"direct","why":"No suffix, already a valid phrase"},
+    {"query":"Healthcare","kind":"direct","why":"Standalone industry"},
+    {"query":"Ind","kind":"direct","why":"Brand prefix with cross-field support"},
+    {"query":"Gi","kind":"guard","why":"Two letters provide too little context"},
+    {"query":"India Softwre","kind":"guard","why":"Geography alone is not an anchor"},
+    {"query":"Private Tradng","kind":"guard","why":"A legal term alone is not an anchor"},
+    {"query":"U49859GJ1988","kind":"guard","why":"Unknown 12-character prefix, never repair it as a name"},
+    {"query":"U53131KA20","kind":"guard","why":"Below the identifier length threshold"}
+  ],
+  "synthetic": [
+    {"query":"Alden Foods","names":["Aldren Foods Limited","Aldeen Foods Limited"],"why":"Two different one-letter completions. Do not guess."},
+    {"query":"Alden Foods","names":["Aldren Foods Limited","Aldeen Foods Limited"],"filters":{"state":"Delhi"},"why":"A filter must never turn the same global spelling conflict into a suggestion"}
+  ]
+}

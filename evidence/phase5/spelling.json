@@ -1,0 +1,638 @@
+{
+  "development": {
+    "summary": {
+      "A": {
+        "positive": 7,
+        "recovered": 7,
+        "unintendedOffers": 0
+      },
+      "B": {
+        "positive": 7,
+        "recovered": 6,
+        "unintendedOffers": 0
+      },
+      "C": {
+        "positive": 7,
+        "recovered": 7,
+        "unintendedOffers": 0
+      },
+      "D": {
+        "positive": 7,
+        "recovered": 7,
+        "unintendedOffers": 0
+      }
+    },
+    "details": [
+      {
+        "query": "Kaveriya Tradng",
+        "target": "Kaveriya Trading",
+        "policies": {
+          "A": "Kaveriya Trading",
+          "B": "Kaveriya Trading",
+          "C": "Kaveriya Trading",
+          "D": "Kaveriya Trading"
+        }
+      },
+      {
+        "query": "Falcorny Healthcare",
+        "target": "Falconry Healthcare",
+        "policies": {
+          "A": "Falconry Healthcare",
+          "B": "Falconry Healthcare",
+          "C": "Falconry Healthcare",
+          "D": "Falconry Healthcare"
+        }
+      },
+      {
+        "query": "Everlne Foods",
+        "target": "Everline Foods",
+        "policies": {
+          "A": "Everline Foods",
+          "B": "Everline Foods",
+          "C": "Everline Foods",
+          "D": "Everline Foods"
+        }
+      },
+      {
+        "query": "Manthan Logistcs",
+        "target": "Manthan Logistics",
+        "policies": {
+          "A": "Manthan Logistics",
+          "B": "Manthan Logistics",
+          "C": "Manthan Logistics",
+          "D": "Manthan Logistics"
+        }
+      },
+      {
+        "query": "Textiles Chandka",
+        "target": "Textiles Chandika",
+        "policies": {
+          "A": "Textiles Chandika",
+          "B": "Textiles Chandika",
+          "C": "Textiles Chandika",
+          "D": "Textiles Chandika"
+        }
+      },
+      {
+        "query": "Girnar Infrra",
+        "target": "Girnar Infra",
+        "policies": {
+          "A": "Girnar Infra",
+          "B": null,
+          "C": "Girnar Infra",
+          "D": "Girnar Infra"
+        }
+      },
+      {
+        "query": "Everline Goods",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Falconry Healthcarexpress",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Kaveriya Finance",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Manthan Logic",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Chandika Motors",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Girnar Power",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Everline Folds",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Everlne Foods",
+        "filters": {
+          "state": "West Bengal",
+          "status": "Active"
+        },
+        "target": "Everline Foods",
+        "policies": {
+          "A": "Everline Foods",
+          "B": "Everline Foods",
+          "C": "Everline Foods",
+          "D": "Everline Foods"
+        }
+      },
+      {
+        "query": "Everlne Foods",
+        "filters": {
+          "state": "Delhi"
+        },
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      }
+    ]
+  },
+  "evaluation": {
+    "summary": {
+      "A": {
+        "positive": 9,
+        "recovered": 6,
+        "unintendedOffers": 0
+      },
+      "B": {
+        "positive": 9,
+        "recovered": 5,
+        "unintendedOffers": 0
+      },
+      "C": {
+        "positive": 9,
+        "recovered": 6,
+        "unintendedOffers": 0
+      },
+      "D": {
+        "positive": 9,
+        "recovered": 6,
+        "unintendedOffers": 0
+      }
+    },
+    "details": [
+      {
+        "query": "Devgri Software",
+        "target": "Devgiri Software",
+        "policies": {
+          "A": "Devgiri Software",
+          "B": "Devgiri Software",
+          "C": "Devgiri Software",
+          "D": "Devgiri Software"
+        }
+      },
+      {
+        "query": "Vasundra Healthcare",
+        "target": "Vasundhra Healthcare",
+        "policies": {
+          "A": "Vasundhra Healthcare",
+          "B": "Vasundhra Healthcare",
+          "C": "Vasundhra Healthcare",
+          "D": "Vasundhra Healthcare"
+        }
+      },
+      {
+        "query": "Logistcis Parvatiya",
+        "target": "Logistics Parvatiya",
+        "policies": {
+          "A": "Logistics Parvatiya",
+          "B": "Logistics Parvatiya",
+          "C": "Logistics Parvatiya",
+          "D": "Logistics Parvatiya"
+        }
+      },
+      {
+        "query": "Orchidlae Textiles",
+        "target": "Orchidale Textiles",
+        "policies": {
+          "A": "Orchidale Textiles",
+          "B": "Orchidale Textiles",
+          "C": "Orchidale Textiles",
+          "D": "Orchidale Textiles"
+        }
+      },
+      {
+        "query": "Yashodeep Chemicalls",
+        "target": "Yashodeep Chemicals",
+        "policies": {
+          "A": "Yashodeep Chemicals",
+          "B": null,
+          "C": "Yashodeep Chemicals",
+          "D": "Yashodeep Chemicals"
+        }
+      },
+      {
+        "query": "Quilon Trading",
+        "filters": {
+          "state": "Kerala",
+          "status": "Active"
+        },
+        "target": "Quillon Trading",
+        "policies": {
+          "A": "Quillon Trading",
+          "B": "Quillon Trading",
+          "C": "Quillon Trading",
+          "D": "Quillon Trading"
+        }
+      },
+      {
+        "query": "Bluepeok Trading",
+        "target": "Bluepeak Trading",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Rangoliya Tradung",
+        "target": "Rangoliya Trading",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "DevgrI Softwre",
+        "target": "Devgiri Software",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Westbrooke Hoods",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Quillon Agra",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Yashodeep Feeds",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Orchidale Steelworks",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Aarohan Capital",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Bluepeak Tools",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Devgri Software",
+        "filters": {
+          "status": "Amalgamated",
+          "state": "Kerala"
+        },
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Kaveriya T",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Falconry India Private Limited",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Bluepeak Trading",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Healthcare",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Ind",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Gi",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "India Softwre",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Private Tradng",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "U49859GJ1988",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "U53131KA20",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      }
+    ]
+  },
+  "known": {
+    "summary": {
+      "A": {
+        "positive": 0,
+        "recovered": 0,
+        "unintendedOffers": 2
+      },
+      "B": {
+        "positive": 0,
+        "recovered": 0,
+        "unintendedOffers": 0
+      },
+      "C": {
+        "positive": 0,
+        "recovered": 0,
+        "unintendedOffers": 0
+      },
+      "D": {
+        "positive": 0,
+        "recovered": 0,
+        "unintendedOffers": 2
+      }
+    },
+    "details": [
+      {
+        "query": "Everline Floods",
+        "policies": {
+          "A": "Everline Foods",
+          "B": null,
+          "C": null,
+          "D": "Everline Foods"
+        }
+      },
+      {
+        "query": "Bluepeak Tradings",
+        "policies": {
+          "A": "Bluepeak Trading",
+          "B": null,
+          "C": null,
+          "D": "Bluepeak Trading"
+        }
+      }
+    ]
+  },
+  "challenge": {
+    "summary": {
+      "A": {
+        "positive": 6,
+        "recovered": 5,
+        "unintendedOffers": 3
+      },
+      "B": {
+        "positive": 6,
+        "recovered": 2,
+        "unintendedOffers": 0
+      },
+      "C": {
+        "positive": 6,
+        "recovered": 3,
+        "unintendedOffers": 0
+      },
+      "D": {
+        "positive": 6,
+        "recovered": 5,
+        "unintendedOffers": 3
+      }
+    },
+    "details": [
+      {
+        "query": "Girnar Floods",
+        "policies": {
+          "A": "Girnar Foods",
+          "B": null,
+          "C": null,
+          "D": "Girnar Foods"
+        }
+      },
+      {
+        "query": "Harbourly Tradings",
+        "policies": {
+          "A": "Harbourly Trading",
+          "B": null,
+          "C": null,
+          "D": "Harbourly Trading"
+        }
+      },
+      {
+        "query": "Kaveriya Goods",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Manthan Woods",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Chandika Treading",
+        "policies": {
+          "A": "Chandika Trading",
+          "B": null,
+          "C": null,
+          "D": "Chandika Trading"
+        }
+      },
+      {
+        "query": "Indrayani Folds",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Girnar Floods",
+        "target": "Girnar Foods",
+        "policies": {
+          "A": "Girnar Foods",
+          "B": null,
+          "C": null,
+          "D": "Girnar Foods"
+        }
+      },
+      {
+        "query": "Bluepeak Fooods",
+        "target": "Bluepeak Foods",
+        "policies": {
+          "A": "Bluepeak Foods",
+          "B": null,
+          "C": "Bluepeak Foods",
+          "D": "Bluepeak Foods"
+        }
+      },
+      {
+        "query": "Jaldhara Fodds",
+        "target": "Jaldhara Foods",
+        "policies": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      {
+        "query": "Quillon Traiding",
+        "target": "Quillon Trading",
+        "policies": {
+          "A": "Quillon Trading",
+          "B": null,
+          "C": null,
+          "D": "Quillon Trading"
+        }
+      },
+      {
+        "query": "Indrayani Foos",
+        "target": "Indrayani Foods",
+        "policies": {
+          "A": "Indrayani Foods",
+          "B": "Indrayani Foods",
+          "C": "Indrayani Foods",
+          "D": "Indrayani Foods"
+        }
+      },
+      {
+        "query": "Falconry Trdaing",
+        "target": "Falconry Trading",
+        "policies": {
+          "A": "Falconry Trading",
+          "B": "Falconry Trading",
+          "C": "Falconry Trading",
+          "D": "Falconry Trading"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "phase": "7A",
+  "date_ist": "2026-12-30",
+  "stage": "before confirmed deployment",
+  "public_verified": false,
+  "host": "Cloudflare Pages",
+  "project": "filesure-company-search",
+  "intended_url": "https://filesure-company-search.pages.dev/",
+  "deployment_id": null,
+  "source_archive_sha256": "7bc292e9bfd0c71dd96aa15b310b804562a6d9659e7a3c36c9e4454cf22e7fd2",
+  "static_archive_sha256": "7296fa365ed58ef5621e195b7cb33af69ceedbc11c8b5537405029cb9c5f75e6",
+  "original_csv_sha256": "fad7d590ec092e0fd3c67a2cd499b39f7e7a84906cfc5357fde6277b1a572e09",
+  "csv_fields_checked": 4200,
+  "identities": 600,
+  "old_names": 90,
+  "asset_sha256": {
+    "index.html": "ae6e2bc3370d7d3af33c7dc020b6f1bf767d3b5a6390a996d35afca9a22a83fa",
+    "assets-0387b24272e0fc72/companies.json": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8",
+    "assets-0387b24272e0fc72/data.js": "74f4d478190e50367ae124c3e0c0195af9ec7efcf78e7e676c124d8f44d4df01",
+    "assets-0387b24272e0fc72/main.js": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98",
+    "assets-0387b24272e0fc72/search.js": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae",
+    "assets-0387b24272e0fc72/skyline.svg": "8f81d10a1b418835350e696027d2fd806aa8fb945f184cc81ce2f9ee0b26f158",
+    "assets-0387b24272e0fc72/styles.css": "e4583c35e8f6d69ccdbd26705fdda55debb2cefac6a406f4441f6c7026365d84",
+    "assets-0387b24272e0fc72/view.js": "38c8102e7876d71bf4900dcf95a812884b3cac0650e026981badd51a2dcc34dc"
+  },
+  "local": {
+    "Chromium": {
+      "version": "153.0.8010.12",
+      "passed": [
+        "direct load + 600",
+        "number",
+        "registered",
+        "former",
+        "spelling",
+        "unconfirmed",
+        "twins",
+        "state",
+        "combined",
+        "status",
+        "filter conflict + recovery",
+        "empty",
+        "absent + recovery",
+        "100000 characters",
+        "reject",
+        "accept",
+        "undo",
+        "refresh",
+        "mobile width + landscape",
+        "load more"
+      ],
+      "errors": [],
+      "warnings": [],
+      "checksums": {
+        "index.html": true,
+        "assets-0387b24272e0fc72/styles.css": true,
+        "assets-0387b24272e0fc72/main.js": true,
+        "assets-0387b24272e0fc72/skyline.svg": true,
+        "assets-0387b24272e0fc72/data.js": true,
+        "assets-0387b24272e0fc72/view.js": true,
+        "assets-0387b24272e0fc72/search.js": true,
+        "assets-0387b24272e0fc72/companies.json": true
+      },
+      "responses": [
+        [
+          "index.html",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/styles.css",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/main.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/skyline.svg",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/data.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/view.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/search.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/companies.json",
+          200
+        ],
+        [
+          "index.html",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/styles.css",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/main.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/skyline.svg",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/data.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/search.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/view.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/companies.json",
+          200
+        ]
+      ]
+    },
+    "WebKit": {
+      "version": "26.6",
+      "passed": [
+        "direct load + 600",
+        "number",
+        "registered",
+        "former",
+        "spelling",
+        "unconfirmed",
+        "twins",
+        "state",
+        "combined",
+        "status",
+        "filter conflict + recovery",
+        "empty",
+        "absent + recovery",
+        "100000 characters",
+        "reject",
+        "accept",
+        "undo",
+        "refresh",
+        "mobile width + landscape",
+        "load more"
+      ],
+      "errors": [],
+      "warnings": [],
+      "checksums": {
+        "index.html": true,
+        "assets-0387b24272e0fc72/styles.css": true,
+        "assets-0387b24272e0fc72/main.js": true,
+        "assets-0387b24272e0fc72/data.js": true,
+        "assets-0387b24272e0fc72/search.js": true,
+        "assets-0387b24272e0fc72/view.js": true,
+        "assets-0387b24272e0fc72/skyline.svg": true,
+        "assets-0387b24272e0fc72/companies.json": true
+      },
+      "responses": [
+        [
+          "index.html",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/styles.css",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/main.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/data.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/search.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/view.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/skyline.svg",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/companies.json",
+          200
+        ],
+        [
+          "index.html",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/styles.css",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/main.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/data.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/search.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/view.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/skyline.svg",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/companies.json",
+          200
+        ]
+      ]
+    },
+    "Chrome": {
+      "version": "159.0.8154.113",
+      "passed": [
+        "direct load + 600",
+        "number",
+        "registered",
+        "former",
+        "spelling",
+        "unconfirmed",
+        "twins",
+        "state",
+        "combined",
+        "status",
+        "filter conflict + recovery",
+        "empty",
+        "absent + recovery",
+        "100000 characters",
+        "reject",
+        "accept",
+        "undo",
+        "refresh",
+        "mobile width + landscape",
+        "load more"
+      ],
+      "errors": [],
+      "warnings": [],
+      "checksums": {
+        "index.html": true,
+        "assets-0387b24272e0fc72/styles.css": true,
+        "assets-0387b24272e0fc72/main.js": true,
+        "assets-0387b24272e0fc72/data.js": true,
+        "assets-0387b24272e0fc72/view.js": true,
+        "assets-0387b24272e0fc72/search.js": true,
+        "assets-0387b24272e0fc72/companies.json": true,
+        "assets-0387b24272e0fc72/skyline.svg": true
+      },
+      "responses": [
+        [
+          "index.html",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/styles.css",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/main.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/data.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/view.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/search.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/companies.json",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/skyline.svg",
+          200
+        ],
+        [
+          "index.html",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/styles.css",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/main.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/skyline.svg",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/data.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/search.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/view.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/companies.json",
+          200
+        ]
+      ]
+    },
+    "Brave": {
+      "version": "159.0.8154.113",
+      "passed": [
+        "direct load + 600",
+        "number",
+        "registered",
+        "former",
+        "spelling",
+        "unconfirmed",
+        "twins",
+        "state",
+        "combined",
+        "status",
+        "filter conflict + recovery",
+        "empty",
+        "absent + recovery",
+        "100000 characters",
+        "reject",
+        "accept",
+        "undo",
+        "refresh",
+        "mobile width + landscape",
+        "load more"
+      ],
+      "errors": [],
+      "warnings": [],
+      "checksums": {
+        "index.html": true,
+        "assets-0387b24272e0fc72/styles.css": true,
+        "assets-0387b24272e0fc72/main.js": true,
+        "assets-0387b24272e0fc72/data.js": true,
+        "assets-0387b24272e0fc72/search.js": true,
+        "assets-0387b24272e0fc72/view.js": true,
+        "assets-0387b24272e0fc72/companies.json": true,
+        "assets-0387b24272e0fc72/skyline.svg": true
+      },
+      "responses": [
+        [
+          "index.html",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/styles.css",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/main.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/data.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/search.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/view.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/companies.json",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/skyline.svg",
+          200
+        ],
+        [
+          "index.html",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/styles.css",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/main.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/data.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/search.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/view.js",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/skyline.svg",
+          200
+        ],
+        [
+          "assets-0387b24272e0fc72/companies.json",
+          200
+        ]
+      ]
+    }
+  },
+  "predeployment": {
+    "Firefox": {
+      "passed": [],
+      "errors": [],
+      "warnings": [],
+      "responses": [],
+      "stopped": "launch"
+    },
+    "Chromium": {
+      "passed": [],
+      "errors": [
+        "net::ERR_NETWORK_ACCESS_DENIED"
+      ],
+      "warnings": [],
+      "responses": [],
+      "stopped": "direct load + 600"
+    },
+    "WebKit": {
+      "passed": [],
+      "errors": [
+        "status 522",
+        "Failed to load resource: the server responded with a status of 522 ()",
+        "unexpected request https://filesure-company-search.pages.dev/cdn-cgi/styles/main.css",
+        "Blocked by Web Inspector",
+        "content differs index.html"
+      ],
+      "warnings": [],
+      "responses": [
+        [
+          "index.html",
+          522
+        ]
+      ],
+      "stopped": "direct load + 600"
+    },
+    "Chrome": {
+      "passed": [],
+      "errors": [
+        "net::ERR_NETWORK_ACCESS_DENIED"
+      ],
+      "warnings": [],
+      "responses": [],
+      "stopped": "direct load + 600"
+    },
+    "Edge": {
+      "passed": [],
+      "errors": [],
+      "warnings": [],
+      "responses": [],
+      "stopped": "launch"
+    },
+    "Brave": {
+      "passed": [],
+      "errors": [
+        "net::ERR_NETWORK_ACCESS_DENIED"
+      ],
+      "warnings": [],
+      "responses": [],
+      "stopped": "direct load + 600"
+    }
+  },
+  "launch_failures": {
+    "Firefox": "InstallerPrefs.sys.mjs line 133, nsIWindowsRegKey.create, 0x80004005 before navigation",
+    "Edge": "Crashpad TransactNamedPipe 0x6D and process exited before navigation. Reproduced with msedge channel."
+  },
+  "independent_sessions": [],
+  "physical_observations": []
+}

@@ -1,0 +1,523 @@
+{
+  "phase": 5,
+  "date": "2026-12-30",
+  "asset": "assets-0387b24272e0fc72",
+  "baseline_zip_sha256": "5a6034c852c9384c9749287032e6c55a56ba14f624eddcb34af0af1dde73edce",
+  "baseline_replay_sha256": "393555315ac9b0a11a444e3a28753974f09f690accdc5d5e3fc3a0ae37235a32",
+  "suites": {
+    "historical_python": 8,
+    "build_python": 3,
+    "search_node": 19,
+    "chromium_phase4": 20,
+    "scripted_tasks": 12
+  },
+  "gates": {
+    "business": true,
+    "edges": true,
+    "identifiers": true,
+    "invariants": true,
+    "parity": true,
+    "source": true,
+    "supplement_recovery": true,
+    "supplement_safety": true
+  },
+  "source": {
+    "build_bytes": 177994,
+    "current": 600,
+    "fields": 4200,
+    "former": 90,
+    "numbers": 600,
+    "source_sha256": "fad7d590ec092e0fd3c67a2cd499b39f7e7a84906cfc5357fde6277b1a572e09"
+  },
+  "business": {
+    "ambiguous_complete_coverage": {
+      "denominator": 170,
+      "numerator": 170,
+      "rate": 1.0
+    },
+    "complete_positive_queries": {
+      "denominator": 1609,
+      "numerator": 1609,
+      "rate": 1.0
+    },
+    "duplicate_results": 0,
+    "exact_current_coverage": {
+      "denominator": 600,
+      "numerator": 600,
+      "rate": 1.0
+    },
+    "exact_former_coverage": {
+      "denominator": 90,
+      "numerator": 90,
+      "rate": 1.0
+    },
+    "exact_number_top1": {
+      "denominator": 600,
+      "numerator": 600,
+      "rate": 1.0
+    },
+    "expected_field_evidence": {
+      "denominator": 1883,
+      "numerator": 1883,
+      "rate": 1.0
+    },
+    "filter_exclusions": {
+      "denominator": 373,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "filter_inclusions": {
+      "denominator": 380,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "hit_at_1": {
+      "denominator": 1609,
+      "numerator": 1603,
+      "rate": 0.996271
+    },
+    "hit_at_3": {
+      "denominator": 1609,
+      "numerator": 1608,
+      "rate": 0.999378
+    },
+    "hit_at_5": {
+      "denominator": 1609,
+      "numerator": 1609,
+      "rate": 1.0
+    },
+    "identity_ambiguity": {
+      "denominator": 1633,
+      "numerator": 170,
+      "rate": 0.104103
+    },
+    "incorrect_identifier_suggestions": {
+      "denominator": 27,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "mean_candidates": 1.406,
+    "misleading_explanations": {
+      "denominator": 2298,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "mrr_single_intent": {
+      "denominator": 1439,
+      "numerator": 1436.5,
+      "rate": 0.998263
+    },
+    "name_typo_hit_at_5": {
+      "denominator": 127,
+      "numerator": 127,
+      "rate": 1.0
+    },
+    "negative_false_positives": {
+      "denominator": 24,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "overconfident_identifier_suggestions": {
+      "denominator": 27,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "precision_at_1": {
+      "denominator": 1609,
+      "numerator": 1604,
+      "rate": 0.996892
+    },
+    "precision_at_3": {
+      "denominator": 2104,
+      "numerator": 1831,
+      "rate": 0.870247
+    },
+    "precision_at_5": {
+      "denominator": 2208,
+      "numerator": 1863,
+      "rate": 0.84375
+    },
+    "queries": 1633,
+    "ranking_failure": {
+      "denominator": 1845,
+      "numerator": 1,
+      "rate": 0.000542
+    },
+    "recall_at_1": {
+      "denominator": 1609,
+      "numerator": 1507.5607142857136,
+      "rate": 0.936955
+    },
+    "recall_at_3": {
+      "denominator": 1609,
+      "numerator": 1600.6821428571425,
+      "rate": 0.99483
+    },
+    "recall_at_5": {
+      "denominator": 1609,
+      "numerator": 1607.1369047619048,
+      "rate": 0.998842
+    },
+    "retrieval_failure": {
+      "denominator": 1883,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "state_mismatch": {
+      "denominator": 52,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "unsupported_exact_explanations": 0
+  },
+  "grouping_browser": {
+    "names": 481,
+    "disclosures": 215,
+    "extra": 338
+  },
+  "collisions": {
+    "name": {
+      "groups": 132,
+      "members": 308
+    },
+    "name+state": {
+      "groups": 28,
+      "members": 57
+    },
+    "name+state+status": {
+      "groups": 8,
+      "members": 16
+    },
+    "name+state+status+incorporated": {
+      "groups": 0,
+      "members": 0
+    }
+  },
+  "announcements": [
+    15,
+    1
+  ],
+  "number_bottom_css_px": [
+    [
+      661.125,
+      915.953125
+    ],
+    [
+      585.9375,
+      791.71875
+    ]
+  ],
+  "contrast_on_flat_surfaces": {
+    "c7d4e5 ffffff": 1.5,
+    "75859c ffffff": 3.76,
+    "194fc9 ffffff": 6.99,
+    "536987 ffffff": 5.62,
+    "516680 f4f7fc": 5.49,
+    "2959ac ffffff": 6.73,
+    "884900 f9fbfe": 6.75,
+    "11613f e2f6ee": 6.65,
+    "8c5000 ffffff": 6.44,
+    "102748 ffffff": 14.94,
+    "234064 edf0f6": 9.25,
+    "1b58de ffffff": 6.0,
+    "3b5576 e0efff": 6.54
+  },
+  "axe_scans": 9,
+  "violations": 0,
+  "axe_incomplete": {
+    "start": [
+      "color-contrast"
+    ],
+    "uncertain": [
+      "color-contrast"
+    ],
+    "collision": [
+      "color-contrast"
+    ],
+    "filtered": [
+      "color-contrast"
+    ],
+    "twins": [
+      "color-contrast"
+    ],
+    "empty": [
+      "color-contrast"
+    ],
+    "offer": [
+      "color-contrast"
+    ],
+    "expanded": [
+      "color-contrast"
+    ]
+  },
+  "zoom": 2,
+  "layout_count": 103,
+  "timing_ms": {
+    "1366": {
+      "cpu": 1,
+      "net": null,
+      "ready": {
+        "n": 5,
+        "median": 129.20000004768372,
+        "p95": 162,
+        "max": 162
+      },
+      "dom": {
+        "n": 130,
+        "median": 16.399999856948853,
+        "p95": 18.799999952316284,
+        "max": 21.5
+      },
+      "frames": {
+        "n": 130,
+        "median": 33.200000047683716,
+        "p95": 34.69999980926514,
+        "max": 45.799999952316284
+      },
+      "longTasks": []
+    },
+    "360": {
+      "cpu": 4,
+      "net": {
+        "offline": false,
+        "latency": 150,
+        "downloadThroughput": 200000,
+        "uploadThroughput": 93750
+      },
+      "ready": {
+        "n": 5,
+        "median": 2041,
+        "p95": 2107.699999809265,
+        "max": 2107.699999809265
+      },
+      "dom": {
+        "n": 130,
+        "median": 21.74999988079071,
+        "p95": 64.60000014305115,
+        "max": 68.5
+      },
+      "frames": {
+        "n": 130,
+        "median": 38.799999952316284,
+        "p95": 111.5,
+        "max": 124.40000009536743
+      },
+      "longTasks": [
+        [
+          4225.599999904633,
+          91
+        ],
+        [
+          4317.5,
+          106
+        ],
+        [
+          4749.099999904633,
+          64
+        ],
+        [
+          4908.799999952316,
+          87
+        ],
+        [
+          4997.399999856949,
+          98
+        ],
+        [
+          5416,
+          65
+        ],
+        [
+          5575.5,
+          83
+        ],
+        [
+          5658.799999952316,
+          99
+        ],
+        [
+          6084.799999952316,
+          61
+        ],
+        [
+          6241.699999809265,
+          89
+        ],
+        [
+          6331.199999809265,
+          105
+        ],
+        [
+          6753.699999809265,
+          61
+        ],
+        [
+          6909.399999856949,
+          96
+        ],
+        [
+          7006.399999856949,
+          103
+        ],
+        [
+          7435.699999809265,
+          65
+        ],
+        [
+          7591.5,
+          86
+        ],
+        [
+          7677.899999856949,
+          104
+        ],
+        [
+          8099.599999904633,
+          60
+        ],
+        [
+          8258.399999856949,
+          88
+        ],
+        [
+          8347.5,
+          105
+        ],
+        [
+          8769,
+          64
+        ],
+        [
+          8925.799999952316,
+          91
+        ],
+        [
+          9018.099999904633,
+          103
+        ],
+        [
+          9427.399999856949,
+          64
+        ],
+        [
+          9591.399999856949,
+          91
+        ],
+        [
+          9683,
+          103
+        ],
+        [
+          10134.199999809265,
+          63
+        ],
+        [
+          10292.399999856949,
+          85
+        ],
+        [
+          10377.899999856949,
+          95
+        ],
+        [
+          10782.599999904633,
+          63
+        ]
+      ]
+    }
+  },
+  "spelling": {
+    "development": {
+      "A": {
+        "positive": 7,
+        "recovered": 7,
+        "unintendedOffers": 0
+      },
+      "B": {
+        "positive": 7,
+        "recovered": 6,
+        "unintendedOffers": 0
+      },
+      "C": {
+        "positive": 7,
+        "recovered": 7,
+        "unintendedOffers": 0
+      },
+      "D": {
+        "positive": 7,
+        "recovered": 7,
+        "unintendedOffers": 0
+      }
+    },
+    "evaluation": {
+      "A": {
+        "positive": 9,
+        "recovered": 6,
+        "unintendedOffers": 0
+      },
+      "B": {
+        "positive": 9,
+        "recovered": 5,
+        "unintendedOffers": 0
+      },
+      "C": {
+        "positive": 9,
+        "recovered": 6,
+        "unintendedOffers": 0
+      },
+      "D": {
+        "positive": 9,
+        "recovered": 6,
+        "unintendedOffers": 0
+      }
+    },
+    "known": {
+      "A": {
+        "positive": 0,
+        "recovered": 0,
+        "unintendedOffers": 2
+      },
+      "B": {
+        "positive": 0,
+        "recovered": 0,
+        "unintendedOffers": 0
+      },
+      "C": {
+        "positive": 0,
+        "recovered": 0,
+        "unintendedOffers": 0
+      },
+      "D": {
+        "positive": 0,
+        "recovered": 0,
+        "unintendedOffers": 2
+      }
+    },
+    "challenge": {
+      "A": {
+        "positive": 6,
+        "recovered": 5,
+        "unintendedOffers": 3
+      },
+      "B": {
+        "positive": 6,
+        "recovered": 2,
+        "unintendedOffers": 0
+      },
+      "C": {
+        "positive": 6,
+        "recovered": 3,
+        "unintendedOffers": 0
+      },
+      "D": {
+        "positive": 6,
+        "recovered": 5,
+        "unintendedOffers": 3
+      }
+    }
+  },
+  "human_participants": 0,
+  "screen_reader_tested": false,
+  "physical_phones": 0,
+  "status": "conditionally verified, manual checks pending"
+}

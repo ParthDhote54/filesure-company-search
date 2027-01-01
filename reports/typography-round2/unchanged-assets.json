@@ -1,0 +1,71 @@
+{
+  "baseline": "test-results/typography-round2-before/assets-de2d67e4981724bc",
+  "candidate": "dist/assets-fd5a3f80863b4bf4",
+  "assets": {
+    "companies.json": {
+      "same": true,
+      "sha256": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8"
+    },
+    "data.js": {
+      "same": true,
+      "sha256": "2ee119284f9294887506d3cd96b88d071065f0355dd2707888170a7883772d70"
+    },
+    "ibm-plex-mono-500.woff2": {
+      "same": true,
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    "ibm-plex-mono-600.woff2": {
+      "same": true,
+      "sha256": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1"
+    },
+    "ibm-plex-mono-license.txt": {
+      "same": true,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+    },
+    "main.js": {
+      "same": true,
+      "sha256": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98"
+    },
+    "manrope-400.woff2": {
+      "same": true,
+      "sha256": "463fd434ad53bc5796edc5b39081c50c50af11e317ba4fe361bdb5313efbcf4d"
+    },
+    "manrope-500.woff2": {
+      "same": true,
+      "sha256": "cd98ce1a554099df550ee3dc19f2919b405c3257c378b9787fd8fd99829f2ab5"
+    },
+    "manrope-600.woff2": {
+      "same": true,
+      "sha256": "42f57bf19e3306e11323d76f19811eaf3cd20998220e0004e41bb208e4c048ff"
+    },
+    "manrope-700.woff2": {
+      "same": true,
+      "sha256": "37385e2895792faf23d0554ef420b2cd06dd043cb455bf63462e292bcd2eac54"
+    },
+    "manrope-800.woff2": {
+      "same": true,
+      "sha256": "b5ec27ebf81113e73b9909e7c7f6740c70419c73cc0294dfd8c95c713d684ef6"
+    },
+    "manrope-license.txt": {
+      "same": true,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    "search.js": {
+      "same": true,
+      "sha256": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae"
+    },
+    "styles.css": {
+      "same": false,
+      "sha256": "005d27ec54313bdd187a3ebb99a5e0a6445d0301c7bc42c0bc36c213df696b77"
+    },
+    "view.js": {
+      "same": true,
+      "sha256": "cf426d70d1c13eceb94ba3765e06768232f06a666b12a690085ce8c40d62789b"
+    }
+  },
+  "contrastMin": {
+    "view": "1440-home",
+    "selector": "footer span",
+    "ratio": 6.54
+  }
+}

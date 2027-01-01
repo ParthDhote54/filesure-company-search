@@ -1,0 +1,344 @@
+{
+  "completed": false,
+  "engine": "WebKit",
+  "candidate": "assets-a2c0f2b932ed428c",
+  "baseline": "assets-3801b69eaa1ee695",
+  "screenshots": [
+    "before-1440-home.png",
+    "before-1440-comparison.png",
+    "before-390-home.png",
+    "before-390-comparison.png",
+    "candidate-1440-home.png",
+    "candidate-1440-comparison.png",
+    "candidate-390-home.png",
+    "candidate-390-comparison.png",
+    "desktop-former.png"
+  ],
+  "layout": [
+    {
+      "state": "twins",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    }
+  ],
+  "tasks": [
+    {
+      "name": "before-1440-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "before-390-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "candidate-1440-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "candidate-390-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "former",
+      "ids": [
+        "U91543WB1991PTC100411"
+      ]
+    }
+  ],
+  "axe": [
+    {
+      "state": "twins-1440",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "twins-390",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "home",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "former",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "font": {
+    "styles": {
+      "h1": {
+        "family": "Plus Jakarta Sans, Arial, sans-serif",
+        "weight": "800",
+        "size": "52px",
+        "lineHeight": "58.240002px",
+        "synthesis": "none"
+      },
+      "#results h2": {
+        "family": "Plus Jakarta Sans, Arial, sans-serif",
+        "weight": "800",
+        "size": "26.4px",
+        "lineHeight": "34.32px",
+        "synthesis": "none"
+      },
+      ".company h3": {
+        "family": "Plus Jakarta Sans, Arial, sans-serif",
+        "weight": "750",
+        "size": "18.4px",
+        "lineHeight": "24.84px",
+        "synthesis": "none"
+      },
+      "#query": {
+        "family": "Plus Jakarta Sans, Arial, sans-serif",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "27.9px",
+        "synthesis": "none"
+      },
+      ".filter-label": {
+        "family": "Plus Jakarta Sans, Arial, sans-serif",
+        "weight": "650",
+        "size": "14.56px",
+        "lineHeight": "19.200001px",
+        "synthesis": "none"
+      },
+      "#state": {
+        "family": "Plus Jakarta Sans, Arial, sans-serif",
+        "weight": "600",
+        "size": "15.36px",
+        "lineHeight": "23.807999px",
+        "synthesis": "none"
+      },
+      "#submit": {
+        "family": "Plus Jakarta Sans, Arial, sans-serif",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24.799999px",
+        "synthesis": "none"
+      },
+      ".detail .number": {
+        "family": "IBM Plex Mono, Consolas, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "lineHeight": "20.16px",
+        "synthesis": "none"
+      },
+      ".key": {
+        "family": "Plus Jakarta Sans, Arial, sans-serif",
+        "weight": "600",
+        "size": "15.36px",
+        "lineHeight": "23.807999px",
+        "synthesis": "none"
+      }
+    },
+    "raster": [
+      {
+        "weight": 400,
+        "width": 574.6238403320312,
+        "inkAlpha": 891650
+      },
+      {
+        "weight": 500,
+        "width": 578.7679443359375,
+        "inkAlpha": 891642
+      },
+      {
+        "weight": 600,
+        "width": 582.6558227539062,
+        "inkAlpha": 891626
+      },
+      {
+        "weight": 700,
+        "width": 586.5118408203125,
+        "inkAlpha": 891631
+      },
+      {
+        "weight": 800,
+        "width": 590.2717895507812,
+        "inkAlpha": 891647
+      }
+    ],
+    "faces": [
+      {
+        "family": "Plus Jakarta Sans",
+        "weight": "200 800",
+        "status": "loaded"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "status": "loaded"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "600",
+        "status": "loaded"
+      }
+    ],
+    "checks": [
+      {
+        "weight": 400,
+        "loaded": true
+      },
+      {
+        "weight": 500,
+        "loaded": true
+      },
+      {
+        "weight": 600,
+        "loaded": true
+      },
+      {
+        "weight": 700,
+        "loaded": true
+      },
+      {
+        "weight": 800,
+        "loaded": true
+      }
+    ]
+  },
+  "performance": {},
+  "errors": [],
+  "notes": [],
+  "version": "26.6",
+  "instrumentationWarnings": [
+    {
+      "source": "Playwright screenshot",
+      "state": "before-1440-home",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    },
+    {
+      "source": "Playwright screenshot",
+      "state": "before-1440-comparison",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    },
+    {
+      "source": "Playwright screenshot",
+      "state": "before-390-home",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    },
+    {
+      "source": "Playwright screenshot",
+      "state": "before-390-comparison",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    },
+    {
+      "source": "Playwright screenshot",
+      "state": "candidate-1440-home",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    },
+    {
+      "source": "Playwright screenshot",
+      "state": "candidate-1440-comparison",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    },
+    {
+      "source": "Playwright screenshot",
+      "state": "candidate-390-home",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    },
+    {
+      "source": "Playwright screenshot",
+      "state": "candidate-390-comparison",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    },
+    {
+      "source": "Playwright screenshot",
+      "state": "desktop-former",
+      "message": "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    }
+  ],
+  "lastNetwork": {
+    "url": "candidate/",
+    "errors": [],
+    "responses": [
+      {
+        "url": "candidate/",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/plus-jakarta-sans-variable.ttf",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/styles.css",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/main.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/data.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/search.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/view.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/companies.json",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/ibm-plex-mono-600.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-a2c0f2b932ed428c/ibm-plex-mono-500.woff2",
+        "status": 200
+      }
+    ],
+    "unexpectedRequests": []
+  },
+  "failure": "AssertionError [ERR_ASSERTION]: Raster intensity must increase with actual weight\n    at fontCheck (file:///P:/Java%20backend%20Projects/FileSure/tests/premium-visual.mjs:140:10)\n    at async file:///P:/Java%20backend%20Projects/FileSure/tests/premium-visual.mjs:183:24"
+}

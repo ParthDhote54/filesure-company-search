@@ -1,0 +1,853 @@
+{
+  "asset": "assets-0387b24272e0fc72",
+  "version": "153.0.8010.12",
+  "profiles": [
+    {
+      "instrumented": false,
+      "loads": [
+        {
+          "load": "cold",
+          "ready": 2104,
+          "dataStart": 1207,
+          "duration": 791,
+          "post": 106,
+          "cached": 0,
+          "busy": [
+            {
+              "at": 1023,
+              "ms": 199
+            },
+            {
+              "at": 2018,
+              "ms": 86
+            },
+            {
+              "at": 2105,
+              "ms": 146
+            }
+          ]
+        },
+        {
+          "load": "warm",
+          "ready": 1027,
+          "dataStart": 153,
+          "duration": 794,
+          "post": 80,
+          "cached": 5,
+          "busy": [
+            {
+              "at": 965,
+              "ms": 62
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "name": "type",
+          "at": 1469
+        },
+        {
+          "name": "broad",
+          "at": 3781
+        },
+        {
+          "name": "more",
+          "at": 4558
+        },
+        {
+          "name": "filter",
+          "at": 5351
+        },
+        {
+          "name": "reset",
+          "at": 5869
+        },
+        {
+          "name": "offer",
+          "at": 6583
+        },
+        {
+          "name": "accept",
+          "at": 7143
+        },
+        {
+          "name": "undo",
+          "at": 7689
+        },
+        {
+          "name": "number",
+          "at": 8222
+        },
+        {
+          "name": "stress-broad",
+          "at": 8722
+        },
+        {
+          "name": "stress-more",
+          "at": 8828
+        },
+        {
+          "name": "stress-former",
+          "at": 8959
+        },
+        {
+          "name": "stress-huge",
+          "at": 9004
+        },
+        {
+          "name": "stress-number",
+          "at": 9097
+        },
+        {
+          "name": "stress-broad",
+          "at": 9126
+        },
+        {
+          "name": "stress-more",
+          "at": 9241
+        },
+        {
+          "name": "stress-former",
+          "at": 9357
+        },
+        {
+          "name": "stress-huge",
+          "at": 9399
+        },
+        {
+          "name": "stress-number",
+          "at": 9475
+        },
+        {
+          "name": "stress-broad",
+          "at": 9507
+        },
+        {
+          "name": "stress-more",
+          "at": 9636
+        },
+        {
+          "name": "stress-former",
+          "at": 9758
+        },
+        {
+          "name": "stress-huge",
+          "at": 9804
+        },
+        {
+          "name": "stress-number",
+          "at": 9880
+        },
+        {
+          "name": "stress-broad",
+          "at": 9908
+        },
+        {
+          "name": "stress-more",
+          "at": 10039
+        },
+        {
+          "name": "stress-former",
+          "at": 10175
+        },
+        {
+          "name": "stress-huge",
+          "at": 10219
+        },
+        {
+          "name": "stress-number",
+          "at": 10295
+        },
+        {
+          "name": "stress-broad",
+          "at": 10324
+        },
+        {
+          "name": "stress-more",
+          "at": 10434
+        },
+        {
+          "name": "stress-former",
+          "at": 10541
+        },
+        {
+          "name": "stress-huge",
+          "at": 10584
+        },
+        {
+          "name": "stress-number",
+          "at": 10659
+        },
+        {
+          "name": "tail",
+          "at": 10691
+        }
+      ],
+      "tasks": [
+        {
+          "at": 2035,
+          "ms": 345,
+          "name": "type"
+        },
+        {
+          "at": 2398,
+          "ms": 124,
+          "name": "type"
+        },
+        {
+          "at": 2588,
+          "ms": 140,
+          "name": "type"
+        },
+        {
+          "at": 2777,
+          "ms": 114,
+          "name": "type"
+        },
+        {
+          "at": 2967,
+          "ms": 118,
+          "name": "type"
+        },
+        {
+          "at": 3167,
+          "ms": 155,
+          "name": "type"
+        },
+        {
+          "at": 3878,
+          "ms": 224,
+          "name": "broad"
+        },
+        {
+          "at": 4663,
+          "ms": 187,
+          "name": "more"
+        },
+        {
+          "at": 5952,
+          "ms": 158,
+          "name": "reset"
+        },
+        {
+          "at": 6610,
+          "ms": 79,
+          "name": "offer"
+        },
+        {
+          "at": 8724,
+          "ms": 103,
+          "name": "stress-broad"
+        },
+        {
+          "at": 8828,
+          "ms": 116,
+          "name": "stress-more"
+        },
+        {
+          "at": 9003,
+          "ms": 80,
+          "name": "stress-former"
+        },
+        {
+          "at": 9141,
+          "ms": 99,
+          "name": "stress-broad"
+        },
+        {
+          "at": 9240,
+          "ms": 106,
+          "name": "stress-broad"
+        },
+        {
+          "at": 9398,
+          "ms": 59,
+          "name": "stress-former"
+        },
+        {
+          "at": 9524,
+          "ms": 110,
+          "name": "stress-broad"
+        },
+        {
+          "at": 9635,
+          "ms": 115,
+          "name": "stress-broad"
+        },
+        {
+          "at": 9804,
+          "ms": 65,
+          "name": "stress-huge"
+        },
+        {
+          "at": 9924,
+          "ms": 113,
+          "name": "stress-broad"
+        },
+        {
+          "at": 10038,
+          "ms": 119,
+          "name": "stress-broad"
+        },
+        {
+          "at": 10219,
+          "ms": 63,
+          "name": "stress-huge"
+        },
+        {
+          "at": 10341,
+          "ms": 92,
+          "name": "stress-broad"
+        },
+        {
+          "at": 10433,
+          "ms": 103,
+          "name": "stress-broad"
+        },
+        {
+          "at": 10584,
+          "ms": 55,
+          "name": "stress-huge"
+        }
+      ]
+    },
+    {
+      "instrumented": true,
+      "loads": [
+        {
+          "load": "cold",
+          "ready": 2034,
+          "dataStart": 1124,
+          "duration": 794,
+          "post": 115,
+          "cached": 0,
+          "busy": [
+            {
+              "at": 944,
+              "ms": 191
+            },
+            {
+              "at": 1939,
+              "ms": 95
+            },
+            {
+              "at": 2034,
+              "ms": 124
+            }
+          ]
+        },
+        {
+          "load": "warm",
+          "ready": 988,
+          "dataStart": 113,
+          "duration": 785,
+          "post": 91,
+          "cached": 5,
+          "busy": [
+            {
+              "at": 918,
+              "ms": 70
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "name": "type",
+          "at": 1544
+        },
+        {
+          "name": "broad",
+          "at": 4044
+        },
+        {
+          "name": "more",
+          "at": 4774
+        },
+        {
+          "name": "filter",
+          "at": 5492
+        },
+        {
+          "name": "reset",
+          "at": 5992
+        },
+        {
+          "name": "offer",
+          "at": 6646
+        },
+        {
+          "name": "accept",
+          "at": 7190
+        },
+        {
+          "name": "undo",
+          "at": 7752
+        },
+        {
+          "name": "number",
+          "at": 8267
+        },
+        {
+          "name": "stress-broad",
+          "at": 8764
+        },
+        {
+          "name": "stress-more",
+          "at": 8868
+        },
+        {
+          "name": "stress-former",
+          "at": 8996
+        },
+        {
+          "name": "stress-huge",
+          "at": 9045
+        },
+        {
+          "name": "stress-number",
+          "at": 9148
+        },
+        {
+          "name": "stress-broad",
+          "at": 9180
+        },
+        {
+          "name": "stress-more",
+          "at": 9334
+        },
+        {
+          "name": "stress-former",
+          "at": 9463
+        },
+        {
+          "name": "stress-huge",
+          "at": 9513
+        },
+        {
+          "name": "stress-number",
+          "at": 9597
+        },
+        {
+          "name": "stress-broad",
+          "at": 9629
+        },
+        {
+          "name": "stress-more",
+          "at": 9755
+        },
+        {
+          "name": "stress-former",
+          "at": 9880
+        },
+        {
+          "name": "stress-huge",
+          "at": 9924
+        },
+        {
+          "name": "stress-number",
+          "at": 9997
+        },
+        {
+          "name": "stress-broad",
+          "at": 10030
+        },
+        {
+          "name": "stress-more",
+          "at": 10157
+        },
+        {
+          "name": "stress-former",
+          "at": 10279
+        },
+        {
+          "name": "stress-huge",
+          "at": 10330
+        },
+        {
+          "name": "stress-number",
+          "at": 10415
+        },
+        {
+          "name": "stress-broad",
+          "at": 10446
+        },
+        {
+          "name": "stress-more",
+          "at": 10577
+        },
+        {
+          "name": "stress-former",
+          "at": 10713
+        },
+        {
+          "name": "stress-huge",
+          "at": 10760
+        },
+        {
+          "name": "stress-number",
+          "at": 10847
+        },
+        {
+          "name": "tail",
+          "at": 10879
+        }
+      ],
+      "tasks": [
+        {
+          "at": 1803,
+          "ms": 63,
+          "name": "type",
+          "slicesMs": {
+            "FireAnimationFrame": 7.6,
+            "FunctionCall": 7.6,
+            "UpdateLayoutTree": 3.8,
+            "Layout": 38.2,
+            "PrePaint": 2,
+            "Paint": 5
+          }
+        },
+        {
+          "at": 2171,
+          "ms": 486,
+          "name": "type",
+          "slicesMs": {
+            "FireAnimationFrame": 44.1,
+            "FunctionCall": 44.1,
+            "UpdateLayoutTree": 26.2,
+            "Layout": 355.2,
+            "PrePaint": 18.7,
+            "Paint": 31.4
+          }
+        },
+        {
+          "at": 2658,
+          "ms": 174,
+          "name": "type",
+          "slicesMs": {
+            "EventDispatch": 35.5,
+            "FunctionCall": 29.7,
+            "UpdateLayoutTree": 22,
+            "Layout": 100.7,
+            "FireAnimationFrame": 28.9,
+            "PrePaint": 6.5,
+            "Paint": 4.1
+          }
+        },
+        {
+          "at": 2881,
+          "ms": 140,
+          "name": "type",
+          "slicesMs": {
+            "FireAnimationFrame": 24,
+            "FunctionCall": 23.8,
+            "UpdateLayoutTree": 14.3,
+            "Layout": 57.7,
+            "PrePaint": 14.6,
+            "Paint": 23.2
+          }
+        },
+        {
+          "at": 3063,
+          "ms": 152,
+          "name": "type",
+          "slicesMs": {
+            "FireAnimationFrame": 19.5,
+            "FunctionCall": 19.3,
+            "UpdateLayoutTree": 16.6,
+            "Layout": 68,
+            "PrePaint": 18.9,
+            "Paint": 21.9
+          }
+        },
+        {
+          "at": 3256,
+          "ms": 166,
+          "name": "type",
+          "slicesMs": {
+            "FireAnimationFrame": 20.7,
+            "FunctionCall": 20.6,
+            "UpdateLayoutTree": 37.6,
+            "Layout": 64.2,
+            "PrePaint": 11.3,
+            "Paint": 24.7
+          }
+        },
+        {
+          "at": 3443,
+          "ms": 134,
+          "name": "type",
+          "slicesMs": {
+            "FireAnimationFrame": 19.9,
+            "FunctionCall": 19.5,
+            "UpdateLayoutTree": 14.8,
+            "Layout": 61.6,
+            "PrePaint": 14,
+            "Paint": 16.3
+          }
+        },
+        {
+          "at": 4127,
+          "ms": 186,
+          "name": "broad",
+          "slicesMs": {
+            "EventDispatch": 0.2,
+            "FireAnimationFrame": 25.8,
+            "FunctionCall": 25.7,
+            "UpdateLayoutTree": 10.4,
+            "Layout": 115.3,
+            "PrePaint": 8.6,
+            "Paint": 19.8
+          }
+        },
+        {
+          "at": 4872,
+          "ms": 137,
+          "name": "more",
+          "slicesMs": {
+            "PrePaint": 12,
+            "EventDispatch": 94.9,
+            "UpdateLayoutTree": 15.4,
+            "Paint": 19.7,
+            "FunctionCall": 93.9,
+            "Layout": 72.1
+          }
+        },
+        {
+          "at": 6057,
+          "ms": 130,
+          "name": "reset",
+          "slicesMs": {
+            "PrePaint": 14.9,
+            "EventDispatch": 86.1,
+            "UpdateLayoutTree": 19.1,
+            "Paint": 42.6,
+            "FunctionCall": 84.4,
+            "Layout": 46.4
+          }
+        },
+        {
+          "at": 6668,
+          "ms": 72,
+          "name": "offer",
+          "slicesMs": {
+            "EventDispatch": 12.7,
+            "Layout": 27.9,
+            "UpdateLayoutTree": 7.6,
+            "FunctionCall": 19,
+            "FireAnimationFrame": 18.4,
+            "PrePaint": 1.6,
+            "Paint": 3.2
+          }
+        },
+        {
+          "at": 8766,
+          "ms": 100,
+          "name": "stress-broad",
+          "slicesMs": {
+            "EventDispatch": 0.5,
+            "UpdateLayoutTree": 13.5,
+            "Layout": 39.4,
+            "FireAnimationFrame": 13.4,
+            "FunctionCall": 13,
+            "PrePaint": 13.6,
+            "Paint": 13.8
+          }
+        },
+        {
+          "at": 8867,
+          "ms": 118,
+          "name": "stress-broad",
+          "slicesMs": {
+            "EventDispatch": 69.7,
+            "FireAnimationFrame": 69.9,
+            "FunctionCall": 69,
+            "UpdateLayoutTree": 12.4,
+            "Layout": 45.5,
+            "PrePaint": 11.9,
+            "Paint": 27.2
+          }
+        },
+        {
+          "at": 9044,
+          "ms": 85,
+          "name": "stress-former",
+          "slicesMs": {
+            "FireAnimationFrame": 3.7,
+            "FunctionCall": 0.6,
+            "EventDispatch": 0.4,
+            "UpdateLayoutTree": 0.8,
+            "Layout": 64.7,
+            "PrePaint": 10.8,
+            "Paint": 3.2
+          }
+        },
+        {
+          "at": 9196,
+          "ms": 137,
+          "name": "stress-broad",
+          "slicesMs": {
+            "FireAnimationFrame": 17.2,
+            "FunctionCall": 17,
+            "UpdateLayoutTree": 13,
+            "Layout": 53.7,
+            "PrePaint": 24.2,
+            "Paint": 21
+          }
+        },
+        {
+          "at": 9333,
+          "ms": 117,
+          "name": "stress-broad",
+          "slicesMs": {
+            "FireAnimationFrame": 71.9,
+            "FunctionCall": 71,
+            "EventDispatch": 71.4,
+            "UpdateLayoutTree": 12.9,
+            "Layout": 46.5,
+            "PrePaint": 12.3,
+            "Paint": 24.3
+          }
+        },
+        {
+          "at": 9513,
+          "ms": 66,
+          "name": "stress-huge",
+          "slicesMs": {
+            "FireAnimationFrame": 4.1,
+            "FunctionCall": 0.5,
+            "EventDispatch": 0.6,
+            "UpdateLayoutTree": 0.9,
+            "Layout": 43.2,
+            "PrePaint": 12.6,
+            "Paint": 3.5
+          }
+        },
+        {
+          "at": 9646,
+          "ms": 107,
+          "name": "stress-broad",
+          "slicesMs": {
+            "FireAnimationFrame": 16.1,
+            "FunctionCall": 16.1,
+            "UpdateLayoutTree": 12.8,
+            "Layout": 42,
+            "PrePaint": 12.3,
+            "Paint": 18.3
+          }
+        },
+        {
+          "at": 9754,
+          "ms": 114,
+          "name": "stress-broad",
+          "slicesMs": {
+            "FireAnimationFrame": 73.2,
+            "FunctionCall": 72.6,
+            "EventDispatch": 72.6,
+            "UpdateLayoutTree": 13.8,
+            "Layout": 46.2,
+            "PrePaint": 11.7,
+            "Paint": 20.8
+          }
+        },
+        {
+          "at": 9923,
+          "ms": 56,
+          "name": "stress-former",
+          "slicesMs": {
+            "FireAnimationFrame": 2.7,
+            "FunctionCall": 0.6,
+            "EventDispatch": 0.4,
+            "UpdateLayoutTree": 1.3,
+            "Layout": 36.3,
+            "PrePaint": 11.6,
+            "Paint": 2.6
+          }
+        },
+        {
+          "at": 10046,
+          "ms": 109,
+          "name": "stress-broad",
+          "slicesMs": {
+            "FireAnimationFrame": 16.3,
+            "FunctionCall": 16.1,
+            "UpdateLayoutTree": 13.5,
+            "Layout": 48.1,
+            "PrePaint": 12.7,
+            "Paint": 13.8
+          }
+        },
+        {
+          "at": 10156,
+          "ms": 117,
+          "name": "stress-broad",
+          "slicesMs": {
+            "FireAnimationFrame": 74.8,
+            "FunctionCall": 73.3,
+            "EventDispatch": 74.3,
+            "UpdateLayoutTree": 15.6,
+            "Layout": 47.8,
+            "PrePaint": 10.9,
+            "Paint": 22
+          }
+        },
+        {
+          "at": 10329,
+          "ms": 67,
+          "name": "stress-former",
+          "slicesMs": {
+            "FireAnimationFrame": 3.2,
+            "FunctionCall": 0.4,
+            "EventDispatch": 0.6,
+            "UpdateLayoutTree": 1.3,
+            "Layout": 44.3,
+            "PrePaint": 12.8,
+            "Paint": 2.8
+          }
+        },
+        {
+          "at": 10462,
+          "ms": 112,
+          "name": "stress-broad",
+          "slicesMs": {
+            "FireAnimationFrame": 13,
+            "FunctionCall": 13,
+            "UpdateLayoutTree": 13.5,
+            "Layout": 47.8,
+            "PrePaint": 13.8,
+            "Paint": 19.7
+          }
+        },
+        {
+          "at": 10576,
+          "ms": 125,
+          "name": "stress-broad",
+          "slicesMs": {
+            "FireAnimationFrame": 80,
+            "FunctionCall": 78.7,
+            "EventDispatch": 79.3,
+            "UpdateLayoutTree": 16,
+            "Layout": 50,
+            "PrePaint": 14.1,
+            "Paint": 23.3
+          }
+        },
+        {
+          "at": 10760,
+          "ms": 67,
+          "name": "stress-huge",
+          "slicesMs": {
+            "FireAnimationFrame": 2.4,
+            "FunctionCall": 0.6,
+            "EventDispatch": 0.6,
+            "UpdateLayoutTree": 1,
+            "Layout": 45.6,
+            "PrePaint": 13.7,
+            "Paint": 2.4
+          }
+        }
+      ]
+    }
+  ]
+}

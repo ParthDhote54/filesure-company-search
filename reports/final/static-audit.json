@@ -1,0 +1,238 @@
+{
+  "checks": {
+    "data_exact": true,
+    "frozen_labels_and_evidence_unchanged": true,
+    "ranking_and_controller_byte_identical": true,
+    "initial_resource_references_valid": true,
+    "sri_valid": true,
+    "font_local_and_licensed": true,
+    "no_runtime_dependencies": true,
+    "no_banned_dom_sinks_or_secret_patterns": true,
+    "headers_config_static_review": true,
+    "rollback_zip_unchanged": true,
+    "strict_deployment_whitelist": true
+  },
+  "dataset": {
+    "records": 600,
+    "fields": 4200,
+    "former_names": 90,
+    "same_name_records": 308,
+    "source_sha256": "fad7d590ec092e0fd3c67a2cd499b39f7e7a84906cfc5357fde6277b1a572e09"
+  },
+  "asset": "assets-3801b69eaa1ee695",
+  "phase6": {
+    "assets-0387b24272e0fc72/companies.json": {
+      "bytes": 124043,
+      "gzip_bytes": 16199,
+      "sha256": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8"
+    },
+    "assets-0387b24272e0fc72/data.js": {
+      "bytes": 1920,
+      "gzip_bytes": 904,
+      "sha256": "74f4d478190e50367ae124c3e0c0195af9ec7efcf78e7e676c124d8f44d4df01"
+    },
+    "assets-0387b24272e0fc72/main.js": {
+      "bytes": 5391,
+      "gzip_bytes": 1742,
+      "sha256": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98"
+    },
+    "assets-0387b24272e0fc72/search.js": {
+      "bytes": 9891,
+      "gzip_bytes": 3504,
+      "sha256": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae"
+    },
+    "assets-0387b24272e0fc72/skyline.svg": {
+      "bytes": 5223,
+      "gzip_bytes": 1919,
+      "sha256": "8f81d10a1b418835350e696027d2fd806aa8fb945f184cc81ce2f9ee0b26f158"
+    },
+    "assets-0387b24272e0fc72/styles.css": {
+      "bytes": 13358,
+      "gzip_bytes": 3810,
+      "sha256": "e4583c35e8f6d69ccdbd26705fdda55debb2cefac6a406f4441f6c7026365d84"
+    },
+    "assets-0387b24272e0fc72/view.js": {
+      "bytes": 10253,
+      "gzip_bytes": 3446,
+      "sha256": "38c8102e7876d71bf4900dcf95a812884b3cac0650e026981badd51a2dcc34dc"
+    },
+    "index.html": {
+      "bytes": 7915,
+      "gzip_bytes": 2606,
+      "sha256": "ae6e2bc3370d7d3af33c7dc020b6f1bf767d3b5a6390a996d35afca9a22a83fa"
+    }
+  },
+  "candidate": {
+    "404.html": {
+      "bytes": 501,
+      "gzip_bytes": 329,
+      "sha256": "6d2a96b37a25fcd0517aead449866f37a72689b2fcd994342f909f8bd270a442"
+    },
+    "_headers": {
+      "bytes": 596,
+      "gzip_bytes": 330,
+      "sha256": "0e5280c5777c2f070e59327a9fc2b0600c36e72cc1717142cdcbd6bde2f901d1"
+    },
+    "assets-3801b69eaa1ee695/companies.json": {
+      "bytes": 124043,
+      "gzip_bytes": 16199,
+      "sha256": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8"
+    },
+    "assets-3801b69eaa1ee695/data.js": {
+      "bytes": 1941,
+      "gzip_bytes": 902,
+      "sha256": "2ee119284f9294887506d3cd96b88d071065f0355dd2707888170a7883772d70"
+    },
+    "assets-3801b69eaa1ee695/inter-latin.woff2": {
+      "bytes": 48368,
+      "gzip_bytes": 48371,
+      "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90"
+    },
+    "assets-3801b69eaa1ee695/inter-license.txt": {
+      "bytes": 4377,
+      "gzip_bytes": 1952,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    "assets-3801b69eaa1ee695/main.js": {
+      "bytes": 5391,
+      "gzip_bytes": 1742,
+      "sha256": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98"
+    },
+    "assets-3801b69eaa1ee695/search.js": {
+      "bytes": 9891,
+      "gzip_bytes": 3504,
+      "sha256": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae"
+    },
+    "assets-3801b69eaa1ee695/styles.css": {
+      "bytes": 15299,
+      "gzip_bytes": 4143,
+      "sha256": "83ad77b47a160efcdc88ac8a330cf8cbbcc3276ec3365c6950201d0c14275b29"
+    },
+    "assets-3801b69eaa1ee695/view.js": {
+      "bytes": 10541,
+      "gzip_bytes": 3507,
+      "sha256": "d0589dd3d76b609ed362c6d13ddcde5344ca44ec4ac7c2e77fe842a76e84bb9d"
+    },
+    "index.html": {
+      "bytes": 8215,
+      "gzip_bytes": 2670,
+      "sha256": "43ae3cd7b9864f3f081059069d8984f41f4c395f931ad409658c1880633412e0"
+    }
+  },
+  "initial_payload_phase6": {
+    "bytes": 177994,
+    "gzip_bytes": 34130
+  },
+  "initial_payload_candidate": {
+    "bytes": 223689,
+    "gzip_bytes": 81038
+  },
+  "total_phase6": {
+    "bytes": 177994,
+    "gzip_bytes": 34130
+  },
+  "total_candidate": {
+    "bytes": 229163,
+    "gzip_bytes": 83649
+  },
+  "source_changed": [
+    "README.md",
+    "tests/browser.test.js",
+    "tests/experience.mjs",
+    "tests/performance.mjs",
+    "tests/release.mjs",
+    "tools/build.py",
+    "web/data.js",
+    "web/index.html",
+    "web/styles.css",
+    "web/view.js"
+  ],
+  "source_unchanged": 105,
+  "palette_spot_checks": [
+    {
+      "pair": "ink/canvas",
+      "foreground": "#17243a",
+      "background": "#f5f7fa",
+      "minimum": 4.5,
+      "ratio": 14.496
+    },
+    {
+      "pair": "muted/canvas",
+      "foreground": "#556378",
+      "background": "#f5f7fa",
+      "minimum": 4.5,
+      "ratio": 5.684
+    },
+    {
+      "pair": "muted/white",
+      "foreground": "#556378",
+      "background": "#ffffff",
+      "minimum": 4.5,
+      "ratio": 6.101
+    },
+    {
+      "pair": "button",
+      "foreground": "#ffffff",
+      "background": "#2154bd",
+      "minimum": 4.5,
+      "ratio": 6.846
+    },
+    {
+      "pair": "placeholder",
+      "foreground": "#536987",
+      "background": "#ffffff",
+      "minimum": 4.5,
+      "ratio": 5.618
+    },
+    {
+      "pair": "active",
+      "foreground": "#165e40",
+      "background": "#e4f4eb",
+      "minimum": 4.5,
+      "ratio": 6.806
+    },
+    {
+      "pair": "liquidation",
+      "foreground": "#834600",
+      "background": "#fff2df",
+      "minimum": 4.5,
+      "ratio": 6.694
+    },
+    {
+      "pair": "strike off",
+      "foreground": "#943636",
+      "background": "#fce8e8",
+      "minimum": 4.5,
+      "ratio": 6.284
+    },
+    {
+      "pair": "focus/white",
+      "foreground": "#1b58de",
+      "background": "#ffffff",
+      "minimum": 3,
+      "ratio": 6.005
+    },
+    {
+      "pair": "control border",
+      "foreground": "#8492a5",
+      "background": "#ffffff",
+      "minimum": 3,
+      "ratio": 3.165
+    },
+    {
+      "pair": "tentative/white",
+      "foreground": "#8c5000",
+      "background": "#ffffff",
+      "minimum": 4.5,
+      "ratio": 6.437
+    },
+    {
+      "pair": "reason/white",
+      "foreground": "#2959ac",
+      "background": "#ffffff",
+      "minimum": 4.5,
+      "ratio": 6.733
+    }
+  ],
+  "note": "Gzip is an offline estimate; cache headers, compression and real 404 delivery must be checked on Pages. Secret scan is heuristic."
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "path": "web/plus-jakarta-sans-400.woff2",
+    "bytes": 41576,
+    "sha256": "f282de8041ff1231d64336ab69ecea03f2a31c127fe509ec7b99814ff2fb9b41",
+    "names": {
+      "1": "Plus Jakarta Sans",
+      "2": "Regular"
+    },
+    "weightClass": 400,
+    "axes": [],
+    "sourceBlobSHA1": "5656ea76c125a113771580ae692ae989e7ec5a15",
+    "source": "https://github.com/tokotype/PlusJakartaSans/tree/master/fonts/webfonts"
+  },
+  {
+    "path": "web/plus-jakarta-sans-500.woff2",
+    "bytes": 42528,
+    "sha256": "82230f155c78b9de1a3773bab92f6a90b23c702410133fe7fd656fb2750c5f03",
+    "names": {
+      "1": "Plus Jakarta Sans Medium",
+      "2": "Regular",
+      "16": "Plus Jakarta Sans",
+      "17": "Medium"
+    },
+    "weightClass": 500,
+    "axes": [],
+    "sourceBlobSHA1": "813623b61265065a342f6755a7d23e5b0f7cd7ad",
+    "source": "https://github.com/tokotype/PlusJakartaSans/tree/master/fonts/webfonts"
+  },
+  {
+    "path": "web/plus-jakarta-sans-600.woff2",
+    "bytes": 42356,
+    "sha256": "16387125b045457b8d49123d31bcc143e696cf9e867831f8ae41eb244b11106e",
+    "names": {
+      "1": "Plus Jakarta Sans SemiBold",
+      "2": "Regular",
+      "16": "Plus Jakarta Sans",
+      "17": "SemiBold"
+    },
+    "weightClass": 600,
+    "axes": [],
+    "sourceBlobSHA1": "1ee032da8b66eb3dc026eaeb2aed217a69ecd174",
+    "source": "https://github.com/tokotype/PlusJakartaSans/tree/master/fonts/webfonts"
+  },
+  {
+    "path": "web/plus-jakarta-sans-700.woff2",
+    "bytes": 42556,
+    "sha256": "8d76ee4c4f645bc12ebdeae87f8ec2468bade2d4f04458416848229bcc804342",
+    "names": {
+      "1": "Plus Jakarta Sans",
+      "2": "Bold"
+    },
+    "weightClass": 700,
+    "axes": [],
+    "sourceBlobSHA1": "c837ead1533e44acdc11cf6a0e91324793464a8b",
+    "source": "https://github.com/tokotype/PlusJakartaSans/tree/master/fonts/webfonts"
+  },
+  {
+    "path": "web/plus-jakarta-sans-800.woff2",
+    "bytes": 41844,
+    "sha256": "c4c1c8447c65415eaca5caccd25a9699bfa03f8c0176b63e42ac5631006c88b7",
+    "names": {
+      "1": "Plus Jakarta Sans ExtraBold",
+      "2": "Regular",
+      "16": "Plus Jakarta Sans",
+      "17": "ExtraBold"
+    },
+    "weightClass": 800,
+    "axes": [],
+    "sourceBlobSHA1": "16e7e053e6d325063e0fabb8c427fe829d5624b7",
+    "source": "https://github.com/tokotype/PlusJakartaSans/tree/master/fonts/webfonts"
+  },
+  {
+    "path": "web/ibm-plex-mono-500.woff2",
+    "bytes": 14904,
+    "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
+    "names": {
+      "1": "IBM Plex Mono Medium",
+      "2": "Regular"
+    },
+    "weightClass": 500,
+    "axes": []
+  },
+  {
+    "path": "web/ibm-plex-mono-600.woff2",
+    "bytes": 15588,
+    "sha256": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1",
+    "names": {
+      "1": "IBM Plex Mono SemiBold",
+      "2": "Regular"
+    },
+    "weightClass": 600,
+    "axes": []
+  }
+]

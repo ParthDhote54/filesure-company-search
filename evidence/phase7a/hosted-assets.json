@@ -1,0 +1,147 @@
+{
+  "url": "https://filesure-company-search.pages.dev/",
+  "checks": [
+    {
+      "file": "assets-0387b24272e0fc72/companies.json",
+      "status": 0,
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:02:50 GMT",
+        "Content-Type: application/json",
+        "Content-Length: 124043",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "ETag: \"7cbc192f5de77b2b6c6aacc51fb66462\"",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "bytes": 124043,
+      "sha256": "ddb92b91163a574e0d32e8e5002a00c66bd91a78a0d2dce3e56e0f009935edc8",
+      "matches": true,
+      "curl_error": ""
+    },
+    {
+      "file": "assets-0387b24272e0fc72/data.js",
+      "status": 0,
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:02:49 GMT",
+        "Content-Type: application/javascript",
+        "Content-Length: 1920",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "ETag: \"938012ceb5fa72da87da6983c789bcc1\"",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "bytes": 1920,
+      "sha256": "74f4d478190e50367ae124c3e0c0195af9ec7efcf78e7e676c124d8f44d4df01",
+      "matches": true,
+      "curl_error": ""
+    },
+    {
+      "file": "assets-0387b24272e0fc72/main.js",
+      "status": 0,
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:02:49 GMT",
+        "Content-Type: application/javascript",
+        "Content-Length: 5391",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "ETag: \"9596e4acc3b8719e7079fb1bfdc577fa\"",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "bytes": 5391,
+      "sha256": "bb33baf81d211ad51ea1468a93425eb7d72ed3d3799f27f07435c4cb24afff98",
+      "matches": true,
+      "curl_error": ""
+    },
+    {
+      "file": "assets-0387b24272e0fc72/search.js",
+      "status": 0,
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:02:53 GMT",
+        "Content-Type: application/javascript",
+        "Content-Length: 9891",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "ETag: \"ba393ff061be1d7bf64143c10af452e1\"",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "bytes": 9891,
+      "sha256": "876c2cecb6ab2a20ae2fd64ecb3fffebe562ade59b690a0efd16b02c5616d3ae",
+      "matches": true,
+      "curl_error": ""
+    },
+    {
+      "file": "assets-0387b24272e0fc72/skyline.svg",
+      "status": 0,
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:02:53 GMT",
+        "Content-Type: image/svg+xml",
+        "Content-Length: 5223",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "ETag: \"0bc948f285d6d4fcba9344c4215bd2f3\"",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "bytes": 5223,
+      "sha256": "8f81d10a1b418835350e696027d2fd806aa8fb945f184cc81ce2f9ee0b26f158",
+      "matches": true,
+      "curl_error": ""
+    },
+    {
+      "file": "assets-0387b24272e0fc72/styles.css",
+      "status": 0,
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:02:53 GMT",
+        "Content-Type: text/css; charset=utf-8",
+        "Content-Length: 13358",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "ETag: \"0578d1ceb4cdde4a82a1a33fa261b11c\"",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "bytes": 13358,
+      "sha256": "e4583c35e8f6d69ccdbd26705fdda55debb2cefac6a406f4441f6c7026365d84",
+      "matches": true,
+      "curl_error": ""
+    },
+    {
+      "file": "assets-0387b24272e0fc72/view.js",
+      "status": 0,
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:02:56 GMT",
+        "Content-Type: application/javascript",
+        "Content-Length: 10253",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "ETag: \"c4810a27f70deb3b90d34737d356ed31\"",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "bytes": 10253,
+      "sha256": "38c8102e7876d71bf4900dcf95a812884b3cac0650e026981badd51a2dcc34dc",
+      "matches": true,
+      "curl_error": ""
+    },
+    {
+      "file": "index.html",
+      "status": 0,
+      "headers": [
+        "HTTP/1.1 200 OK",
+        "Date: Thu, 31 Dec 2026 07:02:56 GMT",
+        "Content-Type: text/html; charset=utf-8",
+        "Cache-Control: public, max-age=0, must-revalidate",
+        "Server: cloudflare",
+        "HTTP_FINAL=200 TLS=0"
+      ],
+      "bytes": 7915,
+      "sha256": "ae6e2bc3370d7d3af33c7dc020b6f1bf767d3b5a6390a996d35afca9a22a83fa",
+      "matches": true,
+      "curl_error": ""
+    }
+  ]
+}

@@ -1,0 +1,1064 @@
+{
+  "frequent_tokens": [
+    [
+      "limited",
+      690
+    ],
+    [
+      "private",
+      583
+    ],
+    [
+      "india",
+      211
+    ],
+    [
+      "chemicals",
+      72
+    ],
+    [
+      "steels",
+      68
+    ],
+    [
+      "textiles",
+      66
+    ],
+    [
+      "healthcare",
+      66
+    ],
+    [
+      "agro",
+      61
+    ],
+    [
+      "electricals",
+      56
+    ],
+    [
+      "trading",
+      55
+    ],
+    [
+      "packaging",
+      54
+    ],
+    [
+      "infra",
+      52
+    ],
+    [
+      "foods",
+      51
+    ],
+    [
+      "software",
+      46
+    ],
+    [
+      "logistics",
+      43
+    ],
+    [
+      "vasundhra",
+      37
+    ],
+    [
+      "parvatiya",
+      35
+    ],
+    [
+      "harbourly",
+      34
+    ],
+    [
+      "udayan",
+      34
+    ],
+    [
+      "manthan",
+      33
+    ]
+  ],
+  "leading_prefixes": {
+    "1": [
+      [
+        "v",
+        31
+      ],
+      [
+        "y",
+        30
+      ],
+      [
+        "d",
+        29
+      ],
+      [
+        "o",
+        29
+      ],
+      [
+        "p",
+        28
+      ],
+      [
+        "i",
+        28
+      ]
+    ],
+    "2": [
+      [
+        "va",
+        31
+      ],
+      [
+        "ya",
+        30
+      ],
+      [
+        "de",
+        29
+      ],
+      [
+        "or",
+        29
+      ],
+      [
+        "pa",
+        28
+      ],
+      [
+        "in",
+        28
+      ]
+    ],
+    "3": [
+      [
+        "vas",
+        31
+      ],
+      [
+        "yas",
+        30
+      ],
+      [
+        "dev",
+        29
+      ],
+      [
+        "orc",
+        29
+      ],
+      [
+        "par",
+        28
+      ],
+      [
+        "ind",
+        28
+      ]
+    ]
+  },
+  "named_examples": {
+    "Chandika Textiles": [
+      {
+        "current": "Chandika Textiles Private Limited",
+        "former": "",
+        "incorporated": "2023-07-22",
+        "number": "U63241UP2023PTC100000",
+        "state": "Uttar Pradesh",
+        "status": "Strike Off"
+      },
+      {
+        "current": "Chandika Textiles India Private Limited",
+        "former": "",
+        "incorporated": "1999-12-16",
+        "number": "U39395MH1999PTC101781",
+        "state": "Maharashtra",
+        "status": "Active"
+      },
+      {
+        "current": "Chandika Textiles India Private Limited",
+        "former": "",
+        "incorporated": "2022-05-01",
+        "number": "U70567UP2022PTC176720",
+        "state": "Uttar Pradesh",
+        "status": "Amalgamated"
+      },
+      {
+        "current": "Chandika Textiles Private Limited",
+        "former": "",
+        "incorporated": "1998-01-04",
+        "number": "U64234WB1998PTC181515",
+        "state": "West Bengal",
+        "status": "Active"
+      },
+      {
+        "current": "Chandika Textiles Private Limited",
+        "former": "",
+        "incorporated": "2018-11-04",
+        "number": "U48131KA2018PTC181652",
+        "state": "Karnataka",
+        "status": "Active"
+      }
+    ],
+    "Falconry Healthcare India Private Limited": [
+      {
+        "current": "Falconry Healthcare India Private Limited",
+        "former": "",
+        "incorporated": "2023-02-20",
+        "number": "U53131KA2023PTC103014",
+        "state": "Karnataka",
+        "status": "Active"
+      },
+      {
+        "current": "Falconry Healthcare India Private Limited",
+        "former": "",
+        "incorporated": "1989-12-20",
+        "number": "U86183KA1989PTC120002",
+        "state": "Karnataka",
+        "status": "Active"
+      }
+    ],
+    "Girnar Infra (India) Limited": [
+      {
+        "current": "Girnar Infra (India) Limited",
+        "former": "",
+        "incorporated": "2019-04-01",
+        "number": "U75355DL2019PLC103562",
+        "state": "Delhi",
+        "status": "Active"
+      }
+    ],
+    "Kaveriya Chemicals Private Limited": [
+      {
+        "current": "Kaveriya Chemicals Private Limited",
+        "former": "",
+        "incorporated": "1990-05-19",
+        "number": "U55876TG1990PTC102192",
+        "state": "Telangana",
+        "status": "Amalgamated"
+      },
+      {
+        "current": "Kaveriya Chemicals Private Limited",
+        "former": "",
+        "incorporated": "2018-09-04",
+        "number": "U27588WB2018PTC134387",
+        "state": "West Bengal",
+        "status": "Active"
+      },
+      {
+        "current": "Sahyadriya Foods Private Limited",
+        "former": "Kaveriya Chemicals Private Limited",
+        "incorporated": "1987-03-08",
+        "number": "U58638TG1987PTC139867",
+        "state": "Telangana",
+        "status": "Strike Off"
+      },
+      {
+        "current": "Kaveriya Chemicals Private Limited",
+        "former": "",
+        "incorporated": "2009-12-08",
+        "number": "U83575UP2009PTC143840",
+        "state": "Uttar Pradesh",
+        "status": "Active"
+      }
+    ],
+    "Kaveriya Trading Private Limited": [
+      {
+        "current": "Kaveriya Trading Private Limited",
+        "former": "",
+        "incorporated": "2019-05-11",
+        "number": "U34950MH2019PTC101370",
+        "state": "Maharashtra",
+        "status": "Strike Off"
+      },
+      {
+        "current": "Kaveriya Trading Private Limited",
+        "former": "",
+        "incorporated": "1985-04-04",
+        "number": "U50182KA1985PTC129592",
+        "state": "Karnataka",
+        "status": "Strike Off"
+      },
+      {
+        "current": "Kaveriya Trading Private Limited",
+        "former": "Rangoliya Steels Pvt Ltd",
+        "incorporated": "1993-05-02",
+        "number": "U36548UP1993PTC155348",
+        "state": "Uttar Pradesh",
+        "status": "Active"
+      },
+      {
+        "current": "Kaveriya Trading Private Limited",
+        "former": "",
+        "incorporated": "2011-08-08",
+        "number": "U66002MH2011PTC161650",
+        "state": "Maharashtra",
+        "status": "Under Liquidation"
+      },
+      {
+        "current": "Kaveriya Trading Private Limited",
+        "former": "",
+        "incorporated": "2024-10-02",
+        "number": "U80190KA2024PTC165760",
+        "state": "Karnataka",
+        "status": "Active"
+      }
+    ],
+    "Manthan Logistics": [
+      {
+        "current": "Manthan Logistics Private Limited",
+        "former": "Harbourly Electricals Private Limited",
+        "incorporated": "1997-10-23",
+        "number": "U16488TG1997PTC100685",
+        "state": "Telangana",
+        "status": "Active"
+      },
+      {
+        "current": "Manthan Logistics Private Limited",
+        "former": "",
+        "incorporated": "1994-04-25",
+        "number": "U41667KA1994PTC104110",
+        "state": "Karnataka",
+        "status": "Active"
+      },
+      {
+        "current": "Manthan Logistics Private Limited",
+        "former": "",
+        "incorporated": "2012-01-07",
+        "number": "U36240MH2012PTC125756",
+        "state": "Maharashtra",
+        "status": "Amalgamated"
+      },
+      {
+        "current": "Manthan Logistics Limited",
+        "former": "",
+        "incorporated": "2018-02-17",
+        "number": "U10105KL2018PLC137675",
+        "state": "Kerala",
+        "status": "Amalgamated"
+      },
+      {
+        "current": "Manthan Logistics Private Limited",
+        "former": "",
+        "incorporated": "2006-11-19",
+        "number": "U10578RJ2006PTC147813",
+        "state": "Rajasthan",
+        "status": "Active"
+      },
+      {
+        "current": "Manthan Logistics Private Limited",
+        "former": "Harbourly Trading Pvt Ltd",
+        "incorporated": "2000-12-05",
+        "number": "U98736TG2000PTC157129",
+        "state": "Telangana",
+        "status": "Active"
+      },
+      {
+        "current": "Manthan Logistics India Private Limited",
+        "former": "",
+        "incorporated": "2008-06-11",
+        "number": "U42931RJ2008PTC175761",
+        "state": "Rajasthan",
+        "status": "Amalgamated"
+      }
+    ]
+  },
+  "normalization_probes": [
+    {
+      "additional_other_ids": [],
+      "before_ids": [],
+      "expected_ids": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "literal_intent": "Kaveriya Trading Private Limited",
+      "query": "kAVERIYA tRADING pRIVATE lIMITED",
+      "recovered_expected": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "transform": "case"
+    },
+    {
+      "additional_other_ids": [],
+      "before_ids": [],
+      "expected_ids": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "literal_intent": "Kaveriya Trading Private Limited",
+      "query": "  Kaveriya Trading Private Limited ",
+      "recovered_expected": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "transform": "edge whitespace"
+    },
+    {
+      "additional_other_ids": [],
+      "before_ids": [],
+      "expected_ids": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "literal_intent": "Kaveriya Trading Private Limited",
+      "query": "Kaveriya   Trading   Private   Limited",
+      "recovered_expected": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "transform": "repeated whitespace"
+    },
+    {
+      "additional_other_ids": [],
+      "before_ids": [],
+      "expected_ids": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "literal_intent": "Kaveriya Trading Private Limited",
+      "query": "Kaveriya-Trading Private Limited",
+      "recovered_expected": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "transform": "punctuation"
+    },
+    {
+      "additional_other_ids": [],
+      "before_ids": [],
+      "expected_ids": [
+        "U75355DL2019PLC103562"
+      ],
+      "literal_intent": "Girnar Infra (India) Limited",
+      "query": "Girnar Infra India Limited",
+      "recovered_expected": [
+        "U75355DL2019PLC103562"
+      ],
+      "transform": "parentheses"
+    },
+    {
+      "additional_other_ids": [],
+      "before_ids": [],
+      "expected_ids": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "literal_intent": "Kaveriya Trading Private Limited",
+      "query": "Kaveriya Trading Pvt Limited",
+      "recovered_expected": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "transform": "Pvt"
+    },
+    {
+      "additional_other_ids": [],
+      "before_ids": [],
+      "expected_ids": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "literal_intent": "Kaveriya Trading Private Limited",
+      "query": "Kaveriya Trading Private Ltd",
+      "recovered_expected": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "transform": "Ltd"
+    },
+    {
+      "additional_other_ids": [],
+      "before_ids": [],
+      "expected_ids": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "literal_intent": "Kaveriya Trading Private Limited",
+      "query": "Trading Kaveriya Limited Private",
+      "recovered_expected": [
+        "U34950MH2019PTC101370",
+        "U36548UP1993PTC155348",
+        "U50182KA1985PTC129592",
+        "U66002MH2011PTC161650",
+        "U80190KA2024PTC165760"
+      ],
+      "transform": "token order"
+    },
+    {
+      "additional_other_ids": [
+        "U10105KL2018PLC137675"
+      ],
+      "before_ids": [],
+      "expected_ids": [
+        "U10578RJ2006PTC147813",
+        "U16488TG1997PTC100685",
+        "U36240MH2012PTC125756",
+        "U41667KA1994PTC104110",
+        "U98736TG2000PTC157129"
+      ],
+      "literal_intent": "Manthan Logistics Private Limited",
+      "query": "Manthan Logistics",
+      "recovered_expected": [
+        "U10578RJ2006PTC147813",
+        "U16488TG1997PTC100685",
+        "U36240MH2012PTC125756",
+        "U41667KA1994PTC104110",
+        "U98736TG2000PTC157129"
+      ],
+      "transform": "suffix removal"
+    }
+  ],
+  "number_findings": {
+    "closest_examples": [
+      [
+        6,
+        "U11134TN2000PTC130551",
+        "U51131TN2014PTC120550"
+      ],
+      [
+        6,
+        "U20168UP2022PTC176172",
+        "U70567UP2022PTC176720"
+      ],
+      [
+        6,
+        "U28050GJ2000PTC178227",
+        "U68150GJ2015PTC138223"
+      ],
+      [
+        6,
+        "U28442KL2011PTC148635",
+        "U77445KL2011PTC134935"
+      ],
+      [
+        6,
+        "U43191KA2020PTC101644",
+        "U53131KA2023PTC103014"
+      ],
+      [
+        6,
+        "U49853GJ1988PTC142196",
+        "U49858GJ1988PTC107672"
+      ]
+    ],
+    "hamming": {
+      "6": 9,
+      "7": 85,
+      "8": 443,
+      "9": 1754,
+      "10": 5718,
+      "11": 14191,
+      "12": 26705,
+      "13": 36413,
+      "14": 35421,
+      "15": 30480,
+      "16": 22970,
+      "17": 5511
+    },
+    "lengths": {
+      "21": 600
+    },
+    "min_hamming": 6,
+    "pairs": 179700,
+    "prefixes": {
+      "2": {
+        "ambiguous": 9,
+        "example": "U4",
+        "groups": 9,
+        "max_candidates": 76
+      },
+      "4": {
+        "ambiguous": 128,
+        "example": "U111",
+        "groups": 440,
+        "max_candidates": 4
+      },
+      "6": {
+        "ambiguous": 0,
+        "example": "U10105",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "8": {
+        "ambiguous": 0,
+        "example": "U10105KL",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "10": {
+        "ambiguous": 0,
+        "example": "U10105KL20",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "12": {
+        "ambiguous": 0,
+        "example": "U10105KL2018",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "14": {
+        "ambiguous": 0,
+        "example": "U10105KL2018PL",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "16": {
+        "ambiguous": 0,
+        "example": "U10105KL2018PLC1",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "19": {
+        "ambiguous": 0,
+        "example": "U10105KL2018PLC1376",
+        "groups": 600,
+        "max_candidates": 1
+      },
+      "20": {
+        "ambiguous": 0,
+        "example": "U10105KL2018PLC13767",
+        "groups": 600,
+        "max_candidates": 1
+      }
+    },
+    "shared_one_deletion_count": 0,
+    "shared_one_deletion_examples": {},
+    "single_adjacent_swap_pairs": 0,
+    "two_substitution_midpoints": []
+  },
+  "rare_tokens": [],
+  "records": 600,
+  "state": {
+    "Delhi": 70,
+    "Gujarat": 67,
+    "Karnataka": 62,
+    "Kerala": 52,
+    "Maharashtra": 60,
+    "Rajasthan": 65,
+    "Tamil Nadu": 52,
+    "Telangana": 45,
+    "Uttar Pradesh": 70,
+    "West Bengal": 57
+  },
+  "status": {
+    "Active": 339,
+    "Amalgamated": 91,
+    "Strike Off": 85,
+    "Under Liquidation": 85
+  },
+  "suffixes": {
+    "limited": 107,
+    "private limited": 583
+  },
+  "token_record_counts": {
+    "aarohan": 19,
+    "agro": 59,
+    "bluepeak": 25,
+    "chandika": 20,
+    "chemicals": 70,
+    "devgiri": 32,
+    "electricals": 56,
+    "everline": 27,
+    "falconry": 22,
+    "foods": 49,
+    "girnar": 24,
+    "harbourly": 34,
+    "healthcare": 65,
+    "india": 211,
+    "indrayani": 33,
+    "infra": 51,
+    "jaldhara": 24,
+    "kaveriya": 28,
+    "limited": 600,
+    "logistics": 42,
+    "lotusfield": 27,
+    "manthan": 33,
+    "nilgirica": 17,
+    "orchidale": 31,
+    "packaging": 54,
+    "parvatiya": 35,
+    "private": 506,
+    "quillon": 31,
+    "rangoliya": 26,
+    "sahyadriya": 24,
+    "software": 45,
+    "steels": 68,
+    "tarangini": 25,
+    "textiles": 64,
+    "trading": 55,
+    "udayan": 34,
+    "vasundhra": 37,
+    "westbrooke": 25,
+    "yashodeep": 32,
+    "zephyrus": 24
+  },
+  "transformations": [
+    {
+      "changed_values": 0,
+      "compared_to": null,
+      "examples": [],
+      "identity_pairs": 288,
+      "keys": 481,
+      "lost_cross_identity_pairs": 0,
+      "multi_id_keys": 150,
+      "new_cross_identity_pairs": 0,
+      "same_record_multi_field_keys": 0,
+      "transform": "original"
+    },
+    {
+      "changed_values": 690,
+      "compared_to": "original",
+      "examples": [],
+      "identity_pairs": 288,
+      "keys": 481,
+      "lost_cross_identity_pairs": 0,
+      "multi_id_keys": 150,
+      "new_cross_identity_pairs": 0,
+      "same_record_multi_field_keys": 0,
+      "transform": "casefold"
+    },
+    {
+      "changed_values": 690,
+      "compared_to": "casefold",
+      "examples": [],
+      "identity_pairs": 288,
+      "keys": 481,
+      "lost_cross_identity_pairs": 0,
+      "multi_id_keys": 150,
+      "new_cross_identity_pairs": 0,
+      "same_record_multi_field_keys": 0,
+      "transform": "trim"
+    },
+    {
+      "changed_values": 690,
+      "compared_to": "trim",
+      "examples": [],
+      "identity_pairs": 288,
+      "keys": 481,
+      "lost_cross_identity_pairs": 0,
+      "multi_id_keys": 150,
+      "new_cross_identity_pairs": 0,
+      "same_record_multi_field_keys": 0,
+      "transform": "collapse_space"
+    },
+    {
+      "changed_values": 690,
+      "compared_to": "collapse_space",
+      "examples": [
+        {
+          "key": "aarohan infra india private limited",
+          "members": [
+            [
+              "U63509RJ2008PTC123427",
+              "current",
+              "Aarohan Infra India Private Limited"
+            ],
+            [
+              "U81513WB1996PTC161102",
+              "current",
+              "Aarohan Infra (India) Private Limited"
+            ]
+          ]
+        },
+        {
+          "key": "everline textiles india private limited",
+          "members": [
+            [
+              "U61171KL2018PTC156718",
+              "current",
+              "Everline Textiles India Private Limited"
+            ],
+            [
+              "U60933GJ1991PTC175213",
+              "current",
+              "Everline Textiles (India) Private Limited"
+            ]
+          ]
+        },
+        {
+          "key": "indrayani packaging india private limited",
+          "members": [
+            [
+              "U89691DL2001PTC106302",
+              "current",
+              "Indrayani Packaging (India) Private Limited"
+            ],
+            [
+              "U80723TN2002PTC165623",
+              "current",
+              "Indrayani Packaging India Private Limited"
+            ]
+          ]
+        }
+      ],
+      "identity_pairs": 296,
+      "keys": 474,
+      "lost_cross_identity_pairs": 0,
+      "multi_id_keys": 156,
+      "new_cross_identity_pairs": 8,
+      "same_record_multi_field_keys": 0,
+      "transform": "punctuation_keep_parenthetical_words"
+    },
+    {
+      "changed_values": 690,
+      "compared_to": "punctuation_keep_parenthetical_words",
+      "examples": [
+        {
+          "key": "everline chemicals private limited",
+          "members": [
+            [
+              "U90804TG1989PTC137264",
+              "current",
+              "Everline Chemicals Private Limited"
+            ],
+            [
+              "U43669UP1991PTC141785",
+              "current",
+              "Everline Chemicals Private Limited"
+            ],
+            [
+              "U75758GJ2022PTC179049",
+              "current",
+              "Everline Chemicals (India) Private Limited"
+            ]
+          ]
+        },
+        {
+          "key": "indrayani textiles private limited",
+          "members": [
+            [
+              "U17727GJ1991PTC129455",
+              "current",
+              "Indrayani Textiles Private Limited"
+            ],
+            [
+              "U88166TG2004PTC165212",
+              "current",
+              "Indrayani Textiles (India) Private Limited"
+            ]
+          ]
+        },
+        {
+          "key": "jaldhara infra private limited",
+          "members": [
+            [
+              "U36166RJ1988PTC115755",
+              "current",
+              "Jaldhara Infra (India) Private Limited"
+            ],
+            [
+              "U94425RJ1996PTC134250",
+              "current",
+              "Jaldhara Infra Private Limited"
+            ],
+            [
+              "U35128RJ1992PTC135346",
+              "current",
+              "Jaldhara Infra Private Limited"
+            ]
+          ]
+        }
+      ],
+      "identity_pairs": 307,
+      "keys": 470,
+      "lost_cross_identity_pairs": 8,
+      "multi_id_keys": 155,
+      "new_cross_identity_pairs": 19,
+      "same_record_multi_field_keys": 0,
+      "transform": "delete_parenthetical_words"
+    },
+    {
+      "changed_values": 690,
+      "compared_to": "punctuation_keep_parenthetical_words",
+      "examples": [
+        {
+          "key": "aarohan foods private limited",
+          "members": [
+            [
+              "U26090DL2003PTC124112",
+              "current",
+              "Aarohan Foods Private Limited"
+            ],
+            [
+              "U86370TN2015PTC152471",
+              "former",
+              "Aarohan Foods Pvt Ltd"
+            ],
+            [
+              "U30439MH2002PTC168500",
+              "current",
+              "Aarohan Foods Private Limited"
+            ],
+            [
+              "U96869UP1985PTC178638",
+              "former",
+              "Aarohan Foods Pvt Ltd"
+            ]
+          ]
+        },
+        {
+          "key": "bluepeak chemicals private limited",
+          "members": [
+            [
+              "U61825MH1991PTC101233",
+              "current",
+              "Bluepeak Chemicals Private Limited"
+            ],
+            [
+              "U17006TN2015PTC180967",
+              "former",
+              "Bluepeak Chemicals Pvt Ltd"
+            ]
+          ]
+        },
+        {
+          "key": "devgiri software private limited",
+          "members": [
+            [
+              "U42433UP1990PTC116029",
+              "former",
+              "Devgiri Software Pvt Ltd"
+            ],
+            [
+              "U58578KA1989PTC136031",
+              "current",
+              "Devgiri Software Private Limited"
+            ]
+          ]
+        }
+      ],
+      "identity_pairs": 328,
+      "keys": 452,
+      "lost_cross_identity_pairs": 0,
+      "multi_id_keys": 170,
+      "new_cross_identity_pairs": 32,
+      "same_record_multi_field_keys": 0,
+      "transform": "expand_pvt_ltd"
+    },
+    {
+      "changed_values": 690,
+      "compared_to": "expand_pvt_ltd",
+      "examples": [],
+      "identity_pairs": 328,
+      "keys": 452,
+      "lost_cross_identity_pairs": 0,
+      "multi_id_keys": 170,
+      "new_cross_identity_pairs": 0,
+      "same_record_multi_field_keys": 0,
+      "transform": "sort_tokens"
+    },
+    {
+      "changed_values": 690,
+      "compared_to": "expand_pvt_ltd",
+      "examples": [
+        {
+          "key": "aarohan agro",
+          "members": [
+            [
+              "U62177TG1996PTC124660",
+              "current",
+              "Aarohan Agro Private Limited"
+            ],
+            [
+              "U84883GJ2013PLC125071",
+              "current",
+              "Aarohan Agro Limited"
+            ],
+            [
+              "U67246MH2007PTC135483",
+              "current",
+              "Aarohan Agro Private Limited"
+            ]
+          ]
+        },
+        {
+          "key": "aarohan electricals india",
+          "members": [
+            [
+              "U68150GJ2015PTC138223",
+              "current",
+              "Aarohan Electricals India Private Limited"
+            ],
+            [
+              "U72470TG1995PTC145484",
+              "current",
+              "Aarohan Electricals India Private Limited"
+            ],
+            [
+              "U49302KL1994PLC166445",
+              "current",
+              "Aarohan Electricals India Limited"
+            ]
+          ]
+        },
+        {
+          "key": "bluepeak infra india",
+          "members": [
+            [
+              "U26441RJ1988PLC100137",
+              "current",
+              "Bluepeak Infra India Limited"
+            ],
+            [
+              "U20298TN2003PTC150690",
+              "current",
+              "Bluepeak Infra India Private Limited"
+            ]
+          ]
+        }
+      ],
+      "identity_pairs": 443,
+      "keys": 394,
+      "lost_cross_identity_pairs": 0,
+      "multi_id_keys": 193,
+      "new_cross_identity_pairs": 115,
+      "same_record_multi_field_keys": 0,
+      "transform": "strip_legal_suffix"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "methodology": "25 parse + index preparations, 100 warmups, 1300 alternating representative searches per build; wall-clock core time only; no DOM/render/network; one process, GC outside timed loop. Sequential run, not a controlled hardware benchmark.",
+  "budgets": {
+    "core_search_p95_ms": 50,
+    "filter_p95_ms": 50,
+    "index_p95_ms": 100
+  },
+  "parity": true,
+  "reports": {
+    "baseline": {
+      "bundle": "assets-de2d67e4981724bc",
+      "init_parse_and_index": {
+        "n": 25,
+        "p50_ms": 6.5286,
+        "p95_ms": 12.3677,
+        "p99_ms": 17.5888,
+        "max_ms": 17.5888
+      },
+      "searches": {
+        "n": 900,
+        "p50_ms": 0.1132,
+        "p95_ms": 2.2138,
+        "p99_ms": 2.7348,
+        "max_ms": 4.1136
+      },
+      "filtered": {
+        "n": 400,
+        "p50_ms": 0.1189,
+        "p95_ms": 0.2742,
+        "p99_ms": 0.4487,
+        "max_ms": 0.4992
+      },
+      "stress": {
+        "iterations": 1300,
+        "elapsed_ms": 445.47,
+        "heap_before_bytes": 8098896,
+        "heap_after_bytes": 8383800,
+        "post_gc": true
+      },
+      "frozen_outcomes": 1633
+    },
+    "candidate": {
+      "bundle": "assets-fd5a3f80863b4bf4",
+      "init_parse_and_index": {
+        "n": 25,
+        "p50_ms": 6.7919,
+        "p95_ms": 10.7442,
+        "p99_ms": 11.2427,
+        "max_ms": 11.2427
+      },
+      "searches": {
+        "n": 900,
+        "p50_ms": 0.1199,
+        "p95_ms": 2.1754,
+        "p99_ms": 3.2771,
+        "max_ms": 3.9518
+      },
+      "filtered": {
+        "n": 400,
+        "p50_ms": 0.116,
+        "p95_ms": 0.2763,
+        "p99_ms": 0.3827,
+        "max_ms": 0.4414
+      },
+      "stress": {
+        "iterations": 1300,
+        "elapsed_ms": 451.92,
+        "heap_before_bytes": 9593040,
+        "heap_after_bytes": 9830696,
+        "post_gc": true
+      },
+      "frozen_outcomes": 1633
+    }
+  },
+  "browser_metrics": "Not measured by this core-only script; see separate browser verification.",
+  "budgets_pass": {
+    "search": true,
+    "filter": true,
+    "index": true
+  }
+}

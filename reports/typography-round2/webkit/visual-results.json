@@ -1,0 +1,1635 @@
+{
+  "completed": false,
+  "engine": "WebKit",
+  "candidate": "assets-6d44a60597ad4be8",
+  "baseline": "assets-3801b69eaa1ee695",
+  "screenshots": [
+    "before-1440-home.png",
+    "before-1440-comparison.png",
+    "before-390-home.png",
+    "before-390-comparison.png",
+    "candidate-1440-home.png",
+    "candidate-1440-comparison.png",
+    "candidate-390-home.png",
+    "candidate-390-comparison.png",
+    "desktop-former.png",
+    "desktop-filtered.png",
+    "desktop-empty-filter.png",
+    "desktop-suggestion.png",
+    "desktop-correction.png",
+    "desktop-empty.png",
+    "desktop-long.png",
+    "mobile-320-empty.png",
+    "mobile-320-twins.png",
+    "mobile-390-empty.png",
+    "mobile-390-twins.png",
+    "mobile-former.png",
+    "mobile-suggestion.png",
+    "mobile-844-empty.png",
+    "mobile-844-twins.png",
+    "candidate-1440-error.png",
+    "candidate-390-error.png"
+  ],
+  "layout": [
+    {
+      "state": "twins",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "load-error",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "load-error",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    }
+  ],
+  "tasks": [
+    {
+      "name": "before-1440-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "before-390-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "candidate-1440-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "candidate-390-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "former",
+      "ids": [
+        "U91543WB1991PTC100411"
+      ]
+    },
+    {
+      "name": "combined-filter",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "filtered-empty",
+      "ids": []
+    },
+    {
+      "name": "clear-filters",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "offer",
+      "ids": []
+    },
+    {
+      "name": "accept",
+      "ids": [
+        "U91543WB1991PTC100411"
+      ]
+    },
+    {
+      "name": "undo",
+      "ids": []
+    },
+    {
+      "name": "reject",
+      "ids": []
+    },
+    {
+      "name": "pagination",
+      "count": 40
+    },
+    {
+      "name": "no-match",
+      "ids": []
+    },
+    {
+      "name": "twins-320",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-360",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-375",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-390",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-414",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-768",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-1024",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-1280",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-1440",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-844",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    }
+  ],
+  "axe": [
+    {
+      "state": "twins-1440",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "twins-390",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "home",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "former",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "filtered",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "filtered-empty",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "suggestion",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "empty",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "tips",
+      "version": "4.14.1",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "load-error-1440",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "load-error-390",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "font": {
+    "styles": {
+      "h1": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "800",
+        "size": "55.200001px",
+        "lineHeight": "60.720001px",
+        "synthesis": "none"
+      },
+      "#results h2": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "800",
+        "size": "26.879999px",
+        "lineHeight": "34.406399px",
+        "synthesis": "none"
+      },
+      ".company h3": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "800",
+        "size": "18.559999px",
+        "lineHeight": "25.056px",
+        "synthesis": "none"
+      },
+      "#query": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "600",
+        "size": "18.879999px",
+        "lineHeight": "29.263998px",
+        "synthesis": "none"
+      },
+      ".filter-label": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "700",
+        "size": "14.08px",
+        "lineHeight": "19.200001px",
+        "synthesis": "none"
+      },
+      "#state": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "600",
+        "size": "15.36px",
+        "lineHeight": "23.807999px",
+        "synthesis": "none"
+      },
+      "#submit": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24.799999px",
+        "synthesis": "none"
+      },
+      ".detail .number": {
+        "family": "IBM Plex Mono, Consolas, Liberation Mono, monospace",
+        "weight": "600",
+        "size": "14.4px",
+        "lineHeight": "20.16px",
+        "synthesis": "none"
+      },
+      ".key": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "600",
+        "size": "15.36px",
+        "lineHeight": "23.807999px",
+        "synthesis": "none"
+      }
+    },
+    "raster": [
+      {
+        "weight": 400,
+        "width": 553.40771484375,
+        "inkAlpha": 868749
+      },
+      {
+        "weight": 500,
+        "width": 562.5918579101562,
+        "inkAlpha": 1029846
+      },
+      {
+        "weight": 600,
+        "width": 571.7757568359375,
+        "inkAlpha": 1180479
+      },
+      {
+        "weight": 700,
+        "width": 580.8318481445312,
+        "inkAlpha": 1324033
+      },
+      {
+        "weight": 800,
+        "width": 590.0157470703125,
+        "inkAlpha": 1463436
+      }
+    ],
+    "faces": [
+      {
+        "family": "Manrope",
+        "weight": "400",
+        "status": "loaded"
+      },
+      {
+        "family": "Manrope",
+        "weight": "500",
+        "status": "loaded"
+      },
+      {
+        "family": "Manrope",
+        "weight": "600",
+        "status": "loaded"
+      },
+      {
+        "family": "Manrope",
+        "weight": "700",
+        "status": "loaded"
+      },
+      {
+        "family": "Manrope",
+        "weight": "800",
+        "status": "loaded"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "status": "loaded"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "600",
+        "status": "loaded"
+      }
+    ],
+    "checks": [
+      {
+        "weight": 400,
+        "loaded": true
+      },
+      {
+        "weight": 500,
+        "loaded": true
+      },
+      {
+        "weight": 600,
+        "loaded": true
+      },
+      {
+        "weight": 700,
+        "loaded": true
+      },
+      {
+        "weight": 800,
+        "loaded": true
+      }
+    ]
+  },
+  "performance": {
+    "before-1440": {
+      "cold": [
+        {
+          "ready": 153,
+          "firstPaint": null,
+          "fcp": 81,
+          "lcp": 81,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 537,
+          "load": 127,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "inter-latin.woff2",
+              "duration": 1,
+              "bytes": 48368
+            }
+          ]
+        },
+        {
+          "ready": 196,
+          "firstPaint": null,
+          "fcp": 118,
+          "lcp": 118,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 576,
+          "load": 161,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "inter-latin.woff2",
+              "duration": 2,
+              "bytes": 48368
+            }
+          ]
+        },
+        {
+          "ready": 200,
+          "firstPaint": null,
+          "fcp": 115,
+          "lcp": 115,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 563,
+          "load": 166,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "inter-latin.woff2",
+              "duration": 2,
+              "bytes": 48368
+            }
+          ]
+        }
+      ],
+      "dispatchToFrame": {
+        "n": 42,
+        "p50": 47,
+        "p95": 74,
+        "p99": 106,
+        "max": 106
+      }
+    },
+    "before-390": {
+      "cold": [
+        {
+          "ready": 195,
+          "firstPaint": null,
+          "fcp": 94,
+          "lcp": 94,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 521,
+          "load": 140,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "inter-latin.woff2",
+              "duration": 1,
+              "bytes": 48368
+            }
+          ]
+        },
+        {
+          "ready": 209,
+          "firstPaint": null,
+          "fcp": 105,
+          "lcp": 105,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 550,
+          "load": 154,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "inter-latin.woff2",
+              "duration": 1,
+              "bytes": 48368
+            }
+          ]
+        },
+        {
+          "ready": 210,
+          "firstPaint": null,
+          "fcp": 95,
+          "lcp": 95,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 626,
+          "load": 168,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "inter-latin.woff2",
+              "duration": 2,
+              "bytes": 48368
+            }
+          ]
+        }
+      ],
+      "dispatchToFrame": {
+        "n": 42,
+        "p50": 31,
+        "p95": 51,
+        "p99": 75,
+        "max": 75
+      }
+    },
+    "candidate-1440": {
+      "cold": [
+        {
+          "ready": 185,
+          "firstPaint": null,
+          "fcp": 84,
+          "lcp": 84,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 575,
+          "load": 131,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "manrope-800.woff2",
+              "duration": 3,
+              "bytes": 13912
+            },
+            {
+              "file": "manrope-600.woff2",
+              "duration": 4,
+              "bytes": 14352
+            },
+            {
+              "file": "manrope-500.woff2",
+              "duration": 3,
+              "bytes": 14336
+            },
+            {
+              "file": "manrope-700.woff2",
+              "duration": 3,
+              "bytes": 14456
+            },
+            {
+              "file": "ibm-plex-mono-600.woff2",
+              "duration": 2,
+              "bytes": 15588
+            }
+          ]
+        },
+        {
+          "ready": 187,
+          "firstPaint": null,
+          "fcp": 77,
+          "lcp": 77,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 565,
+          "load": 133,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "manrope-800.woff2",
+              "duration": 2,
+              "bytes": 13912
+            },
+            {
+              "file": "manrope-600.woff2",
+              "duration": 2,
+              "bytes": 14352
+            },
+            {
+              "file": "manrope-500.woff2",
+              "duration": 3,
+              "bytes": 14336
+            },
+            {
+              "file": "manrope-700.woff2",
+              "duration": 3,
+              "bytes": 14456
+            },
+            {
+              "file": "ibm-plex-mono-600.woff2",
+              "duration": 2,
+              "bytes": 15588
+            }
+          ]
+        },
+        {
+          "ready": 171,
+          "firstPaint": null,
+          "fcp": 72,
+          "lcp": 72,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 551,
+          "load": 127,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "manrope-800.woff2",
+              "duration": 2,
+              "bytes": 13912
+            },
+            {
+              "file": "manrope-600.woff2",
+              "duration": 2,
+              "bytes": 14352
+            },
+            {
+              "file": "manrope-500.woff2",
+              "duration": 3,
+              "bytes": 14336
+            },
+            {
+              "file": "manrope-700.woff2",
+              "duration": 3,
+              "bytes": 14456
+            },
+            {
+              "file": "ibm-plex-mono-600.woff2",
+              "duration": 2,
+              "bytes": 15588
+            }
+          ]
+        }
+      ],
+      "dispatchToFrame": {
+        "n": 42,
+        "p50": 68,
+        "p95": 91,
+        "p99": 99,
+        "max": 99
+      }
+    },
+    "candidate-390": {
+      "cold": [
+        {
+          "ready": 178,
+          "firstPaint": null,
+          "fcp": 81,
+          "lcp": 249,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 525,
+          "load": 127,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "manrope-800.woff2",
+              "duration": 2,
+              "bytes": 13912
+            },
+            {
+              "file": "manrope-600.woff2",
+              "duration": 1,
+              "bytes": 14352
+            },
+            {
+              "file": "manrope-500.woff2",
+              "duration": 3,
+              "bytes": 14336
+            },
+            {
+              "file": "manrope-700.woff2",
+              "duration": 3,
+              "bytes": 14456
+            },
+            {
+              "file": "ibm-plex-mono-600.woff2",
+              "duration": 1,
+              "bytes": 15588
+            }
+          ]
+        },
+        {
+          "ready": 220,
+          "firstPaint": null,
+          "fcp": 85,
+          "lcp": 252,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 590,
+          "load": 145,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "manrope-800.woff2",
+              "duration": 2,
+              "bytes": 13912
+            },
+            {
+              "file": "manrope-600.woff2",
+              "duration": 1,
+              "bytes": 14352
+            },
+            {
+              "file": "manrope-500.woff2",
+              "duration": 3,
+              "bytes": 14336
+            },
+            {
+              "file": "manrope-700.woff2",
+              "duration": 4,
+              "bytes": 14456
+            },
+            {
+              "file": "ibm-plex-mono-600.woff2",
+              "duration": 1,
+              "bytes": 15588
+            }
+          ]
+        },
+        {
+          "ready": 218,
+          "firstPaint": null,
+          "fcp": 87,
+          "lcp": 87,
+          "cls": null,
+          "fontStatus": "loaded",
+          "fontReady": 568,
+          "load": 158,
+          "support": [
+            "event",
+            "first-input",
+            "largest-contentful-paint",
+            "mark",
+            "measure",
+            "navigation",
+            "paint",
+            "resource"
+          ],
+          "resources": [
+            {
+              "file": "manrope-800.woff2",
+              "duration": 2,
+              "bytes": 13912
+            },
+            {
+              "file": "manrope-600.woff2",
+              "duration": 2,
+              "bytes": 14352
+            },
+            {
+              "file": "manrope-500.woff2",
+              "duration": 4,
+              "bytes": 14336
+            },
+            {
+              "file": "manrope-700.woff2",
+              "duration": 3,
+              "bytes": 14456
+            },
+            {
+              "file": "ibm-plex-mono-600.woff2",
+              "duration": 2,
+              "bytes": 15588
+            }
+          ]
+        }
+      ],
+      "dispatchToFrame": {
+        "n": 42,
+        "p50": 39,
+        "p95": 70,
+        "p99": 85,
+        "max": 85
+      }
+    }
+  },
+  "errors": [
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+  ],
+  "notes": [],
+  "version": "26.6",
+  "lastNetwork": {
+    "url": "candidate/",
+    "errors": [],
+    "responses": [
+      {
+        "url": "candidate/",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-800.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-600.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/styles.css",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/main.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/data.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/search.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/view.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-500.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-700.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/companies.json",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/ibm-plex-mono-600.woff2",
+        "status": 200
+      }
+    ],
+    "unexpectedRequests": []
+  },
+  "expectedError": {
+    "url": "candidate/",
+    "errors": [
+      "console: Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "console: Failed integrity metadata check. http://127.0.0.1:49710/candidate/assets-6d44a60597ad4be8/companies.json. Failed integrity metadata check. Content length: 11, Expected content length: 11, Expected metadata: sha256-3bkrkRY6V04NMujlACoAxmvZGnig0tzj5W4PAJk17cg=",
+      "pageerror: /127.0.0.1:49710/candidate/assets-6d44a60597ad4be8/companies.json due to access control checks.",
+      "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    ],
+    "responses": [
+      {
+        "url": "candidate/",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-800.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-600.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/styles.css",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/main.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/data.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/search.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/view.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-500.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-700.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/companies.json",
+        "status": 503
+      },
+      {
+        "url": "candidate/assets-6d44a60597ad4be8/manrope-400.woff2",
+        "status": 200
+      }
+    ],
+    "unexpectedRequests": []
+  },
+  "failure": "AssertionError [ERR_ASSERTION]: [\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\",\"console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.\"]\n\n23 !== 0\n\n    at file:///P:/Java%20backend%20Projects/FileSure/tests/premium-visual.mjs:205:10"
+}

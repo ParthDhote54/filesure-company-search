@@ -1,0 +1,1706 @@
+{
+  "mode": "after",
+  "asset": "assets-586a54d6f2d50b31",
+  "axe": {
+    "start": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [],
+      "violations": []
+    },
+    "uncertain": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [],
+      "violations": []
+    },
+    "collision": {
+      "version": "4.14.1",
+      "passed": 27,
+      "incomplete": [],
+      "violations": []
+    },
+    "filtered": {
+      "version": "4.14.1",
+      "passed": 26,
+      "incomplete": [],
+      "violations": []
+    },
+    "twins": {
+      "version": "4.14.1",
+      "passed": 26,
+      "incomplete": [],
+      "violations": []
+    },
+    "empty": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [],
+      "violations": []
+    },
+    "offer": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [],
+      "violations": []
+    },
+    "tips": {
+      "version": "4.14.1",
+      "passed": 13,
+      "incomplete": [],
+      "violations": []
+    },
+    "expanded": {
+      "version": "4.14.1",
+      "passed": 27,
+      "incomplete": [],
+      "violations": []
+    }
+  },
+  "trees": {
+    "start": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: Enter a name or company number.\n  - heading \"Try an example\" [level=2]\n  - button \"Company name Falconry Healthcare India Private Limited\"\n  - button \"Former name Everline Foods Pvt Ltd\"\n  - button \"Company number U53131KA2023PTC103014\"\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "uncertain": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Everline Floods\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: No match in this sample. Check the spelling or number, try a former name or enter a longer part of the name.\n  - region \"Search results\":\n    - heading \"No match in this sample\" [level=2]\n    - paragraph: Check the spelling or number, try a former name or enter a longer part of the name.\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "collision": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Kaveriya Chemicals Private Limited\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status\n  - region \"Search results\":\n    - heading \"4 exact matches · 2 other matches hidden\" [level=2]\n    - paragraph: Includes a former name. Check the current name and company number.\n    - heading \"Compare legal entities\" [level=3]\n    - paragraph: \"Different: Registered name · Company number · State · Status · Incorporation date\"\n    - list \"Legal entities to compare\":\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Match type Exact name Company number U27588WB2018PTC134387 State West Bengal Status Active Incorporated 4 Sept 2018\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Match type Exact name Company number U55876TG1990PTC102192 State Telangana Status Amalgamated Incorporated 19 May 1990\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Match type Exact name Company number U83575UP2009PTC143840 State Uttar Pradesh Status Active Incorporated 8 Dec 2009\n      - listitem:\n        - heading \"Sahyadriya Foods Private Limited\" [level=3]\n        - paragraph: Formerly Kaveriya Chemicals Private Limited\n        - text: Match type Exact former name Company number U58638TG1987PTC139867 State Telangana Status Strike Off Incorporated 8 Mar 1987\n    - group: Show 2 other matches with related names\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "filtered": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Kaveriya Chemicals Private Limited\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\"\n      - option \"Delhi\"\n      - option \"Gujarat\" [selected]\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - text: Gujarat\n  - button \"Clear filters\"\n  - status: 1 related match. Filters hide 4 exact matches. Clear filters to compare them. · Gujarat\n  - region \"Search results\":\n    - heading \"1 related match\" [level=2]\n    - paragraph: Filters hide 4 exact matches. Clear filters to compare them.\n    - list \"Company results\":\n      - listitem:\n        - heading \"Kaveriya Chemicals India Private Limited\" [level=3]\n        - text: Match type Contains your words Company number U10886GJ2013PTC147128 State Gujarat Status Active Incorporated 3 Jan 2013\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "twins": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Falconry Healthcare India Private Limited\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: 2 exact matches. Same name, state and status. Compare company numbers and incorporation dates.\n  - region \"Search results\":\n    - heading \"2 exact matches\" [level=2]\n    - paragraph: Same name, state and status. Compare company numbers and incorporation dates.\n    - heading \"Compare legal entities\" [level=3]\n    - paragraph: \"Different: Company number · Incorporation date\"\n    - list \"Legal entities to compare\":\n      - listitem:\n        - heading \"Falconry Healthcare India Private Limited\" [level=3]\n        - text: Match type Exact name Company number U53131KA2023PTC103014 State Karnataka Status Active Incorporated 20 Feb 2023\n      - listitem:\n        - heading \"Falconry Healthcare India Private Limited\" [level=3]\n        - text: Match type Exact name Company number U86183KA1989PTC120002 State Karnataka Status Active Incorporated 20 Dec 1989\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "empty": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Falconry Healthcare India Private Limited\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\"\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\" [selected]\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\"\n      - option \"Active\" [selected]\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - text: Kerala · Active\n  - button \"Clear filters\"\n  - status: No matches with these filters. Your filters hide 2 matches. Clear them to see the full list. · Kerala · Active\n  - region \"Search results\":\n    - heading \"No matches with these filters\" [level=2]\n    - paragraph: Your filters hide 2 matches. Clear them to see the full list.\n    - button \"Show all matches\"\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "offer": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Indrayani Foos\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: No match in this sample. This spelling could lead to a different company. Check the number on your document. Try Indrayani Foods or keep my search.\n  - region \"Search results\":\n    - heading \"No match in this sample\" [level=2]\n    - paragraph: You searched for “Indrayani Foos”\n    - paragraph: This spelling could lead to a different company. Check the number on your document.\n    - button \"Try Indrayani Foods\"\n    - button \"Keep my search\"\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "tips": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: Enter a name or company number.\n  - heading \"Try an example\" [level=2]\n  - button \"Company name Falconry Healthcare India Private Limited\"\n  - button \"Former name Everline Foods Pvt Ltd\"\n  - button \"Company number U53131KA2023PTC103014\"\n- contentinfo: Searches stay on this device Fictional companies for demonstration\n- dialog \"Search tips\":\n  - button \"Close search tips\"\n  - heading \"Search tips\" [level=2]\n  - heading \"Start with a distinctive word\" [level=3]\n  - paragraph: Type at least three letters. Try a former name or a complete name if you’re unsure of the spelling.\n  - heading \"Check the company number\" [level=3]\n  - paragraph: Use the full 21 characters for an exact match. A fragment of at least 12 characters can suggest a company. Check it against your document.\n  - heading \"Compare similar companies\" [level=3]\n  - paragraph: Filter by state and status. Compare full numbers and incorporation dates. Status alone cannot establish creditworthiness.",
+    "expanded": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Kaveriya Chemicals Private Limited\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: 2 other matches expanded\n  - region \"Search results\":\n    - heading \"4 exact matches · 2 other matches expanded\" [level=2]\n    - paragraph: Includes a former name. Check the current name and company number.\n    - heading \"Compare legal entities\" [level=3]\n    - paragraph: \"Different: Registered name · Company number · State · Status · Incorporation date\"\n    - list \"Legal entities to compare\":\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Match type Exact name Company number U27588WB2018PTC134387 State West Bengal Status Active Incorporated 4 Sept 2018\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Match type Exact name Company number U55876TG1990PTC102192 State Telangana Status Amalgamated Incorporated 19 May 1990\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Match type Exact name Company number U83575UP2009PTC143840 State Uttar Pradesh Status Active Incorporated 8 Dec 2009\n      - listitem:\n        - heading \"Sahyadriya Foods Private Limited\" [level=3]\n        - paragraph: Formerly Kaveriya Chemicals Private Limited\n        - text: Match type Exact former name Company number U58638TG1987PTC139867 State Telangana Status Strike Off Incorporated 8 Mar 1987\n    - group:\n      - text: Hide 2 other matches with related names\n      - list \"Related companies\":\n        - listitem:\n          - heading \"Kaveriya Chemicals India Private Limited\" [level=3]\n          - text: Match type Contains your words Company number U10886GJ2013PTC147128 State Gujarat Status Active Incorporated 3 Jan 2013\n        - listitem:\n          - heading \"Kaveriya Chemicals India Private Limited\" [level=3]\n          - text: Match type Contains your words Company number U70639DL1991PTC135620 State Delhi Status Under Liquidation Incorporated 21 Jun 1991\n- contentinfo: Searches stay on this device Fictional companies for demonstration"
+  },
+  "tasks": {
+    "TASK-01": {
+      "query": "U91543WB1991PTC100411",
+      "state": "",
+      "status": "",
+      "visible": [
+        "U91543WB1991PTC100411"
+      ],
+      "text": "1 exact match\nQuillon Agro India Private Limited\n\nFormerly Everline Foods Pvt Ltd\n\nMatch type\nExact number\nCompany number\nU91543WB1991PTC100411\nState\nWest Bengal\nStatus\nActive\nIncorporated\n4 Oct 1991",
+      "file": "number"
+    },
+    "TASK-02": {
+      "query": "Everline Foods Pvt Ltd",
+      "state": "",
+      "status": "",
+      "visible": [
+        "U91543WB1991PTC100411"
+      ],
+      "text": "1 exact match\nQuillon Agro India Private Limited\n\nFormerly Everline Foods Pvt Ltd\n\nMatch type\nExact former name\nCompany number\nU91543WB1991PTC100411\nState\nWest Bengal\nStatus\nActive\nIncorporated\n4 Oct 1991",
+      "file": "former"
+    },
+    "TASK-03": {
+      "query": "Everlne Foods Pvt Ltd",
+      "state": "",
+      "status": "",
+      "visible": [
+        "U91543WB1991PTC100411"
+      ],
+      "text": "1 possible match\n\nSimilar spelling only. Confirm the company number before using this result.\n\nQuillon Agro India Private Limited\n\nFormerly Everline Foods Pvt Ltd\n\nMatch type\nFormer name · Similar spelling\nCompany number\nU91543WB1991PTC100411\nState\nWest Bengal\nStatus\nActive\nIncorporated\n4 Oct 1991",
+      "file": "typo"
+    },
+    "TASK-04": {
+      "query": "Chandika Textiles Private Limited",
+      "state": "",
+      "status": "",
+      "visible": [
+        "U48131KA2018PTC181652",
+        "U63241UP2023PTC100000",
+        "U64234WB1998PTC181515"
+      ],
+      "text": "3 exact matches · 2 other matches hidden\n\nSame registered name. Compare company numbers and incorporation dates.\n\nCompare legal entities\n\nDifferent: Company number · State · Status · Incorporation date\n\nChandika Textiles Private Limited\nMatch type\nExact name\nCompany number\nU48131KA2018PTC181652\nState\nKarnataka\nStatus\nActive\nIncorporated\n4 Nov 2018\nChandika Textiles Private Limited\nMatch type\nExact name\nCompany number\nU63241UP2023PTC100000\nState\nUttar Pradesh\nStatus\nStrike Off\nIncorporated\n22 Jul 2023\nChandika Textiles Private Limited\nMatch type\nExact name\nCompany number\nU64234WB1998PTC181515\nState\nWest Bengal\nStatus\nActive\nIncorporated\n4 Jan 1998\nShow 2 other matches with related names",
+      "file": "same-name"
+    },
+    "TASK-05": {
+      "query": "Falconry Healthcare India Private Limited",
+      "state": "",
+      "status": "",
+      "visible": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "text": "2 exact matches\n\nSame name, state and status. Compare company numbers and incorporation dates.\n\nCompare legal entities\n\nDifferent: Company number · Incorporation date\n\nFalconry Healthcare India Private Limited\nMatch type\nExact name\nCompany number\nU53131KA2023PTC103014\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Feb 2023\nFalconry Healthcare India Private Limited\nMatch type\nExact name\nCompany number\nU86183KA1989PTC120002\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Dec 1989",
+      "file": "twins"
+    },
+    "TASK-06": {
+      "query": "Falconry India Private Limited",
+      "state": "Karnataka",
+      "status": "Active",
+      "visible": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "text": "2 matches\n\nSame name, state and status. Compare company numbers and incorporation dates.\n\nCompare legal entities\n\nDifferent: Company number · Incorporation date\n\nFalconry Healthcare India Private Limited\nMatch type\nContains your words\nCompany number\nU53131KA2023PTC103014\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Feb 2023\nFalconry Healthcare India Private Limited\nMatch type\nContains your words\nCompany number\nU86183KA1989PTC120002\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Dec 1989",
+      "file": "short-filtered"
+    },
+    "TASK-07": {
+      "query": "Falconry Healthcare India Private Limited",
+      "state": "",
+      "status": "",
+      "visible": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "text": "2 exact matches\n\nSame name, state and status. Compare company numbers and incorporation dates.\n\nCompare legal entities\n\nDifferent: Company number · Incorporation date\n\nFalconry Healthcare India Private Limited\nMatch type\nExact name\nCompany number\nU53131KA2023PTC103014\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Feb 2023\nFalconry Healthcare India Private Limited\nMatch type\nExact name\nCompany number\nU86183KA1989PTC120002\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Dec 1989",
+      "file": "restored"
+    },
+    "TASK-08": {
+      "query": "Indrayani Foos",
+      "state": "",
+      "status": "",
+      "visible": [],
+      "text": "No match in this sample\n\nCheck the spelling or number, try a former name or enter a longer part of the name.",
+      "file": "rejected"
+    },
+    "TASK-09": {
+      "query": "  Everlne   Foods ",
+      "state": "West Bengal",
+      "status": "Active",
+      "visible": [],
+      "text": "No match in this sample\n\nYou searched for “ Everlne Foods ”\n\nThis spelling could lead to a different company. Check the number on your document.\n\nTry Everline FoodsKeep my search",
+      "file": "undo"
+    },
+    "TASK-10": {
+      "query": "U53131KA2023PTC103015",
+      "state": "",
+      "status": "",
+      "visible": [
+        "U53131KA2023PTC103014"
+      ],
+      "text": "1 possible match\n\nThe number you entered differs from this one. Check the full number against your document.\n\nFalconry Healthcare India Private Limited\nMatch type\nPossible number match\nCompany number\nU53131KA2023PTC103014\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Feb 2023",
+      "file": "tentative"
+    },
+    "TASK-11": {
+      "query": "U86183KA1989PTC120002",
+      "state": "",
+      "status": "",
+      "visible": [
+        "U86183KA1989PTC120002"
+      ],
+      "text": "1 exact match\nFalconry Healthcare India Private Limited\nMatch type\nExact number\nCompany number\nU86183KA1989PTC120002\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Dec 1989",
+      "file": "keyboard"
+    },
+    "TASK-12": {
+      "query": "Falconry Healthcare India Private Limited",
+      "state": "Karnataka",
+      "status": "Active",
+      "visible": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ],
+      "text": "2 exact matches\n\nSame name, state and status. Compare company numbers and incorporation dates.\n\nCompare legal entities\n\nDifferent: Company number · Incorporation date\n\nFalconry Healthcare India Private Limited\nMatch type\nExact name\nCompany number\nU53131KA2023PTC103014\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Feb 2023\nFalconry Healthcare India Private Limited\nMatch type\nExact name\nCompany number\nU86183KA1989PTC120002\nState\nKarnataka\nStatus\nActive\nIncorporated\n20 Dec 1989",
+      "file": "mobile-comparison"
+    }
+  },
+  "layout": [
+    {
+      "kind": "start",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 121.140625,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 320,
+      "height": 640,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 121.140625,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 121.140625,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 375,
+      "height": 812,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 121.140625,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 390,
+      "height": 844,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 121.140625,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 414,
+      "height": 896,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 121.140625,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 430,
+      "height": 932,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 138.359375,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 768,
+      "height": 1024,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 138.359375,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 1024,
+      "height": 768,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 138.359375,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 1280,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 138.359375,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 1440,
+      "height": 900,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 138.359375,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 1920,
+      "height": 1080,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 138.359375,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 844,
+      "height": 390,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 138.359375,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 640,
+      "height": 320,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "start",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 121.140625,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Orchidale Electricals (India) Pr",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Harbourly Electricals Private Li",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Kaveriya Chemicals Private Limit",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "expanded",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "Everlne Foods",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "long filters",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "submitted",
+      "width": 360,
+      "height": 420,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "WebKit",
+      "width": 1366,
+      "height": 840,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "WebKit",
+      "width": 360,
+      "height": 800,
+      "ratio": 1,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "200% zoom",
+      "width": 640,
+      "height": 400,
+      "ratio": 2,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    },
+    {
+      "kind": "200% narrow",
+      "width": 320,
+      "height": 450,
+      "ratio": 2,
+      "overflow": 0,
+      "minHeight": 44,
+      "minWidth": 44,
+      "clipped": [],
+      "wrappedIDs": 0
+    }
+  ],
+  "errors": [],
+  "browser": "153.0.8010.12",
+  "updates": [
+    "No match in this sample. Check the spelling or number, try a former name or enter a longer part of the name."
+  ],
+  "broad": {
+    "heading": "65 matches",
+    "visible": 20
+  },
+  "numbersAt360": [
+    802.234375,
+    1143.84375
+  ],
+  "inputs": [
+    [
+      "   ",
+      "Try an example"
+    ],
+    [
+      "F",
+      "Add a little more detail"
+    ],
+    [
+      "Fa",
+      "Add a little more detail"
+    ],
+    [
+      100000,
+      "Search is too long"
+    ],
+    [
+      "eVeRLiNe   FOODS   pvt Ltd",
+      "1 exact match"
+    ],
+    [
+      "---",
+      "Enter a name or company number"
+    ],
+    [
+      "有限公司",
+      "No match in this sample"
+    ],
+    [
+      "Eve​rline Foods Pvt Ltd",
+      "1 possible match"
+    ],
+    [
+      "U53131KA2023PTC103014﻿",
+      "Check the company number"
+    ],
+    [
+      "U53131KA2023-PTC103014",
+      "Check the company number"
+    ],
+    [
+      "U53131KA2023",
+      "1 partial match"
+    ],
+    [
+      "unrelated zzyy",
+      "No match in this sample"
+    ],
+    [
+      "Everline Foods Pvt Ltd",
+      "1 exact match"
+    ],
+    [
+      "U53131KA2023PTC103014",
+      "1 exact match"
+    ]
+  ],
+  "webkit": "26.6",
+  "zoom": 2,
+  "groups": {
+    "names": 481,
+    "disclosures": 215,
+    "extra": 338
+  },
+  "completed": true
+}

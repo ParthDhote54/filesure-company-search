@@ -1,0 +1,43 @@
+[
+  {
+    "path": "web/manrope-latin.woff2",
+    "bytes": 24532,
+    "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+    "names": {
+      "1": "Manrope ExtraLight",
+      "2": "Regular",
+      "17": "ExtraLight"
+    },
+    "weightClass": 200,
+    "axes": [
+      {
+        "tag": "wght",
+        "min": 200,
+        "default": 200,
+        "max": 800
+      }
+    ]
+  },
+  {
+    "path": "web/ibm-plex-mono-500.woff2",
+    "bytes": 14904,
+    "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
+    "names": {
+      "1": "IBM Plex Mono Medium",
+      "2": "Regular"
+    },
+    "weightClass": 500,
+    "axes": []
+  },
+  {
+    "path": "web/ibm-plex-mono-600.woff2",
+    "bytes": 15588,
+    "sha256": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1",
+    "names": {
+      "1": "IBM Plex Mono SemiBold",
+      "2": "Regular"
+    },
+    "weightClass": 600,
+    "axes": []
+  }
+]

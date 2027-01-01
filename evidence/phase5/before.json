@@ -1,0 +1,83 @@
+{
+  "mode": "before",
+  "asset": "assets-9e5efc215db133b6",
+  "axe": {
+    "start": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    "uncertain": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    "collision": {
+      "version": "4.14.1",
+      "passed": 27,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    "filtered": {
+      "version": "4.14.1",
+      "passed": 26,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    "twins": {
+      "version": "4.14.1",
+      "passed": 26,
+      "incomplete": [
+        "color-contrast"
+      ],
+      "violations": []
+    }
+  },
+  "trees": {
+    "start": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: Enter a name or company number.\n  - heading \"Try an example\" [level=2]\n  - button \"Company name Falconry Healthcare India Private Limited\"\n  - button \"Former name Everline Foods Pvt Ltd\"\n  - button \"Company number U53131KA2023PTC103014\"\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "uncertain": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Everline Floods\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: No match in this sample. Possible spelling. Check the company number if you try it.. Try Everline Foods\n  - region \"Search results\":\n    - heading \"No match in this sample\" [level=2]\n    - paragraph: Possible spelling. Check the company number if you try it.\n    - button \"Try Everline Foods\"\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "collision": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Kaveriya Chemicals Private Limited\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: 4 exact matches. 2 other matches\n  - region \"Search results\":\n    - heading \"4 exact matches · 2 other matches\" [level=2]\n    - list:\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Exact name Company number U27588WB2018PTC134387 State West Bengal Status Active Incorporated 4 Sept 2018\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Exact name Company number U55876TG1990PTC102192 State Telangana Status Amalgamated Incorporated 19 May 1990\n      - listitem:\n        - heading \"Kaveriya Chemicals Private Limited\" [level=3]\n        - text: Exact name Company number U83575UP2009PTC143840 State Uttar Pradesh Status Active Incorporated 8 Dec 2009\n      - listitem:\n        - heading \"Sahyadriya Foods Private Limited\" [level=3]\n        - paragraph: Formerly Kaveriya Chemicals Private Limited\n        - text: Exact former name Company number U58638TG1987PTC139867 State Telangana Status Strike Off Incorporated 8 Mar 1987\n    - group: 2 other matches with related names\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "filtered": "- banner:\n  - text: FileSure Sample data · 600 companies\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Kaveriya Chemicals Private Limited\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\"\n      - option \"Delhi\"\n      - option \"Gujarat\" [selected]\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - text: Gujarat\n  - button \"Clear filters\"\n  - status: 1 related match. Filters hide 4 exact matches. Clear filters to compare them. · Gujarat\n  - region \"Search results\":\n    - heading \"1 related match\" [level=2]\n    - paragraph: Filters hide 4 exact matches. Clear filters to compare them.\n    - list:\n      - listitem:\n        - heading \"Kaveriya Chemicals India Private Limited\" [level=3]\n        - text: Contains your words Company number U10886GJ2013PTC147128 State Gujarat Status Active Incorporated 3 Jan 2013\n- contentinfo: Searches stay on this device Fictional companies for demonstration",
+    "twins": "- banner:\n  - text: FileSure Sample data\n  - button \"Search tips\"\n- main:\n  - heading \"Find a company\" [level=1]\n  - text: Search by company name, former name or company number.\n  - search \"Company search\":\n    - searchbox \"Search by company name, former name or company number.\": Falconry Healthcare India Private Limited\n    - button \"Clear search\"\n    - text: State\n    - combobox \"State\":\n      - option \"All states\" [selected]\n      - option \"Delhi\"\n      - option \"Gujarat\"\n      - option \"Karnataka\"\n      - option \"Kerala\"\n      - option \"Maharashtra\"\n      - option \"Rajasthan\"\n      - option \"Tamil Nadu\"\n      - option \"Telangana\"\n      - option \"Uttar Pradesh\"\n      - option \"West Bengal\"\n    - text: Status\n    - combobox \"Status\":\n      - option \"All statuses\" [selected]\n      - option \"Active\"\n      - option \"Amalgamated\"\n      - option \"Strike Off\"\n      - option \"Under Liquidation\"\n    - button \"Search\"\n  - status: 2 exact matches. These companies share a name. Compare their numbers and incorporation dates.\n  - region \"Search results\":\n    - heading \"2 exact matches\" [level=2]\n    - paragraph: These companies share a name. Compare their numbers and incorporation dates.\n    - list:\n      - listitem:\n        - heading \"Falconry Healthcare India Private Limited\" [level=3]\n        - text: Exact name Company number U53131KA2023PTC103014 State Karnataka Status Active Incorporated 20 Feb 2023\n      - listitem:\n        - heading \"Falconry Healthcare India Private Limited\" [level=3]\n        - text: Exact name Company number U86183KA1989PTC120002 State Karnataka Status Active Incorporated 20 Dec 1989\n- contentinfo: Searches stay on this device Fictional companies for demonstration"
+  },
+  "tasks": {},
+  "layout": [],
+  "errors": [],
+  "browser": "153.0.8010.12",
+  "updates": [
+    "Add a little more detail. Enter at least three letters of a distinctive name or add another word.",
+    "Add a little more detail. Enter at least three letters of a distinctive name or add another word.",
+    "27 matches. Narrow the results with an industry word, state or status.",
+    "27 matches. Narrow the results with an industry word, state or status.",
+    "27 matches. Narrow the results with an industry word, state or status.",
+    "27 matches. Narrow the results with an industry word, state or status.",
+    "27 matches. Narrow the results with an industry word, state or status.",
+    "27 matches. Narrow the results with an industry word, state or status.",
+    "27 matches. Narrow the results with an industry word, state or status.",
+    "1 match",
+    "No match in this sample. Check the spelling or number, try a former name or enter a longer part of the name.",
+    "No match in this sample. Check the spelling or number, try a former name or enter a longer part of the name.",
+    "No match in this sample. Check the spelling or number, try a former name or enter a longer part of the name.",
+    "No match in this sample. Check the spelling or number, try a former name or enter a longer part of the name.",
+    "No match in this sample. Possible spelling. Check the company number if you try it.. Try Everline Foods"
+  ],
+  "broad": {
+    "heading": "65 matches",
+    "visible": 20
+  },
+  "numbersAt360": [
+    661.125,
+    915.953125
+  ],
+  "completed": true
+}

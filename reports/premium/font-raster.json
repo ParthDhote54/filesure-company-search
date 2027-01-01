@@ -1,0 +1,72 @@
+[
+  {
+    "label": "Manrope 400",
+    "font_name": [
+      "Manrope ExtraLight",
+      "Regular"
+    ],
+    "ink": 356998,
+    "mask_sha256": "26681a5d84034b9a4d38da64279fa0e40b3742ff4662d2d77e72b5ba287bc207",
+    "advance": 226.0
+  },
+  {
+    "label": "Manrope 500",
+    "font_name": [
+      "Manrope ExtraLight",
+      "Medium"
+    ],
+    "ink": 421347,
+    "mask_sha256": "ada1ecd4bda562f0703c5bcc65cc3a03b6fa471e8b89a05abf8d8928bc480aaf",
+    "advance": 231.0
+  },
+  {
+    "label": "Manrope 600",
+    "font_name": [
+      "Manrope ExtraLight",
+      "SemiBold"
+    ],
+    "ink": 483357,
+    "mask_sha256": "981524fcabefa4ff81e7a8da2121e2a11dc74b4187ffbfe6ac3144a9a418cc19",
+    "advance": 232.0
+  },
+  {
+    "label": "Manrope 700",
+    "font_name": [
+      "Manrope ExtraLight",
+      "Bold"
+    ],
+    "ink": 525942,
+    "mask_sha256": "2bec272317470ce56d5d2881c849f86ea4e0fa1af9efbf133c0fe77e6af6150d",
+    "advance": 237.0
+  },
+  {
+    "label": "Manrope 800",
+    "font_name": [
+      "Manrope ExtraLight",
+      "ExtraBold"
+    ],
+    "ink": 594399,
+    "mask_sha256": "330e51ee698d3fb3f455a7a7c98afe35550b64da5c02eaf2fc7c1503d3367c68",
+    "advance": 243.0
+  },
+  {
+    "label": "IBM Plex Mono 500",
+    "font_name": [
+      "IBM Plex Mono Medium",
+      "Regular"
+    ],
+    "ink": 846664,
+    "mask_sha256": "c18687d8317ea61098f647bba88c0ff3d92cb5d09307a8b20480eeeddd0d2811",
+    "advance": 399.0
+  },
+  {
+    "label": "IBM Plex Mono 600",
+    "font_name": [
+      "IBM Plex Mono SemiBold",
+      "Regular"
+    ],
+    "ink": 928939,
+    "mask_sha256": "57bcebf3b08090012779022e36e1754344af08bb4647d11f7ee9e2407bf47571",
+    "advance": 399.0
+  }
+]

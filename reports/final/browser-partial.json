@@ -1,0 +1,197 @@
+{
+  "candidate": "assets-3801b69eaa1ee695",
+  "complete": false,
+  "test_run_status": "INTERRUPTED_BY_EXECUTION_REVIEW",
+  "method": "Existing Chromium experience suite with isolated browser context and local-only guard, no personal profile. Raw console and task images recovered. No final after.json generated; absence of final report is not a pass.",
+  "confirmed_task_checkpoints": [
+    "number",
+    "former",
+    "typo",
+    "same-name",
+    "twins",
+    "short-filtered",
+    "restored",
+    "rejected",
+    "undo",
+    "tentative",
+    "keyboard",
+    "mobile-comparison"
+  ],
+  "checkpoint_basis": "tests/experience.mjs task() asserts exact visible identity list before saving each named screenshot; all 12 images exist from this run.",
+  "axe_scans": {
+    "start": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [],
+      "violations": []
+    },
+    "uncertain": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [],
+      "violations": []
+    },
+    "collision": {
+      "version": "4.14.1",
+      "passed": 27,
+      "incomplete": [],
+      "violations": []
+    },
+    "filtered": {
+      "version": "4.14.1",
+      "passed": 26,
+      "incomplete": [],
+      "violations": []
+    },
+    "twins": {
+      "version": "4.14.1",
+      "passed": 26,
+      "incomplete": [],
+      "violations": []
+    },
+    "empty": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [],
+      "violations": []
+    },
+    "offer": {
+      "version": "4.14.1",
+      "passed": 24,
+      "incomplete": [],
+      "violations": []
+    },
+    "tips": {
+      "version": "4.14.1",
+      "passed": 13,
+      "incomplete": [],
+      "violations": []
+    },
+    "expanded": {
+      "version": "4.14.1",
+      "passed": 27,
+      "incomplete": [],
+      "violations": []
+    }
+  },
+  "screenshots": {
+    "accepted.png": {
+      "bytes": 77087,
+      "sha256": "176a628fedfce30f84328afaf59f4e25883b499cc8270e4bbacd7223b8d41523"
+    },
+    "ambiguous.png": {
+      "bytes": 180053,
+      "sha256": "644335ecce346c00f9ac7af73b380737e2f71327150c80d91a5057e94a30a4a3"
+    },
+    "collision.png": {
+      "bytes": 121350,
+      "sha256": "d10f4a45a92c5853e526da0744c7189c591fe8a9da328e3f2a067552b7bc5717"
+    },
+    "desktop.png": {
+      "bytes": 58550,
+      "sha256": "0f5ddcbdd6573858ed6fe6948290e7c8823648ed31c3911ad088c55347f28eaf"
+    },
+    "empty.png": {
+      "bytes": 62262,
+      "sha256": "6f634d65dcd10e0eb9338de8f36f08ebc25f52a7d3b91479fae7f846b323f0a6"
+    },
+    "filtered.png": {
+      "bytes": 75187,
+      "sha256": "f69e9eeb852ada71823c71c72dd8a29fb03eee524b47ceab0c9d7a6ccb184b45"
+    },
+    "former.png": {
+      "bytes": 67819,
+      "sha256": "ec515561f47848725a7cd39db9b669fc288d7dbe96f361804e67f850b7b70840"
+    },
+    "keyboard.png": {
+      "bytes": 65987,
+      "sha256": "0f8f7da65d4faea12d4b30293fd1a10fec1c5312e7da7cd9357c792957d4165e"
+    },
+    "landscape.png": {
+      "bytes": 37377,
+      "sha256": "0f9628ab20fe52af72e46ea496e9fe81660ca2f9e677d9754bfe40cb0a3e2a8d"
+    },
+    "mobile-comparison.png": {
+      "bytes": 79852,
+      "sha256": "4d1e1ecc9c88be2329b4ec7a52f7598dc1495909f47a2b613bdbddf36ff392fc"
+    },
+    "mobile.png": {
+      "bytes": 51324,
+      "sha256": "d37485ecc5cbfce2422e2f684267771fc11507f0635fabc4dfcd724d8916e65a"
+    },
+    "narrow.png": {
+      "bytes": 86004,
+      "sha256": "3315a934f64b3e0147ef6d045d2e3f89dcc2b4e69951bee1f51688d241c82f7e"
+    },
+    "number.png": {
+      "bytes": 68099,
+      "sha256": "7a5a3f6e63026fcee232ad9398d1c872894d09afbf08bb3cfda16fee758763e0"
+    },
+    "reject-offer.png": {
+      "bytes": 64723,
+      "sha256": "ed23846a8345e3db333d00a66bb4403c0cf3ead0eaefc7f630bff1cbddb880c4"
+    },
+    "rejected.png": {
+      "bytes": 53644,
+      "sha256": "22482f20fdc97e602666f82db741acb0a731400576c2af6576edd3c73137b2a3"
+    },
+    "restored.png": {
+      "bytes": 82986,
+      "sha256": "72acd38f2aaa07ca00fe1f1b0cc1c4f5df74cfc01a542c2a7c0b15965cd1c952"
+    },
+    "same-name.png": {
+      "bytes": 101758,
+      "sha256": "c09698e826a2a60290a7a01de0bf7c3584ebc187253f6071ed4d5e21cf103f43"
+    },
+    "short-filtered.png": {
+      "bytes": 87599,
+      "sha256": "0451fc75f7c1f14a7592c9d5e8e4184f5c3349f4247ced6917869c0f87d4fb3b"
+    },
+    "tentative.png": {
+      "bytes": 72056,
+      "sha256": "104d492d8ffe5a61f99c583b9fb8a12a9955b4ff15040af927d27536e0500c25"
+    },
+    "twins-mobile.png": {
+      "bytes": 77331,
+      "sha256": "740238309b3841588f1576e34deca783dfda6247acf2f65e5d911944801be098"
+    },
+    "twins.png": {
+      "bytes": 83089,
+      "sha256": "c06a9c33c7d455c951d5fd33c167d0d00d381aba82d14c1e12b7e88291309508"
+    },
+    "typo.png": {
+      "bytes": 74794,
+      "sha256": "b50ed3ed117617d9a4057b692f103bd719e57b623be6aea79fc436284ec95a4a"
+    },
+    "uncertain.png": {
+      "bytes": 53628,
+      "sha256": "efc2f90fadb03233b5cb35bc6d5beb9a81f59fa897a6cc906b6f35cd7d6ddd65"
+    },
+    "undo.png": {
+      "bytes": 67058,
+      "sha256": "29c46f2449e2f8b2a1eee6317e11047bf2e42fde358d9f202fbe54420e03663a"
+    }
+  },
+  "visually_reviewed": [
+    "desktop.png",
+    "twins-mobile.png"
+  ],
+  "not_verified_in_full": [
+    "complete browser.test.js suite",
+    "full responsive matrix",
+    "zoom",
+    "all disclosure assertions",
+    "font-face load status",
+    "candidate cross-browser",
+    "candidate console/network summary",
+    "lab performance",
+    "browser security regression",
+    "production URL of candidate"
+  ],
+  "blocker": "Automatic execution review stopped browser process after an unsolicited Visual Studio telemetry connection with unknown payload despite applied local-only and telemetry opt-out safeguards. No retry or workaround.",
+  "external_validation": {
+    "physical_device": null,
+    "independent_participant": null,
+    "screen_reader_speech": null
+  }
+}

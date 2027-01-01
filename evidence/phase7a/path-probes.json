@@ -1,0 +1,66 @@
+[
+  {
+    "path": "/index.html",
+    "http": "308",
+    "bytes": 0,
+    "index_body": false,
+    "safe": false,
+    "curl_exit": 0
+  },
+  {
+    "path": "/README.md",
+    "http": "200",
+    "bytes": 7915,
+    "index_body": true,
+    "safe": true,
+    "curl_exit": 0
+  },
+  {
+    "path": "/experiments/input/companies.csv",
+    "http": "200",
+    "bytes": 7915,
+    "index_body": true,
+    "safe": true,
+    "curl_exit": 0
+  },
+  {
+    "path": "/evidence/phase6/release-results.json",
+    "http": "200",
+    "bytes": 7915,
+    "index_body": true,
+    "safe": true,
+    "curl_exit": 0
+  },
+  {
+    "path": "/ai-chats/",
+    "http": "200",
+    "bytes": 7915,
+    "index_body": true,
+    "safe": true,
+    "curl_exit": 0
+  },
+  {
+    "path": "/FileSure_Phase6_Release_Candidate.zip",
+    "http": "200",
+    "bytes": 7915,
+    "index_body": true,
+    "safe": true,
+    "curl_exit": 0
+  },
+  {
+    "path": "/.env",
+    "http": "200",
+    "bytes": 7915,
+    "index_body": true,
+    "safe": true,
+    "curl_exit": 0
+  },
+  {
+    "path": "/.git/config",
+    "http": "200",
+    "bytes": 7915,
+    "index_body": true,
+    "safe": true,
+    "curl_exit": 0
+  }
+]

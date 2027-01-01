@@ -1,0 +1,1213 @@
+{
+  "completed": false,
+  "engine": "WebKit",
+  "candidate": "assets-2f6443ed5724dc66",
+  "baseline": "assets-3801b69eaa1ee695",
+  "screenshots": [
+    "before-1440-home.png",
+    "before-1440-comparison.png",
+    "before-390-home.png",
+    "before-390-comparison.png",
+    "candidate-1440-home.png",
+    "candidate-1440-comparison.png",
+    "candidate-390-home.png",
+    "candidate-390-comparison.png",
+    "desktop-former.png",
+    "desktop-filtered.png",
+    "desktop-empty-filter.png",
+    "desktop-suggestion.png",
+    "desktop-correction.png",
+    "desktop-empty.png",
+    "desktop-long.png",
+    "mobile-320-empty.png",
+    "mobile-320-twins.png",
+    "mobile-390-empty.png",
+    "mobile-390-twins.png",
+    "mobile-former.png",
+    "mobile-suggestion.png",
+    "mobile-844-empty.png",
+    "mobile-844-twins.png",
+    "candidate-1440-error.png",
+    "candidate-390-error.png"
+  ],
+  "layout": [
+    {
+      "state": "twins",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 320,
+      "height": 640,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 360,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 414,
+      "height": 896,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "home",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "twins",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "longest-name",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "long-status",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "suggestion",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "empty",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "load-error",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    },
+    {
+      "state": "load-error",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "bad": [],
+      "idwrap": [],
+      "small": []
+    }
+  ],
+  "tasks": [
+    {
+      "name": "before-1440-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "before-390-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "candidate-1440-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "candidate-390-twins",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "former",
+      "ids": [
+        "U91543WB1991PTC100411"
+      ]
+    },
+    {
+      "name": "combined-filter",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "filtered-empty",
+      "ids": []
+    },
+    {
+      "name": "clear-filters",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "offer",
+      "ids": []
+    },
+    {
+      "name": "accept",
+      "ids": [
+        "U91543WB1991PTC100411"
+      ]
+    },
+    {
+      "name": "undo",
+      "ids": []
+    },
+    {
+      "name": "reject",
+      "ids": []
+    },
+    {
+      "name": "pagination",
+      "count": 40
+    },
+    {
+      "name": "no-match",
+      "ids": []
+    },
+    {
+      "name": "twins-320",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-360",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-375",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-390",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-414",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-768",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-1024",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-1280",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-1440",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    },
+    {
+      "name": "twins-844",
+      "ids": [
+        "U53131KA2023PTC103014",
+        "U86183KA1989PTC120002"
+      ]
+    }
+  ],
+  "axe": [
+    {
+      "state": "twins-1440",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "twins-390",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "home",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "former",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "filtered",
+      "version": "4.14.1",
+      "passes": 26,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "filtered-empty",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "suggestion",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "empty",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "tips",
+      "version": "4.14.1",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "load-error-1440",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "state": "load-error-390",
+      "version": "4.14.1",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "h1"
+            ],
+            [
+              "label[for=\"query\"]"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "font": {
+    "styles": {
+      "h1": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "800",
+        "size": "50.400002px",
+        "lineHeight": "56.952px",
+        "synthesis": "none"
+      },
+      "#results h2": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "700",
+        "size": "22.719999px",
+        "lineHeight": "30.671999px",
+        "synthesis": "none"
+      },
+      ".company h3": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "700",
+        "size": "16.639999px",
+        "lineHeight": "23.296px",
+        "synthesis": "none"
+      },
+      "#query": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "500",
+        "size": "17.92px",
+        "lineHeight": "27.775999px",
+        "synthesis": "none"
+      },
+      ".filter-label": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "700",
+        "size": "12.8px",
+        "lineHeight": "19.200001px",
+        "synthesis": "none"
+      },
+      "#state": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "500",
+        "size": "14.56px",
+        "lineHeight": "22.568001px",
+        "synthesis": "none"
+      },
+      "#submit": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "700",
+        "size": "15.04px",
+        "lineHeight": "23.311998px",
+        "synthesis": "none"
+      },
+      ".detail .number": {
+        "family": "IBM Plex Mono, Consolas, Liberation Mono, monospace",
+        "weight": "600",
+        "size": "13.76px",
+        "lineHeight": "19.264px",
+        "synthesis": "none"
+      },
+      ".key": {
+        "family": "Manrope, Segoe UI, Arial, sans-serif",
+        "weight": "500",
+        "size": "14.56px",
+        "lineHeight": "22.568001px",
+        "synthesis": "none"
+      }
+    },
+    "raster": [
+      {
+        "weight": 400,
+        "width": 553.40771484375,
+        "inkAlpha": 530980
+      },
+      {
+        "weight": 500,
+        "width": 562.5918579101562,
+        "inkAlpha": 530982
+      },
+      {
+        "weight": 600,
+        "width": 571.7757568359375,
+        "inkAlpha": 530977
+      },
+      {
+        "weight": 700,
+        "width": 580.8318481445312,
+        "inkAlpha": 530944
+      },
+      {
+        "weight": 800,
+        "width": 590.0157470703125,
+        "inkAlpha": 530985
+      }
+    ],
+    "faces": [
+      {
+        "family": "Manrope",
+        "weight": "400 800",
+        "status": "loaded"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "status": "loaded"
+      },
+      {
+        "family": "IBM Plex Mono",
+        "weight": "600",
+        "status": "loaded"
+      }
+    ],
+    "checks": [
+      {
+        "weight": 400,
+        "loaded": true
+      },
+      {
+        "weight": 500,
+        "loaded": true
+      },
+      {
+        "weight": 600,
+        "loaded": true
+      },
+      {
+        "weight": 700,
+        "loaded": true
+      },
+      {
+        "weight": 800,
+        "loaded": true
+      }
+    ]
+  },
+  "performance": {},
+  "errors": [
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+    "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+  ],
+  "notes": [],
+  "version": "26.6",
+  "lastNetwork": {
+    "url": "before/",
+    "errors": [],
+    "responses": [
+      {
+        "url": "before/",
+        "status": 200
+      },
+      {
+        "url": "before/assets-3801b69eaa1ee695/inter-latin.woff2",
+        "status": 200
+      },
+      {
+        "url": "before/assets-3801b69eaa1ee695/styles.css",
+        "status": 200
+      },
+      {
+        "url": "before/assets-3801b69eaa1ee695/main.js",
+        "status": 200
+      },
+      {
+        "url": "before/assets-3801b69eaa1ee695/data.js",
+        "status": 200
+      },
+      {
+        "url": "before/assets-3801b69eaa1ee695/search.js",
+        "status": 200
+      },
+      {
+        "url": "before/assets-3801b69eaa1ee695/view.js",
+        "status": 200
+      },
+      {
+        "url": "before/assets-3801b69eaa1ee695/companies.json",
+        "status": 200
+      }
+    ],
+    "unexpectedRequests": []
+  },
+  "expectedError": {
+    "url": "candidate/",
+    "errors": [
+      "console: Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "console: Failed integrity metadata check. http://127.0.0.1:52788/candidate/assets-2f6443ed5724dc66/companies.json. Failed integrity metadata check. Content length: 11, Expected content length: 11, Expected metadata: sha256-3bkrkRY6V04NMujlACoAxmvZGnig0tzj5W4PAJk17cg=",
+      "pageerror: /127.0.0.1:52788/candidate/assets-2f6443ed5724dc66/companies.json due to access control checks.",
+      "console: Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+    ],
+    "responses": [
+      {
+        "url": "candidate/",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-2f6443ed5724dc66/manrope-latin.woff2",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-2f6443ed5724dc66/styles.css",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-2f6443ed5724dc66/main.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-2f6443ed5724dc66/data.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-2f6443ed5724dc66/search.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-2f6443ed5724dc66/view.js",
+        "status": 200
+      },
+      {
+        "url": "candidate/assets-2f6443ed5724dc66/companies.json",
+        "status": 503
+      }
+    ],
+    "unexpectedRequests": []
+  }
+}
